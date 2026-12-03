@@ -534,18 +534,18 @@ export default function ZenowayCaseStudy() {
       <section className="mt-16 md:mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
-            {/* Visual Figure matching live-jobs-catalog.png */}
+            {/* Visual Figure matching live-jobs-catalog.webp */}
             <div className="lg:col-span-7">
               <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
                 <a
-                  href="/images/projects/zenoway/live-jobs-catalog.png"
+                  href="/images/projects/zenoway/live-jobs-catalog.webp"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block group cursor-zoom-in relative aspect-[16/10] w-full bg-slate-100 overflow-hidden"
                   title="Click to view full uncropped screenshot"
                 >
                   <Image
-                    src="/images/projects/zenoway/live-jobs-catalog.png"
+                    src="/images/projects/zenoway/live-jobs-catalog.webp"
                     alt="Zenoway Desktop Job Discovery Catalog showing left filter sidebar and job cards grid captured live from zenoway.online"
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
@@ -671,18 +671,18 @@ export default function ZenowayCaseStudy() {
               </ul>
             </div>
 
-            {/* Visual Figure matching live-jobs-modal.png */}
+            {/* Visual Figure matching live-jobs-modal.webp */}
             <div className="lg:col-span-7 order-1 lg:order-2">
               <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
                 <a
-                  href="/images/projects/zenoway/live-jobs-modal.png"
+                  href="/images/projects/zenoway/live-jobs-modal.webp"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block group cursor-zoom-in relative aspect-[16/10] w-full bg-slate-100 overflow-hidden"
                   title="Click to view full uncropped screenshot"
                 >
                   <Image
-                    src="/images/projects/zenoway/live-jobs-modal.png"
+                    src="/images/projects/zenoway/live-jobs-modal.webp"
                     alt="Zenoway Quick Details Preview Modal captured live on zenoway.online showing role details, company metadata, and direct email actions"
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
@@ -705,18 +705,18 @@ export default function ZenowayCaseStudy() {
       <section className="mt-16 md:mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
-            {/* Visual Figure matching live-job-detail.png */}
+            {/* Visual Figure matching live-job-detail.webp */}
             <div className="lg:col-span-7">
               <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
                 <a
-                  href="/images/projects/zenoway/live-job-detail.png"
+                  href="/images/projects/zenoway/live-job-detail.webp"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block group cursor-zoom-in relative aspect-[16/10] w-full bg-slate-100 overflow-hidden"
                   title="Click to view full uncropped screenshot"
                 >
                   <Image
-                    src="/images/projects/zenoway/live-job-detail.png"
+                    src="/images/projects/zenoway/live-job-detail.webp"
                     alt="Zenoway Dedicated Canonical Job Detail View captured live from zenoway.online/jobs/JOB1074"
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
@@ -846,18 +846,18 @@ export default function ZenowayCaseStudy() {
               </ul>
             </div>
 
-            {/* Visual Figure matching live-post-job.png */}
+            {/* Visual Figure matching live-post-job.webp */}
             <div className="lg:col-span-7 order-1 lg:order-2">
               <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
                 <a
-                  href="/images/projects/zenoway/live-post-job.png"
+                  href="/images/projects/zenoway/live-post-job.webp"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block group cursor-zoom-in relative aspect-[16/10] w-full bg-slate-100 overflow-hidden"
                   title="Click to view full uncropped screenshot"
                 >
                   <Image
-                    src="/images/projects/zenoway/live-post-job.png"
+                    src="/images/projects/zenoway/live-post-job.webp"
                     alt="Zenoway Post Job Multi-Step Publishing Wizard and Gemini AI Smart Importer captured live from zenoway.online"
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
@@ -906,14 +906,14 @@ export default function ZenowayCaseStudy() {
           {/* Live Poster Studio Workspace Screenshot */}
           <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-lg mb-12">
             <a
-              href="/images/projects/zenoway/live-job-posters.png"
+              href="/images/projects/zenoway/live-job-posters.webp"
               target="_blank"
               rel="noopener noreferrer"
               className="block group cursor-zoom-in relative aspect-[16/9] sm:aspect-[21/10] w-full bg-slate-100 overflow-hidden"
               title="Click to view full uncropped screenshot"
             >
               <Image
-                src="/images/projects/zenoway/live-job-posters.png"
+                src="/images/projects/zenoway/live-job-posters.webp"
                 alt="Zenoway Social Job Poster Creator Studio live interface showing template options and live canvas preview"
                 fill
                 sizes="(max-width: 1200px) 100vw, 1100px"
@@ -940,14 +940,14 @@ export default function ZenowayCaseStudy() {
             {/* Real Poster 1: Bold Emerald Feed Template */}
             <figure className="rounded-2xl border border-border-default bg-surface-card p-4 shadow-sm space-y-3">
               <a
-                href="/images/projects/zenoway/poster-bold.png"
+                href="/images/projects/zenoway/poster-bold.webp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-slate-900/5"
                 title="Click to view full 2160x2700 poster"
               >
                 <Image
-                  src="/images/projects/zenoway/poster-bold.png"
+                  src="/images/projects/zenoway/poster-bold.webp"
                   alt="Real exported Zenoway Bold Template Job Poster with dynamic QR code"
                   fill
                   sizes="(max-width: 768px) 100vw, 550px"
@@ -965,14 +965,14 @@ export default function ZenowayCaseStudy() {
             {/* Real Poster 2: Portrait Creative Editorial Template */}
             <figure className="rounded-2xl border border-border-default bg-surface-card p-4 shadow-sm space-y-3">
               <a
-                href="/images/projects/zenoway/poster-portrait.png"
+                href="/images/projects/zenoway/poster-portrait.webp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-slate-900/5"
                 title="Click to view full 2160x2700 poster"
               >
                 <Image
-                  src="/images/projects/zenoway/poster-portrait.png"
+                  src="/images/projects/zenoway/poster-portrait.webp"
                   alt="Real exported Zenoway Portrait Template Job Poster with cutout photography"
                   fill
                   sizes="(max-width: 768px) 100vw, 550px"
@@ -1150,14 +1150,14 @@ export default function ZenowayCaseStudy() {
 
                 {/* Real Lighthouse Screenshot */}
                 <a
-                  href="/images/projects/zenoway/lighthouse-home.png"
+                  href="/images/projects/zenoway/lighthouse-home.webp"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block group cursor-zoom-in relative aspect-[16/9] w-full bg-slate-950 overflow-hidden"
                   title="Click to view full uncropped Lighthouse audit screenshot"
                 >
                   <Image
-                    src="/images/projects/zenoway/lighthouse-home.png"
+                    src="/images/projects/zenoway/lighthouse-home.webp"
                     alt="Google Lighthouse audit score 99 performance 100 accessibility 100 best practices 100 SEO for zenoway.online"
                     fill
                     sizes="(max-width: 768px) 100vw, 380px"
@@ -1206,14 +1206,14 @@ export default function ZenowayCaseStudy() {
 
                 {/* Real Lighthouse Screenshot */}
                 <a
-                  href="/images/projects/zenoway/lighthouse-join.png"
+                  href="/images/projects/zenoway/lighthouse-join.webp"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block group cursor-zoom-in relative aspect-[16/9] w-full bg-slate-950 overflow-hidden"
                   title="Click to view full uncropped Lighthouse audit screenshot"
                 >
                   <Image
-                    src="/images/projects/zenoway/lighthouse-join.png"
+                    src="/images/projects/zenoway/lighthouse-join.webp"
                     alt="Google Lighthouse audit score 98 performance 100 accessibility 100 best practices 100 SEO for zenoway.online/join"
                     fill
                     sizes="(max-width: 768px) 100vw, 380px"
@@ -1262,14 +1262,14 @@ export default function ZenowayCaseStudy() {
 
                 {/* Real Lighthouse Screenshot */}
                 <a
-                  href="/images/projects/zenoway/lighthouse-jobs.png"
+                  href="/images/projects/zenoway/lighthouse-jobs.webp"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block group cursor-zoom-in relative aspect-[16/9] w-full bg-slate-950 overflow-hidden"
                   title="Click to view full uncropped Lighthouse audit screenshot"
                 >
                   <Image
-                    src="/images/projects/zenoway/lighthouse-jobs.png"
+                    src="/images/projects/zenoway/lighthouse-jobs.webp"
                     alt="Google Lighthouse audit score 97 performance 93 accessibility 100 best practices 100 SEO for zenoway.online/jobs"
                     fill
                     sizes="(max-width: 768px) 100vw, 380px"
@@ -1393,14 +1393,14 @@ export default function ZenowayCaseStudy() {
                 <span className="font-mono text-text-muted text-[11px]">24-Hour Surge Telemetry</span>
               </div>
               <a
-                href="/images/projects/zenoway/analytics-vercel.png"
+                href="/images/projects/zenoway/analytics-vercel.webp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block group cursor-zoom-in relative aspect-[16/10] w-full bg-slate-950 overflow-hidden"
                 title="Click to view full uncropped Vercel Analytics screenshot"
               >
                 <Image
-                  src="/images/projects/zenoway/analytics-vercel.png"
+                  src="/images/projects/zenoway/analytics-vercel.webp"
                   alt="Vercel Analytics dashboard showing 306 visitors, 654 page views, 128 live online, and top referrers"
                   fill
                   sizes="(max-width: 1024px) 100vw, 600px"
@@ -1425,15 +1425,15 @@ export default function ZenowayCaseStudy() {
                 <span className="font-mono text-text-muted text-[11px]">Live Geographical Distribution</span>
               </div>
               <a
-                href="/images/projects/zenoway/analytics-ga.jpg"
+                href="/images/projects/zenoway/analytics-ga.webp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block group cursor-zoom-in relative aspect-[16/10] w-full bg-slate-100 overflow-hidden"
                 title="Click to view full uncropped Google Analytics screenshot"
               >
                 <Image
-                  src="/images/projects/zenoway/analytics-ga.jpg"
-                  alt="Google Analytics Realtime Overview showing 72 active users in last 30 minutes across India cities"
+                  src="/images/projects/zenoway/analytics-ga.webp"
+                  alt="Google Analytics Realtime Overview showing 131 active users in last 30 minutes across India cities"
                   fill
                   sizes="(max-width: 1024px) 100vw, 600px"
                   className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
@@ -1442,7 +1442,7 @@ export default function ZenowayCaseStudy() {
                 />
               </a>
               <figcaption className="p-4 border-t border-border-default bg-surface-card text-xs text-text-body flex justify-between items-center">
-                <span>Verified 72 active users in 30m across Bengaluru, Mumbai, Pune, Kerala</span>
+                <span>Verified 131 active users in 30m across Bengaluru, Mumbai, Pune, Kerala</span>
                 <span className="text-text-muted font-mono">GA4 Realtime Feed</span>
               </figcaption>
             </figure>
