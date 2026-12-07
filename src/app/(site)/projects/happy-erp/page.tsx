@@ -402,6 +402,7 @@ export default function HappyERPPage() {
                       src={screen.image}
                       alt={screen.alt}
                       fill
+                      loading="eager"
                       sizes="(max-width: 768px) 100vw, 600px"
                       className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
                     />

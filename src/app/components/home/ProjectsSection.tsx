@@ -17,7 +17,7 @@ function FeaturedProject() {
       variants={fadeUp}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, amount: 0.2 }}
+      viewport={{ once: true, amount: "some" }}
       className="
         group
         relative
@@ -246,7 +246,7 @@ export default function ProjectsSection() {
           variants={fadeUp}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.3 }}
+          viewport={{ once: true, amount: "some" }}
           className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6"
         >
           <div className="max-w-2xl">
@@ -299,7 +299,7 @@ export default function ProjectsSection() {
           variants={stagger}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.1 }}
+          viewport={{ once: true, amount: "some" }}
           className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 mt-10 md:mt-12 gap-6"
         >
           {caseStudyGrid.map((project) => (
@@ -319,12 +319,12 @@ export default function ProjectsSection() {
                 <motion.div
                   initial={{ scale: 1.05, opacity: 0 }}
                   whileInView={{ scale: 1, opacity: 1 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: "some" }}
                   transition={{
-                    duration: 0.7,
+                    duration: 0.55,
                     ease: "easeOut",
                   }}
-                  className="overflow-hidden rounded-xl relative border border-border-default"
+                  className="overflow-hidden rounded-xl relative border border-border-default bg-surface-muted"
                 >
                   <Link
                     href={project.slug}
@@ -344,7 +344,7 @@ export default function ProjectsSection() {
                       alt={`${project.title} UI Project Preview`}
                       width={600}
                       height={400}
-                      loading="lazy"
+                      loading="eager"
                     />
 
                     <div className="absolute inset-0 bg-linear-to-t from-black/50 via-black/10 to-transparent" />

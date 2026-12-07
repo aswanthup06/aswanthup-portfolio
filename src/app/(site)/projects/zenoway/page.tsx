@@ -140,7 +140,8 @@ export default function ZenowayCaseStudy() {
                       muted
                       loop
                       playsInline
-                      preload="auto"
+                      preload="metadata"
+                      poster="/images/projects/zenoway/zenoway-mock.webp"
                       aria-label="Zenoway live platform preview demonstrating direct job discovery"
                     >
                       <source src="/images/projects/zenoway/hiring.mp4" type="video/mp4" />
@@ -550,7 +551,7 @@ export default function ZenowayCaseStudy() {
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
                     className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                    loading="lazy"
+                    loading="eager"
                     unoptimized
                   />
                 </a>
@@ -687,7 +688,7 @@ export default function ZenowayCaseStudy() {
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
                     className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                    loading="lazy"
+                    loading="eager"
                     unoptimized
                   />
                 </a>
@@ -721,7 +722,7 @@ export default function ZenowayCaseStudy() {
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
                     className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                    loading="lazy"
+                    loading="eager"
                     unoptimized
                   />
                 </a>
@@ -862,7 +863,7 @@ export default function ZenowayCaseStudy() {
                     fill
                     sizes="(max-width: 1024px) 100vw, 750px"
                     className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                    loading="lazy"
+                    loading="eager"
                     unoptimized
                   />
                 </a>
@@ -918,7 +919,7 @@ export default function ZenowayCaseStudy() {
                 fill
                 sizes="(max-width: 1200px) 100vw, 1100px"
                 className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                loading="lazy"
+                loading="eager"
                 unoptimized
               />
             </a>
@@ -944,7 +945,7 @@ export default function ZenowayCaseStudy() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-slate-900/5"
-                title="Click to view full 2160x2700 poster"
+                title="Click to view full poster"
               >
                 <Image
                   src="/images/projects/zenoway/poster-bold.webp"
@@ -952,7 +953,7 @@ export default function ZenowayCaseStudy() {
                   fill
                   sizes="(max-width: 768px) 100vw, 550px"
                   className="object-contain transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="lazy"
+                  loading="eager"
                   unoptimized
                 />
               </a>
@@ -969,7 +970,7 @@ export default function ZenowayCaseStudy() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-slate-900/5"
-                title="Click to view full 2160x2700 poster"
+                title="Click to view full poster"
               >
                 <Image
                   src="/images/projects/zenoway/poster-portrait.webp"
@@ -977,7 +978,7 @@ export default function ZenowayCaseStudy() {
                   fill
                   sizes="(max-width: 768px) 100vw, 550px"
                   className="object-contain transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="lazy"
+                  loading="eager"
                   unoptimized
                 />
               </a>
@@ -1031,7 +1032,7 @@ export default function ZenowayCaseStudy() {
                   fill
                   sizes="(max-width: 768px) 100vw, 380px"
                   className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="lazy"
+                  loading="eager"
                 />
               </a>
               <figcaption className="p-4 bg-surface-subtle border-t border-border-default">
@@ -1059,7 +1060,7 @@ export default function ZenowayCaseStudy() {
                   fill
                   sizes="(max-width: 768px) 100vw, 380px"
                   className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="lazy"
+                  loading="eager"
                 />
               </a>
               <figcaption className="p-4 bg-surface-subtle border-t border-border-default">
@@ -1087,7 +1088,7 @@ export default function ZenowayCaseStudy() {
                   fill
                   sizes="(max-width: 768px) 100vw, 380px"
                   className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="lazy"
+                  loading="eager"
                 />
               </a>
               <figcaption className="p-4 bg-surface-subtle border-t border-border-default">
@@ -1162,7 +1163,7 @@ export default function ZenowayCaseStudy() {
                     fill
                     sizes="(max-width: 768px) 100vw, 380px"
                     className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                    loading="lazy"
+                    loading="eager"
                     unoptimized
                   />
                 </a>
@@ -1218,7 +1219,7 @@ export default function ZenowayCaseStudy() {
                     fill
                     sizes="(max-width: 768px) 100vw, 380px"
                     className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                    loading="lazy"
+                    loading="eager"
                     unoptimized
                   />
                 </a>
@@ -1274,7 +1275,7 @@ export default function ZenowayCaseStudy() {
                     fill
                     sizes="(max-width: 768px) 100vw, 380px"
                     className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                    loading="lazy"
+                    loading="eager"
                     unoptimized
                   />
                 </a>
@@ -1405,7 +1406,7 @@ export default function ZenowayCaseStudy() {
                   fill
                   sizes="(max-width: 1024px) 100vw, 600px"
                   className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="lazy"
+                  loading="eager"
                   unoptimized
                 />
               </a>
@@ -1437,7 +1438,7 @@ export default function ZenowayCaseStudy() {
                   fill
                   sizes="(max-width: 1024px) 100vw, 600px"
                   className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="lazy"
+                  loading="eager"
                   unoptimized
                 />
               </a>

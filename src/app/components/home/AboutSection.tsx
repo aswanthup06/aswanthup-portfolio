@@ -28,7 +28,7 @@ export default function AboutSection() {
           variants={fadeUp}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.3 }}
+          viewport={{ once: true, amount: "some" }}
           className="md:flex items-end justify-between w-full"
         >
         <div>
@@ -68,7 +68,7 @@ export default function AboutSection() {
         variants={stagger}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.15 }}
+        viewport={{ once: true, amount: "some" }}
         className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:grid-rows-[1fr_auto_1fr] gap-5 w-full mt-10 md:mt-12"
       >
         {/* Box 1 */}
@@ -83,7 +83,7 @@ export default function AboutSection() {
               Profile
             </p>
 
-            <div className="w-20 h-20 border border-border-default rounded-full flex items-center justify-center mb-4 overflow-hidden">
+            <div className="w-20 h-20 border border-border-default rounded-full flex items-center justify-center mb-4 overflow-hidden bg-surface-muted">
               <Image
                 src="/images/about/me.webp"
                 alt="Aswanth UP UI Developer"

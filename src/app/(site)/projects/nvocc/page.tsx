@@ -405,6 +405,7 @@ export default function NvoccPage() {
                               src={scr.src}
                               alt={scr.alt}
                               fill
+                              loading="eager"
                               sizes="(max-width: 640px) 100vw, 350px"
                               className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
                             />
@@ -453,6 +454,7 @@ export default function NvoccPage() {
                     src="/images/projects/nvocc/ship.webp"
                     alt="Ocean freight logistics carrier"
                     fill
+                    loading="eager"
                     sizes="(max-width: 1024px) 100vw, 450px"
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />

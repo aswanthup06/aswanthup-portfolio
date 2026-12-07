@@ -20,7 +20,7 @@ export default function TestimonialCard({
       <motion.figure
         initial={{ opacity: 0, y: 14 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: "some" }}
         whileHover={{ y: -4, transition: { duration: 0.25 } }}
         transition={{
           duration: 0.45,
@@ -36,12 +36,13 @@ export default function TestimonialCard({
         />
 
         <div className="mb-5 flex items-center gap-4">
-          <div className="h-14 w-14 overflow-hidden rounded-full border border-border-default">
+          <div className="h-14 w-14 overflow-hidden rounded-full border border-border-default bg-surface-muted">
             <Image
               src={testimonial.avatar}
               alt={testimonial.name}
               width={64}
               height={64}
+              loading="eager"
               className="h-full w-full object-cover scale-110"
             />
           </div>

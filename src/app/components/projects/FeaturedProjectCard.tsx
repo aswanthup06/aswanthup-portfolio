@@ -21,7 +21,7 @@ const reveal = {
   variants: item,
   initial: "hidden",
   whileInView: "show",
-  viewport: { once: true, amount: 0.15 },
+  viewport: { once: true, amount: "some" },
 } as const;
 
 function ctaLabel(p: Project) {
@@ -56,6 +56,7 @@ export default function FeaturedProjectCard({
             src={project.image}
             alt={`${project.title} preview`}
             fill
+            loading="eager"
             sizes="(min-width: 1024px) 58vw, (min-width: 768px) 55vw, 100vw"
             className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
           />

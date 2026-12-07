@@ -57,11 +57,12 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
               className="group relative flex flex-col overflow-hidden rounded-2xl border border-border-default bg-surface-card hover:border-primary/50 transition-all duration-300 shadow-sm hover:shadow-xl hover:-translate-y-1"
             >
               {/* Thumbnail */}
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-50 border-b border-border-default">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted border-b border-border-default">
                 <Image
                   src={project.image}
                   alt={project.title}
                   fill
+                  loading="eager"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 360px"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />

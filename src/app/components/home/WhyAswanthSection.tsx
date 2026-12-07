@@ -30,7 +30,7 @@ export default function WhyAswanthSection() {
           variants={fadeUp}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.3 }}
+          viewport={{ once: true, amount: "some" }}
           className="max-w-2xl"
         >
           <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
@@ -49,7 +49,7 @@ export default function WhyAswanthSection() {
           variants={stagger}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.1 }}
+          viewport={{ once: true, amount: "some" }}
           className="bg-gray-600/10 w-full mt-10 md:mt-12 p-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 rounded-xl"
         >
           {/* Column 1: Work Approach */}
@@ -133,6 +133,7 @@ export default function WhyAswanthSection() {
               src="/images/home/bg2.webp"
               alt="UI Development Workspace"
               fill
+              loading="eager"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-105 pointer-events-none"
             />
@@ -176,6 +177,7 @@ export default function WhyAswanthSection() {
                 src="/images/home/Dashboard.webp"
                 alt="Figma to Frontend Development"
                 fill
+                loading="eager"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-105 pointer-events-none"
               />
@@ -200,6 +202,7 @@ export default function WhyAswanthSection() {
                   alt="Design to live product dashboard showcase"
                   width={480}
                   height={308}
+                  loading="eager"
                   className="w-full h-full max-h-36 sm:max-h-44 object-cover object-top rounded-xl"
                 />
               </motion.div>
@@ -296,13 +299,14 @@ export default function WhyAswanthSection() {
 
                 <motion.div
                   variants={fadeUp}
-                  className="border border-border-default rounded-xl overflow-hidden"
+                  className="border border-border-default rounded-xl overflow-hidden bg-surface-muted"
                 >
                   <Image
                     src="/images/home/kannur.webp"
                     alt="Kannur university redesign preview"
                     width={600}
                     height={330}
+                    loading="eager"
                     className="w-full h-auto object-cover"
                   />
                 </motion.div>

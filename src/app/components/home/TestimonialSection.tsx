@@ -22,7 +22,7 @@ export default function TestimonialSection() {
           variants={fadeUp}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.3 }}
+          viewport={{ once: true, amount: "some" }}
           className="max-w-2xl mb-10 md:mb-12"
         >
         <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
@@ -41,7 +41,7 @@ export default function TestimonialSection() {
         variants={stagger}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.15 }}
+        viewport={{ once: true, amount: "some" }}
         className="
           w-full
           grid
@@ -100,12 +100,13 @@ export default function TestimonialSection() {
                       delay: index * 0.1,
                     }}
                   >
-                    <div className="w-8 h-8 rounded-full border-2 border-slate-900 overflow-hidden">
+                    <div className="w-8 h-8 rounded-full border-2 border-slate-900 overflow-hidden bg-slate-800">
                       <Image
                         src={src}
                         alt={alt}
                         width={32}
                         height={32}
+                        loading="eager"
                         className="w-full h-full object-cover scale-110"
                       />
                     </div>

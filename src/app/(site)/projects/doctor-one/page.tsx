@@ -192,7 +192,8 @@ export default function DoctorOneCaseStudy() {
                     muted
                     loop
                     playsInline
-                    preload="auto"
+                    preload="metadata"
+                    poster="/images/projects/doctor-one/dr1banner.webp"
                     aria-label="Doctor ONE interactive clinical platform demonstration"
                   >
                     <source src="/videos/doctor-one/dr1.mp4" type="video/mp4" />
@@ -349,6 +350,7 @@ export default function DoctorOneCaseStudy() {
                 src="/images/projects/doctor-one/dr1banner.webp"
                 alt="Doctor ONE Telehealth Discovery Platform"
                 fill
+                loading="eager"
                 unoptimized
                 sizes="(max-width: 1280px) 100vw, 1216px"
                 className="object-cover"
@@ -363,6 +365,7 @@ export default function DoctorOneCaseStudy() {
                 src="/images/projects/doctor-one/dr1.webp"
                 alt="Doctor ONE Consultation Scheduling & Dashboard"
                 fill
+                loading="eager"
                 unoptimized
                 sizes="(max-width: 1024px) 100vw, 560px"
                 className="object-cover"
@@ -427,6 +430,7 @@ export default function DoctorOneCaseStudy() {
                 src="/images/projects/icon/Pharmacy.webp"
                 alt="Doctor ONE Digital Pharmacy Module"
                 fill
+                loading="eager"
                 unoptimized
                 sizes="(max-width: 1024px) 100vw, 560px"
                 className="object-cover"

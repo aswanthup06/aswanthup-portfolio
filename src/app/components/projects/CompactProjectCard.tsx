@@ -21,7 +21,7 @@ const reveal = {
   variants: item,
   initial: "hidden",
   whileInView: "show",
-  viewport: { once: true, amount: 0.15 },
+  viewport: { once: true, amount: "some" },
 } as const;
 
 export interface CompactProjectCardProps {
@@ -37,6 +37,7 @@ export default function CompactProjectCard({ project }: CompactProjectCardProps)
             src={project.image}
             alt={`${project.title} preview`}
             fill
+            loading="eager"
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
