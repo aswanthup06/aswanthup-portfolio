@@ -55,12 +55,6 @@ export interface Principle {
   text: string;
 }
 
-export interface AboutStat {
-  to: number;
-  suffix?: string;
-  label: string;
-}
-
 export interface ToolItem {
   name: string;
   Icon: React.ComponentType<{ className?: string }>;

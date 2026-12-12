@@ -13,7 +13,6 @@ import {
 } from "react-icons/si";
 import { FaRulerCombined, FaPuzzlePiece, FaPencil } from "react-icons/fa6";
 import CursorIcon from "../components/ui/icons/CursorIcon";
-import { FEATURED, LIVE_SITES, DESIGN_WORK } from "./projects";
 import type {
   Chapter,
   ChapterKind,
@@ -21,7 +20,6 @@ import type {
   Principle,
   Award,
   ToolItem,
-  AboutStat,
 } from "@/types";
 
 export const TOOLS: ToolItem[] = [
@@ -38,13 +36,6 @@ export const TOOLS: ToolItem[] = [
   { name: "ChatGPT", Icon: SiOpenai },
   { name: "Framer Motion", Icon: SiFramer },
   { name: "Git", Icon: SiGit },
-];
-
-export const ABOUT_STATS: AboutStat[] = [
-  { to: 3, suffix: "+", label: "Years building UI" },
-  { to: FEATURED.length, suffix: "", label: "Product case studies" },
-  { to: LIVE_SITES.length, suffix: "", label: "Live client websites" },
-  { to: DESIGN_WORK.length, suffix: "", label: "Visual & icon systems" },
 ];
 
 export const KIND_CONFIG: Record<

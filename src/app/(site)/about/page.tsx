@@ -5,7 +5,6 @@ import { Container } from "../../components/ui";
 import {
   AboutHero,
   AboutMarquee,
-  AboutStats,
   AboutJourney,
   AboutPrinciples,
   AboutWorkbench,
@@ -30,7 +29,6 @@ export default function About() {
         <Container>
           <AboutHero />
           <AboutMarquee />
-          <AboutStats />
           <AboutJourney />
           <AboutPrinciples />
           <AboutWorkbench />
