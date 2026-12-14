@@ -104,7 +104,7 @@ export default function WhyAswanthSection() {
                 <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-5">
                   <div>
                     <h4 className="text-sm sm:text-base font-semibold leading-snug">
-                      UI Developer &amp; Designer
+                      UI Developer &middot; Design-to-Code
                     </h4>
 
                     <p className="text-xs text-white/60 mt-1">

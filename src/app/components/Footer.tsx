@@ -110,7 +110,7 @@ export default function Footer() {
                       </h4>
 
                       <p className="text-sm text-text-muted">
-                        UI Developer &amp; Designer
+                        UI Developer &middot; Design-to-Code
                       </p>
                     </div>
                   </motion.div>

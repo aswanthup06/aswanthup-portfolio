@@ -29,12 +29,12 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Aswanth UP | UI Developer & UI/UX Designer",
+    default: "Aswanth UP | UI Developer · Design-to-Code",
     template: "%s | Aswanth UP",
   },
 
   description:
-    "Portfolio of Aswanth UP, a UI Developer and UI/UX Designer specializing in React, Next.js, Tailwind CSS, web applications, and modern user experiences.",
+    "Portfolio of Aswanth UP, a UI Developer with a strong UX design background, specializing in React, Next.js, Tailwind CSS, web applications, and modern user experiences.",
 
   keywords: [
     "Aswanth UP",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     siteName: "Aswanth UP Portfolio",
     locale: "en_US",
 
-    title: "Aswanth UP | UI Developer & UI/UX Designer",
+    title: "Aswanth UP | UI Developer · Design-to-Code",
 
     description:
       "Explore the portfolio of Aswanth UP featuring UI/UX design, web development, React, Next.js, and modern digital experiences.",
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
         secureUrl: ogImage,
         width: 1200,
         height: 630,
-        alt: "Aswanth UP — UI Developer & UI/UX Designer",
+        alt: "Aswanth UP — UI Developer · Design-to-Code",
         type: "image/jpeg",
       },
     ],
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Aswanth UP | UI Developer & UI/UX Designer",
+    title: "Aswanth UP | UI Developer · Design-to-Code",
 
     description:
       "Portfolio showcasing UI/UX design, React development, Next.js projects, and modern digital experiences.",
@@ -102,7 +102,7 @@ export const metadata: Metadata = {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "Aswanth UP — UI Developer & UI/UX Designer",
+        alt: "Aswanth UP — UI Developer · Design-to-Code",
       },
     ],
   },

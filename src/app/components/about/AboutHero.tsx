@@ -302,7 +302,7 @@ export default function AboutHero() {
           variants={item}
           className="mt-5 max-w-lg text-sm leading-relaxed text-text-body sm:text-base"
         >
-          I’m Aswanth, a UI Developer and Designer from Kozhikode, Kerala,
+          I’m Aswanth, a UI Developer with a strong UX design background from Kozhikode, Kerala,
           with a BSc in Computer Science. I turn Figma design systems into
           fast, accessible React and Next.js applications, obsessing over
           spacing, states, and visual consistency.

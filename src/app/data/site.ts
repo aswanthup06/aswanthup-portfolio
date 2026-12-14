@@ -2,7 +2,7 @@ import type { SiteConfig } from "@/types";
 
 export const SITE_CONFIG: SiteConfig = {
   name: "Aswanth UP",
-  role: "UI Developer & UI/UX Designer",
+  role: "UI Developer · Design-to-Code",
   location: "Kozhikode, Kerala",
   experienceYears: "3+",
   email: "aswanthup06@gmail.com",
