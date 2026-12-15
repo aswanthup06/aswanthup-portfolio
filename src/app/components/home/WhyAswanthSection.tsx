@@ -270,11 +270,25 @@ export default function WhyAswanthSection() {
 
               <motion.div
                 variants={stagger}
-                className="space-y-3 mt-8"
+                className="space-y-4 mt-8"
               >
                 <motion.div
                   variants={fadeUp}
-                  className="border border-border-default bg-surface-subtle rounded-xl p-4 flex items-center justify-between gap-2"
+                  className="border border-border-default rounded-xl overflow-hidden bg-surface-muted"
+                >
+                  <Image
+                    src="/images/home/kannur.webp"
+                    alt="Kannur university redesign preview"
+                    width={600}
+                    height={330}
+                    loading="eager"
+                    className="w-full h-auto object-cover"
+                  />
+                </motion.div>
+
+                <motion.div
+                  variants={fadeUp}
+                  className="py-1 flex items-center justify-between gap-2"
                 >
                   <div>
                     <h4 className="text-base font-semibold leading-snug text-text-primary">
@@ -299,21 +313,7 @@ export default function WhyAswanthSection() {
 
                 <motion.div
                   variants={fadeUp}
-                  className="border border-border-default rounded-xl overflow-hidden bg-surface-muted"
-                >
-                  <Image
-                    src="/images/home/kannur.webp"
-                    alt="Kannur university redesign preview"
-                    width={600}
-                    height={330}
-                    loading="eager"
-                    className="w-full h-auto object-cover"
-                  />
-                </motion.div>
-
-                <motion.div
-                  variants={fadeUp}
-                  className="border border-primary-border bg-primary-subtle rounded-xl p-4 flex items-center justify-between gap-2"
+                  className="py-1 flex items-center justify-between gap-2"
                 >
                   <div>
                     <h4 className="text-base font-semibold leading-snug text-text-primary">

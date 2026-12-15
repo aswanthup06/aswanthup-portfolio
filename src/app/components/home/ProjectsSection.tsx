@@ -62,27 +62,6 @@ function FeaturedProject() {
           <div className="absolute inset-0 bg-linear-to-t from-black/50 via-black/5 to-transparent lg:bg-linear-to-r" />
         </Link>
 
-        <span
-          className="
-            absolute
-            bottom-4
-            left-4
-            px-3
-            py-1
-            rounded-md
-            bg-black
-            border
-            border-white/10
-            backdrop-blur-md
-            text-xs
-            text-white
-            tracking-wide
-            pointer-events-none
-          "
-        >
-          Own Project
-        </span>
-
         <div
           className="
             absolute

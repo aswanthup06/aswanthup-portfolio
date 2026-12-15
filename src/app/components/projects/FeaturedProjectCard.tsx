@@ -66,8 +66,7 @@ export default function FeaturedProjectCard({
       <div className="flex flex-col justify-center md:col-span-5">
         <div className="flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-text-muted">
           <span className="font-mono">0{index + 1}</span>
-          <span aria-hidden="true" className="h-px w-6 bg-primary/40" />
-          {project.role}
+          <span>{project.role}</span>
         </div>
 
         <h3 className="mt-3 text-2xl font-bold text-text-primary md:text-3xl">

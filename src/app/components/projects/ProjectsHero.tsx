@@ -243,16 +243,6 @@ export default function ProjectsHero() {
             <MdOutlineArrowOutward aria-hidden="true" className="text-base" />
           </button>
         </motion.div>
-
-        {/* Proof strip */}
-        <motion.dl
-          variants={item}
-          className="mx-auto mt-8 grid w-full max-w-md grid-cols-3 gap-3 sm:gap-6 lg:mx-0"
-        >
-          <Stat to={FEATURED.length} label="Case studies" />
-          <Stat to={LIVE_SITES.length} label="Live websites" />
-          <Stat to={DESIGN_WORK.length} label="Visual systems" />
-        </motion.dl>
       </motion.div>
 
       <ShotStack />

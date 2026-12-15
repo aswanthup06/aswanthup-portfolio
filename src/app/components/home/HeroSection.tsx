@@ -113,15 +113,13 @@ export default function HeroSection() {
               </Link>
             </motion.div>
 
-            {/* Proof strip */}
-            <motion.dl
+            <motion.p
               variants={item}
-              className="mt-9 grid grid-cols-3 gap-3 sm:gap-6 text-left"
+              className="mt-7 text-sm font-medium text-text-muted"
             >
-              <Stat to={3} suffix="+" label="Years building UI" />
-              <Stat to={FEATURED.length} label="Product case studies" />
-              <Stat to={LIVE_SITES.length} label="Live client websites" />
-            </motion.dl>
+              <span className="text-text-primary font-semibold">3+ years</span>{" "}
+              experience building production UI
+            </motion.p>
 
             {/* Tech */}
             <motion.ul
