@@ -274,7 +274,7 @@ export default function WhyAswanthSection() {
               >
                 <motion.div
                   variants={fadeUp}
-                  className="border border-border-default rounded-xl overflow-hidden bg-surface-muted"
+                  className="border border-border-default rounded-lg overflow-hidden bg-surface-muted"
                 >
                   <Image
                     src="/images/home/kannur.webp"
