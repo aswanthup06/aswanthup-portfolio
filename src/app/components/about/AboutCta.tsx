@@ -103,7 +103,7 @@ export default function AboutCta() {
       <div className="relative grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
         {/* Copy */}
         <div>
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
             Let’s work together
           </p>
 

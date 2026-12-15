@@ -33,7 +33,7 @@ export default function WhyAswanthSection() {
           viewport={{ once: true, amount: "some" }}
           className="max-w-2xl"
         >
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
             Why Aswanth?
           </p>
 
@@ -148,7 +148,7 @@ export default function WhyAswanthSection() {
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs tracking-wider uppercase text-primary font-semibold">
+                  <p className="text-xs tracking-wider uppercase text-text-muted font-semibold">
                     Figma To Code
                   </p>
 
@@ -252,7 +252,7 @@ export default function WhyAswanthSection() {
               <div>
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-xs tracking-wider uppercase text-primary font-semibold">
+                    <p className="text-xs tracking-wider uppercase text-text-muted font-semibold">
                       Concept Redesign
                     </p>
 

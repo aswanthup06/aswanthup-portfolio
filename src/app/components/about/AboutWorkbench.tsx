@@ -76,7 +76,7 @@ export default function AboutWorkbench() {
                     isHighlight ? "pr-44 sm:pr-48 md:pr-0 lg:pr-48" : ""
                   }`}
                 >
-                  <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                  <span className="text-xs font-bold uppercase tracking-wider text-text-muted">
                     {group.kicker}
                   </span>
                 </div>

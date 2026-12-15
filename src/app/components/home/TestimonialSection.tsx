@@ -25,7 +25,7 @@ export default function TestimonialSection() {
           viewport={{ once: true, amount: "some" }}
           className="max-w-2xl mb-10 md:mb-12"
         >
-        <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+        <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
           Testimonials
         </p>
 
@@ -61,13 +61,11 @@ export default function TestimonialSection() {
             justify-between
             rounded-xl
             border
-            border-white/10
-            bg-gradient-to-br
-            from-slate-900
-            to-slate-950
+            border-border-default
+            bg-surface-card
             p-6
             md:p-8
-            text-white
+            text-text-primary
           "
         >
           <div>
@@ -114,7 +112,7 @@ export default function TestimonialSection() {
                 ))}
               </div>
 
-              <span className="text-xs text-gray-300">
+              <span className="text-xs text-text-body">
                 Colleague &amp; client feedback
               </span>
             </motion.div>
@@ -123,19 +121,19 @@ export default function TestimonialSection() {
               Trusted by teams I&apos;ve built with
             </h3>
 
-            <p className="text-gray-300 text-sm leading-relaxed mt-4 max-w-sm">
+            <p className="text-text-body text-sm leading-relaxed mt-4 max-w-sm">
               Trusted by founders, directors, and full-stack engineers across
               healthcare, logistics, and SaaS builds.
             </p>
           </div>
 
           <div className="pt-8">
-            <div className="mb-6 border-t border-white/10 pt-5">
-              <p className="text-base font-semibold text-white">
+            <div className="mb-6 border-t border-border-default pt-5">
+              <p className="text-base font-semibold text-text-primary">
                 {TESTIMONIALS.length} recommendations
               </p>
 
-              <p className="text-xs text-gray-400 mt-1">
+              <p className="text-xs text-text-muted mt-1">
                 Verified project &amp; LinkedIn recommendations
               </p>
             </div>
@@ -166,7 +164,7 @@ export default function TestimonialSection() {
               href="https://www.linkedin.com/in/aswanthup/"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 inline-flex w-full items-center justify-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors"
+              className="mt-3 inline-flex w-full items-center justify-center gap-1.5 text-xs text-text-muted hover:text-text-primary transition-colors"
             >
               View work history on LinkedIn
               <MdOutlineArrowOutward aria-hidden="true" />

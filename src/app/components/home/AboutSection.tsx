@@ -32,7 +32,7 @@ export default function AboutSection() {
           className="md:flex items-end justify-between w-full"
         >
         <div>
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
             About Me
           </p>
 
@@ -79,7 +79,7 @@ export default function AboutSection() {
           className="bg-surface-card md:col-span-1 lg:row-span-3 border border-border-default rounded-xl p-5 sm:p-6 hover:shadow-xl flex flex-col justify-between duration-500"
         >
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-primary mb-4">
+            <p className="text-xs font-semibold uppercase tracking-wider text-text-muted mb-4">
               Profile
             </p>
 
@@ -136,7 +136,7 @@ export default function AboutSection() {
           className="bg-surface-card rounded-xl p-5 sm:p-6 border border-border-default hover:shadow-xl flex flex-col justify-between md:col-span-1 lg:row-span-2 h-full"
         >
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
               Shipped Work
             </p>
 
@@ -187,7 +187,7 @@ export default function AboutSection() {
           </motion.div>
 
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
               Workflow
             </p>
 
@@ -208,7 +208,7 @@ export default function AboutSection() {
           className="bg-surface-card rounded-xl p-5 sm:p-6 border border-border-default hover:shadow-lg h-full flex flex-col justify-between md:col-span-1"
         >
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
               Component Architecture
             </p>
 
@@ -244,7 +244,7 @@ export default function AboutSection() {
           className="bg-surface-card rounded-xl p-5 sm:p-6 border border-border-default hover:shadow-xl flex flex-wrap items-center justify-between gap-4 md:col-span-2 lg:col-span-2"
         >
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
               Connect
             </p>
 

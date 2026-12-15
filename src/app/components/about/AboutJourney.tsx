@@ -42,7 +42,7 @@ export default function AboutJourney() {
     >
       <div className="lg:sticky lg:top-28 lg:self-start">
         <motion.div variants={item} {...inView}>
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
             My Journey
           </p>
           <h2

@@ -33,7 +33,7 @@ export default function ProjectsCta() {
       className="mt-16 md:mt-24 flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between"
     >
       <div className="max-w-2xl text-left">
-        <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+        <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
           Have a project in mind?
         </p>
         <h2

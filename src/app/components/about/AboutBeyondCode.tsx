@@ -30,7 +30,7 @@ export default function AboutBeyondCode() {
     >
       <div className="rounded-2xl border border-border-default bg-surface-subtle p-6 sm:p-8">
         <div className="max-w-2xl">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-text-muted">
             <span>Beyond Code</span>
             <span aria-hidden="true" className="text-border-strong">
               ·

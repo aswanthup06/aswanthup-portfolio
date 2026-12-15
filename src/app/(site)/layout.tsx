@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
-import { Space_Grotesk } from "next/font/google";
+import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
@@ -16,10 +17,21 @@ import ClarityAnalytics from "../components/ClarityAnalytics";
 
 import "../globals.css";
 
-const spaceGrotesk = Space_Grotesk({
+const inter = Inter({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-space-grotesk",
+  variable: "--font-inter",
+});
+
+const creatoDisplay = localFont({
+  src: [
+    { path: "../fonts/creato-display/CreatoDisplay-Regular.otf", weight: "400", style: "normal" },
+    { path: "../fonts/creato-display/CreatoDisplay-Medium.otf", weight: "500", style: "normal" },
+    { path: "../fonts/creato-display/CreatoDisplay-Bold.otf", weight: "700", style: "normal" },
+    { path: "../fonts/creato-display/CreatoDisplay-ExtraBold.otf", weight: "800", style: "normal" },
+  ],
+  display: "swap",
+  variable: "--font-creato-display",
 });
 
 const siteUrl = "https://www.aswanthup.online";
@@ -132,7 +144,7 @@ export default function RootLayout({
       lang="en"
       data-theme="obsidian"
       data-radius="rounded"
-      className={spaceGrotesk.variable}
+      className={`${inter.variable} ${creatoDisplay.variable}`}
       suppressHydrationWarning
     >
       <head>
@@ -142,7 +154,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${spaceGrotesk.className} ${spaceGrotesk.variable}`}>
+      <body className={`${inter.className} ${inter.variable} ${creatoDisplay.variable}`}>
         <ThemeProvider>
           <GlobalSmoothScroll />
           <ModalProvider>

@@ -2,7 +2,14 @@
 
 import React, { createContext, useContext, useEffect, useState, ReactNode } from "react";
 
-export type ThemeId = "emerald" | "blue" | "indigo" | "terracotta" | "obsidian";
+export type ThemeId =
+  | "emerald"
+  | "blue"
+  | "obsidian"
+  | "darkroom"
+  | "newsprint"
+  | "oxblood"
+  | "graphite";
 export type RadiusMode = "small" | "rounded";
 
 export interface ThemeOption {
@@ -17,49 +24,68 @@ export interface ThemeOption {
 
 export const THEMES: ThemeOption[] = [
   {
+    id: "blue",
+    name: "Prussian & Mist",
+    description: "Cool mist & steel-ocean blue",
+    primary: "#1B4965",
+    secondary: "#5FA8D3",
+    surface: "#ECEFF2",
+  },
+  {
     id: "obsidian",
-    name: "Midnight Obsidian",
-    description: "Dark mode with emerald glow",
-    primary: "#10b981",
-    secondary: "#2dd4bf",
-    surface: "#090d16",
+    name: "Moss & Charcoal",
+    description: "Dark charcoal-moss with viridian sage",
+    primary: "#52B788",
+    secondary: "#95D5B2",
+    surface: "#0B0E0C",
     isDark: true,
   },
   {
     id: "emerald",
-    name: "Emerald Stone",
-    description: "Warm alabaster & forest green",
-    primary: "#059669",
-    secondary: "#14b8a6",
-    surface: "#f0f3f1",
+    name: "Pine & Linen",
+    description: "Warm linen & deep pine green",
+    primary: "#1F4D3A",
+    secondary: "#6B8F71",
+    surface: "#F2F1EC",
   },
   {
-    id: "blue",
-    name: "Classic Blue",
-    description: "Cool slate & sky blue",
-    primary: "#3b82f6",
-    secondary: "#06b6d4",
-    surface: "#f1f5f9",
+    id: "darkroom",
+    name: "Darkroom",
+    description: "Warm dark with vermilion & sand",
+    primary: "#F26B3A",
+    secondary: "#E6C98F",
+    surface: "#0E0D0B",
+    isDark: true,
   },
   {
-    id: "indigo",
-    name: "Electric Indigo",
-    description: "Cool slate & indigo-violet",
-    primary: "#4f46e5",
-    secondary: "#8b5cf6",
-    surface: "#f0f3f9",
+    id: "newsprint",
+    name: "Newsprint",
+    description: "Editorial warm paper & signal red",
+    primary: "#D9421C",
+    secondary: "#1F4D3A",
+    surface: "#F4F0E8",
   },
   {
-    id: "terracotta",
-    name: "Warm Terracotta",
-    description: "Editorial cream & burnt orange",
-    primary: "#ea580c",
-    secondary: "#d97706",
-    surface: "#f5efe8",
+    id: "oxblood",
+    name: "Oxblood & Cream",
+    description: "Moody dark with apricot & sage",
+    primary: "#E8946A",
+    secondary: "#A9B98B",
+    surface: "#140B0C",
+    isDark: true,
+  },
+  {
+    id: "graphite",
+    name: "Graphite & Chartreuse",
+    description: "Cool dark with chartreuse accent",
+    primary: "#C6F432",
+    secondary: "#ECEDEA",
+    surface: "#0F1012",
+    isDark: true,
   },
 ];
 
-export const DEFAULT_THEME: ThemeId = "obsidian";
+export const DEFAULT_THEME: ThemeId = "blue";
 export const DEFAULT_RADIUS: RadiusMode = "rounded";
 const STORAGE_KEY = "portfolio-theme";
 const RADIUS_STORAGE_KEY = "portfolio-radius";

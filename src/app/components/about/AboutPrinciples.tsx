@@ -48,7 +48,7 @@ export default function AboutPrinciples() {
               0{i + 1}
             </span>
 
-            <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-primary">
+            <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-text-muted">
               {tag}
             </p>
             <h3 className="mt-1 text-lg font-bold text-text-primary">

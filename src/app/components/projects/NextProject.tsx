@@ -17,7 +17,7 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
         {/* Section Header */}
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8 md:mb-10">
           <div>
-            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary mb-2">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-text-muted mb-2">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               <span>Selected Work</span>
             </div>

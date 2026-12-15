@@ -48,7 +48,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
       >
         <div className="max-w-2xl">
           {kicker && (
-            <div className="mb-2 text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+            <div className="mb-2 text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
               {typeof kicker === "string" ? <span>{kicker}</span> : kicker}
             </div>
           )}
@@ -95,7 +95,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
       {kicker && (
         <div className="inline-block mb-2.5">
           {typeof kicker === "string" ? (
-            <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+            <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
               {kicker}
             </p>
           ) : (

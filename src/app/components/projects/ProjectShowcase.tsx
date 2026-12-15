@@ -121,7 +121,7 @@ export default function ProjectShowcase({
           {/* Right Column: Editorial Details */}
           <div className="lg:col-span-7 flex flex-col justify-center">
             {/* Category Tag / Eyebrow */}
-            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary mb-3">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-text-muted mb-3">
               <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
               {eyebrow}
             </div>

@@ -250,7 +250,7 @@ export default function ProjectsSection() {
           className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6"
         >
           <div className="max-w-2xl">
-            <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-primary">
+            <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-text-muted">
               Projects
             </p>
 
