@@ -9,9 +9,9 @@ import {
   ArrowUpRight,
   RotateCcw,
   SendHorizontal,
-  Sparkles,
   X,
 } from "lucide-react";
+import { HiSparkles } from "react-icons/hi2";
 import { useContactModal } from "../context/ContactModalContext";
 import { useModal } from "../context/ModalContext";
 import { useTheme } from "../context/ThemeContext";
@@ -45,7 +45,7 @@ function AssistantAvatar({ showSparkBadge = false }: { showSparkBadge?: boolean 
           aria-hidden="true"
           className="absolute -bottom-0.5 -right-0.5 h-4 w-4 rounded-full bg-brand-gradient ring-2 ring-surface-card flex items-center justify-center text-white"
         >
-          <Sparkles className="h-2.5 w-2.5 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
+          <HiSparkles className="h-2.5 w-2.5 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
         </span>
       )}
     </span>

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion, type Variants } from "framer-motion";
-import { Sparkles } from "lucide-react";
+import { HiSparkles } from "react-icons/hi2";
 import { PREMIUM_EASE } from "../../lib/animations";
 import { TOOLKIT_GROUPS } from "../../data/about";
 import SectionHeading from "../ui/SectionHeading";
@@ -64,8 +64,8 @@ export default function AboutWorkbench() {
               }`}
             >
               {isHighlight && (
-                <div className="absolute -top-[1px] -translate-y-1/2 right-4 sm:right-6 inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1 sm:py-1.5 text-xs font-semibold text-[var(--color-btn-primary-text,#ffffff)] shadow-sm select-none">
-                  <Sparkles className="h-3.5 w-3.5 shrink-0" />
+                <div className="absolute -top-[1px] -translate-y-1/2 right-4 sm:right-6 inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1 sm:py-1.5 text-xs font-medium text-[var(--color-btn-primary-text,#ffffff)] shadow-sm select-none">
+                  <HiSparkles className="h-3.5 w-3.5 shrink-0" />
                   Productivity Multiplier
                 </div>
               )}
