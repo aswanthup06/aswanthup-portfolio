@@ -187,7 +187,7 @@ export default function ProjectsHero() {
   return (
     <section
       aria-label="Introduction"
-      className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8 overflow-x-clip py-4 sm:py-6"
+      className="grid items-start gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10 overflow-x-clip"
     >
       <motion.div
         variants={container}
@@ -243,6 +243,15 @@ export default function ProjectsHero() {
             <MdOutlineArrowOutward aria-hidden="true" className="text-base" />
           </button>
         </motion.div>
+
+        <motion.ul
+          variants={item}
+          className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-text-muted lg:justify-start"
+        >
+          <li>Design Systems</li>
+          <li>Figma to React</li>
+          <li>Production UI</li>
+        </motion.ul>
       </motion.div>
 
       <ShotStack />

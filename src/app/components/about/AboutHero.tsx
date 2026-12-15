@@ -271,7 +271,7 @@ export default function AboutHero() {
   return (
     <section
       aria-label="Introduction"
-      className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10"
+      className="grid items-start gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10"
     >
       <motion.div
         variants={container}
