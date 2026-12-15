@@ -37,7 +37,7 @@ export const THEMES: ThemeOption[] = [
     description: "Dark charcoal-moss with viridian sage",
     primary: "#52B788",
     secondary: "#95D5B2",
-    surface: "#0B0E0C",
+    surface: "#0F1012",
     isDark: true,
   },
   {

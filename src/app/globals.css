@@ -7,7 +7,7 @@
 :root,
 [data-theme="obsidian"] {
   color-scheme: dark;
-  --background: #0B0E0C;
+  --background: #0F1012;
   --foreground: #ECEFE9;
   --text-para: rgba(236, 239, 233, 0.1);
 
@@ -31,15 +31,15 @@
   --color-text-accent: #74C69D;
   --color-text-inverse: #ffffff;
 
-  --color-border-default: #232B24;
-  --color-border-subtle: #191F1A;
-  --color-border-strong: #354137;
+  --color-border-default: #26272B;
+  --color-border-subtle: #1B1C20;
+  --color-border-strong: #393B42;
   --color-border-accent: rgba(116, 198, 157, 0.45);
   --color-border-glass: rgba(35, 43, 36, 0.85);
 
-  --color-surface-card: #131814;
-  --color-surface-subtle: #0F1310;
-  --color-surface-muted: #1D241E;
+  --color-surface-card: #17181B;
+  --color-surface-subtle: #131417;
+  --color-surface-muted: #222328;
   --surface-glass: rgba(19, 24, 20, 0.88);
   --surface-glass-card: rgba(19, 24, 20, 0.85);
   --surface-border: rgba(35, 43, 36, 0.85);
