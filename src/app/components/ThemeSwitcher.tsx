@@ -68,7 +68,8 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
         <span
           className="h-3.5 w-3.5 rounded-full border border-black/15 shrink-0"
           style={{
-            background: `linear-gradient(135deg, ${activeTheme.primary}, ${activeTheme.secondary})`,
+            background:
+              "linear-gradient(135deg, var(--color-brand-primary), var(--color-brand-secondary))",
           }}
         />
         {!compact && (
