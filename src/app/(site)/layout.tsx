@@ -34,18 +34,17 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Portfolio of Aswanth UP, a UI Developer with a strong UX design background, specializing in React, Next.js, Tailwind CSS, web applications, and modern user experiences.",
+    "Portfolio of Aswanth UP, a UI Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and design-to-code implementation.",
 
   keywords: [
     "Aswanth UP",
     "UI Developer",
-    "UI Designer",
-    "UI UX Designer",
+    "Design-to-Code",
+    "TypeScript",
     "React Developer",
     "Next.js Developer",
     "Tailwind CSS",
     "Frontend Developer",
-    "Web Designer",
     "Web Developer",
     "Portfolio",
     "Kozhikode",
@@ -75,7 +74,7 @@ export const metadata: Metadata = {
     title: "Aswanth UP | UI Developer · Design-to-Code",
 
     description:
-      "Explore the portfolio of Aswanth UP featuring UI/UX design, web development, React, Next.js, and modern digital experiences.",
+      "Explore the portfolio of Aswanth UP featuring React, Next.js, TypeScript, Tailwind CSS, and design-to-code web applications.",
 
     images: [
       {
@@ -95,7 +94,7 @@ export const metadata: Metadata = {
     title: "Aswanth UP | UI Developer · Design-to-Code",
 
     description:
-      "Portfolio showcasing UI/UX design, React development, Next.js projects, and modern digital experiences.",
+      "Portfolio showcasing React, Next.js, TypeScript, and design-to-code frontend development.",
 
     images: [
       {
