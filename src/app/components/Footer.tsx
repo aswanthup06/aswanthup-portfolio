@@ -86,23 +86,30 @@ export default function Footer() {
                     variants={itemVariants}
                     className="flex items-center gap-4"
                   >
-                    <motion.div
-                      whileHover={{
-                        scale: 1.08,
-                        rotate: 5,
-                      }}
-                      transition={{
-                        type: "spring",
-                        stiffness: 300,
-                      }}
-                      className="
-                        btn-primary
-                        h-12 w-12 rounded-xl
-                        flex items-center justify-center
-                      "
+                    <Link
+                      href="/"
+                      aria-label="Home"
+                      className="cursor-pointer"
                     >
-                      <BsGlobe className="text-md" />
-                    </motion.div>
+                      <motion.div
+                        whileHover={{
+                          scale: 1.08,
+                          rotate: 5,
+                        }}
+                        transition={{
+                          type: "spring",
+                          stiffness: 300,
+                        }}
+                        className="
+                          btn-primary
+                          h-12 w-12 rounded-xl
+                          flex items-center justify-center
+                          cursor-pointer
+                        "
+                      >
+                        <BsGlobe aria-hidden="true" className="text-md" />
+                      </motion.div>
+                    </Link>
 
                     <div>
                       <h4 className="text-lg font-semibold text-text-primary">
@@ -110,7 +117,7 @@ export default function Footer() {
                       </h4>
 
                       <p className="text-sm text-text-muted">
-                        UI Developer &middot; Design-to-Code
+                        UI Developer &middot; React &amp; Next.js
                       </p>
                     </div>
                   </motion.div>
@@ -119,9 +126,9 @@ export default function Footer() {
                     variants={itemVariants}
                     className="text-sm leading-relaxed text-text-body mt-6"
                   >
-                    Passionate about crafting clean digital experiences through
-                    modern UI development, component design systems, responsive
-                    interfaces, and scalable design thinking.
+                    Building fast, accessible interfaces, component systems, and
+                    production web apps in React, Next.js, TypeScript, and
+                    Tailwind CSS.
                   </motion.p>
                 </motion.div>
                 <motion.div
@@ -300,7 +307,7 @@ export default function Footer() {
 
                 <div className="flex items-center gap-5 text-sm text-text-muted">
                   <span className="text-xs text-text-caption hidden sm:inline">
-                    Designed &amp; Built with Next.js &amp; Tailwind CSS
+                    Built with Next.js, TypeScript &amp; Tailwind CSS
                   </span>
                   <button
                     type="button"

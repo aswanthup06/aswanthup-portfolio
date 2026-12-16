@@ -7,16 +7,17 @@ export const PROJECTS: Project[] = [
   {
     title: "Zenoway",
     slug: "/projects/zenoway",
+    liveUrl: "https://www.zenoway.online/",
     kind: "case-study",
     featured: true,
-    role: "Founder · Design & UI Development",
+    role: "Creator · UI & Full-Stack Developer",
     summary:
-      "My own job portal, built end to end by myself, from product idea and UI/UX design to the live site.",
+      "A zero-friction job platform built end-to-end—covering a Tailwind v4 design system, dual-pane job workbench, Supabase backend, and Gemini AI tools.",
     description:
-      "A career portal that skips accounts and application forms in favor of one action — a direct email to HR. Designed and built end to end, from job discovery through the admin dashboard.",
-    category: ["Web Application", "UI Design"],
+      "A live career portal built for fast, direct-to-HR job discovery—removing multi-step application forms with 1-click HR email copy, a dual-pane desktop workbench, admin dashboard, and Gemini AI tools on Next.js and Supabase.",
+    category: ["Web Application", "UI Development", "Full-Stack"],
     image: "/images/projects/zenoway/zenoway-mock.webp",
-    tech: ["NextJS", "Tailwind CSS"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Gemini API"],
     type: "Own Project · Career Platform",
   },
   {
@@ -24,14 +25,14 @@ export const PROJECTS: Project[] = [
     slug: "/projects/happy-erp",
     kind: "case-study",
     featured: true,
-    role: "UI Design & UI Development",
+    role: "UI Development",
     summary:
       "An ERP platform for toy businesses covering inventory, orders and billing in one place.",
     description:
       "Enterprise ERP system built to replace spreadsheet workflows with structured inventory tables, order flows, and real-time operational views.",
     category: ["Web Application", "UI Design"],
     image: "/images/projects/happy-erp/happy-erp-hero.webp",
-    tech: ["ReactJS", "Bootstrap 5"],
+    tech: ["React", "Bootstrap 5"],
     type: "Chaavie Solutions · Dashboard & Website",
   },
   {
@@ -46,7 +47,7 @@ export const PROJECTS: Project[] = [
       "Ocean freight and vessel logistics platform featuring export, import, and container maintenance dashboards translated directly from Figma.",
     category: ["Web Application"],
     image: "/images/projects/nvocc/nvocc-hero.webp",
-    tech: ["NextJS", "Tailwind CSS"],
+    tech: ["Next.js", "Tailwind CSS"],
     type: "6solve (via Chaavie) · Dashboard",
   },
   {
@@ -54,14 +55,14 @@ export const PROJECTS: Project[] = [
     slug: "/projects/doctor-one",
     kind: "case-study",
     featured: true,
-    role: "UI Design & UI Development",
+    role: "UI Development",
     summary:
       "A healthcare-focused digital platform simplifying patient interactions, appointments, and medical record accessibility.",
     description:
       "Healthcare consultation and clinic management platform designed for clear patient scheduling, prescription access, and mobile booking.",
     category: ["Web Application", "UI Design"],
     image: "/images/projects/doctor-one/dr1.webp",
-    tech: ["ReactJS", "Tailwind CSS"],
+    tech: ["React", "Tailwind CSS"],
     type: "Chaavie Solutions · Dashboard & Website",
   },
 

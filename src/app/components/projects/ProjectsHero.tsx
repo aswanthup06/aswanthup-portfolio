@@ -156,7 +156,7 @@ function ShotStack() {
         duration={5}
         delay={0.9}
       >
-        <SiFigma className="text-red-500" /> Designed in Figma
+        <SiFigma className="text-red-500" /> Figma to Code
       </Sticker>
 
       <Sticker
@@ -203,14 +203,14 @@ export default function ProjectsHero() {
             <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-full bg-primary opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
           </span>
-          Selected Work · Design to production
+          Selected Work · UI Development
         </motion.div>
 
         {/* h1 stays static so it never delays LCP */}
         <h1 className="text-3xl font-semibold leading-[1.08] tracking-tight text-text-primary sm:text-4xl lg:text-5xl xl:text-[56px]">
-          Products I designed
+          Interfaces &amp; products
           <span className="mt-1.5 block text-brand-gradient">
-            and built.
+            I’ve built.
           </span>
         </h1>
 
@@ -218,8 +218,9 @@ export default function ProjectsHero() {
           variants={item}
           className="mt-5 max-w-lg text-sm leading-relaxed text-text-body sm:text-base"
         >
-          Case studies, live client sites, and visual systems—showing both the
-          Figma architecture and the shipped React &amp; Next.js code.
+          Case studies, live client sites, and full-stack builds—from component
+          systems and production UI in React &amp; Next.js to end-to-end web
+          apps.
         </motion.p>
 
         <motion.div
@@ -248,9 +249,9 @@ export default function ProjectsHero() {
           variants={item}
           className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-text-muted lg:justify-start"
         >
-          <li>Design Systems</li>
-          <li>Figma to React</li>
           <li>Production UI</li>
+          <li>Component Systems</li>
+          <li>Full-Stack Builds</li>
         </motion.ul>
       </motion.div>
 

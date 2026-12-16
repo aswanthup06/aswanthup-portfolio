@@ -253,7 +253,7 @@ function Portrait() {
       <div className="mt-2.5 flex items-center justify-between px-0.5 text-[11px] text-text-muted">
         <span className="inline-flex items-center gap-1.5 font-medium text-text-secondary">
           <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-          Design → Code
+          UI Developer · React &amp; Next.js
         </span>
         <span className="font-mono text-[10px]">720 × 900</span>
       </div>
@@ -292,9 +292,9 @@ export default function AboutHero() {
 
         {/* h1 stays static so it never delays LCP */}
         <h1 className="text-3xl font-semibold leading-[1.08] tracking-tight text-text-primary sm:text-4xl lg:text-5xl xl:text-[56px]">
-          Design thinking,
+          UI engineering,
           <span className="mt-1.5 block text-brand-gradient">
-            built for production.
+            built to hold up.
           </span>
         </h1>
 
@@ -302,10 +302,10 @@ export default function AboutHero() {
           variants={item}
           className="mt-5 max-w-lg text-sm leading-relaxed text-text-body sm:text-base"
         >
-          I’m Aswanth, a UI Developer with a strong UX design background from Kozhikode, Kerala,
-          with a BSc in Computer Science. I turn Figma design systems into
-          fast, accessible React and Next.js applications, obsessing over
-          spacing, states, and visual consistency.
+          I’m Aswanth, a UI Developer from Kozhikode, Kerala with a BSc in
+          Computer Science. Over 3+ years, I’ve shipped enterprise dashboards
+          and SaaS interfaces in React, Next.js, and TypeScript—caring just as
+          much about component structure and accessibility as spacing and layout.
         </motion.p>
 
         <motion.div

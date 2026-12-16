@@ -2,14 +2,16 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
 import { MdOutlineArrowOutward } from "react-icons/md";
 import {
+  FaCheck,
   FaDownload,
   FaGithub,
   FaLinkedinIn,
 } from "react-icons/fa6";
 import { IoLogoWhatsapp } from "react-icons/io";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { FEATURED, LIVE_SITES } from "../../data/projects";
 import { fadeUp, stagger } from "../../lib/animations";
 
@@ -37,7 +39,7 @@ export default function AboutSection() {
           </p>
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl text-text-primary font-semibold tracking-tight leading-tight mt-2">
-            Design Systems,{" "}
+            Clean UI,{" "}
             <span className="text-text-muted font-medium">
               Built for Real Users
             </span>
@@ -99,7 +101,7 @@ export default function AboutSection() {
             </h3>
 
             <p className="text-primary text-sm font-medium mb-4">
-              UI Developer • Design to Code
+              UI Developer · React &amp; Next.js
             </p>
 
             <p className="text-text-body text-sm leading-relaxed">
@@ -258,16 +260,7 @@ export default function AboutSection() {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <a
-              href="/Aswanth_UP_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              download="Aswanth_UP_Resume.pdf"
-              className="inline-flex items-center gap-1.5 rounded-full border border-border-default bg-surface-subtle px-3 py-1.5 text-xs font-semibold text-text-primary hover:border-primary hover:text-primary transition-colors"
-            >
-              <FaDownload size={11} aria-hidden="true" />
-              Resume
-            </a>
+            <ResumeDownloadPill />
 
             <SocialLink
               href="https://github.com/aswanthup06"
@@ -336,6 +329,121 @@ function SocialLink({
       "
     >
       {children}
+    </motion.a>
+  );
+}
+
+/* Resume Download Pill with Progress & Confirmation */
+
+type DownloadPhase = "idle" | "downloading" | "done";
+
+function ResumeDownloadPill() {
+  const reduceMotion = useReducedMotion();
+  const [phase, setPhase] = useState<DownloadPhase>("idle");
+  const timersRef = useRef<number[]>([]);
+
+  useEffect(() => {
+    return () => {
+      timersRef.current.forEach((id) => window.clearTimeout(id));
+    };
+  }, []);
+
+  const handleClick = () => {
+    timersRef.current.forEach((id) => window.clearTimeout(id));
+    timersRef.current = [];
+
+    if (reduceMotion) {
+      setPhase("done");
+      timersRef.current.push(
+        window.setTimeout(() => setPhase("idle"), 2000)
+      );
+      return;
+    }
+
+    setPhase("downloading");
+    timersRef.current.push(
+      window.setTimeout(() => setPhase("done"), 850),
+      window.setTimeout(() => setPhase("idle"), 2850)
+    );
+  };
+
+  const stateClasses =
+    phase === "done"
+      ? "bg-primary text-white"
+      : phase === "downloading"
+      ? "bg-surface-muted text-primary"
+      : "bg-surface-muted text-text-body hover:bg-primary hover:text-white";
+
+  return (
+    <motion.a
+      href="/Aswanth_UP_Resume.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      download="Aswanth_UP_Resume.pdf"
+      onClick={handleClick}
+      whileHover={reduceMotion ? undefined : { scale: 1.06, y: -2 }}
+      whileTap={reduceMotion ? undefined : { scale: 0.94 }}
+      className={`group relative inline-flex h-8 items-center gap-1.5 overflow-hidden rounded-full px-3.5 text-xs font-semibold transition-colors ${stateClasses}`}
+    >
+      {phase === "downloading" && (
+        <motion.span
+          aria-hidden="true"
+          initial={{ scaleX: 0 }}
+          animate={{ scaleX: 1 }}
+          transition={{ duration: 0.85, ease: "easeInOut" }}
+          className="pointer-events-none absolute inset-0 origin-left bg-primary/20"
+        />
+      )}
+
+      <AnimatePresence mode="wait" initial={false}>
+        {phase === "done" ? (
+          <motion.span
+            key="done"
+            initial={reduceMotion ? false : { opacity: 0, y: 4 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
+            transition={{ duration: 0.18 }}
+            className="relative z-10 inline-flex items-center gap-1.5"
+          >
+            <FaCheck size={11} aria-hidden="true" />
+            Saved
+          </motion.span>
+        ) : phase === "downloading" ? (
+          <motion.span
+            key="downloading"
+            initial={reduceMotion ? false : { opacity: 0, y: 4 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
+            transition={{ duration: 0.18 }}
+            className="relative z-10 inline-flex items-center gap-1.5"
+          >
+            <motion.span
+              animate={{ y: [0, 2, 0] }}
+              transition={{ duration: 0.45, repeat: Infinity, ease: "easeInOut" }}
+              className="inline-flex"
+            >
+              <FaDownload size={11} aria-hidden="true" />
+            </motion.span>
+            Saving...
+          </motion.span>
+        ) : (
+          <motion.span
+            key="idle"
+            initial={reduceMotion ? false : { opacity: 0, y: 4 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
+            transition={{ duration: 0.18 }}
+            className="relative z-10 inline-flex items-center gap-1.5"
+          >
+            <FaDownload
+              size={11}
+              aria-hidden="true"
+              className="transition-transform duration-200 group-hover:translate-y-0.5"
+            />
+            Resume
+          </motion.span>
+        )}
+      </AnimatePresence>
     </motion.a>
   );
 }

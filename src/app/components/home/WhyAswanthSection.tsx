@@ -38,9 +38,9 @@ export default function WhyAswanthSection() {
           </p>
 
           <h2 className="text-3xl md:text-4xl text-text-primary font-semibold tracking-tight leading-tight mt-2">
-            Where UI Design{" "}
+            Where Clean UI{" "}
             <span className="text-text-muted font-medium">
-              Meets Clean Engineering
+              Meets Frontend Engineering
             </span>
           </h2>
         </motion.div>
@@ -66,9 +66,9 @@ export default function WhyAswanthSection() {
 
                 <div className="max-w-sm">
                   <h3 className="text-xl sm:text-2xl font-semibold tracking-tight leading-snug mt-6">
-                    Designing Interfaces
+                    Building Interfaces
                     <br />
-                    That Feel Natural
+                    That Feel Effortless
                   </h3>
 
                   <p className="text-sm leading-relaxed text-white/75 mt-2">
@@ -232,7 +232,7 @@ export default function WhyAswanthSection() {
                     href="https://dashboard-ui-five-umber.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-fit flex gap-1.5 sm:gap-2 items-center bg-black text-white px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-sm text-xs font-medium tracking-wide cursor-pointer border border-white/10"
+                    className="btn-primary w-fit flex gap-1.5 sm:gap-2 items-center px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-sm text-xs tracking-wide cursor-pointer"
                   >
                     View Live
                     <MdOutlineArrowOutward />
@@ -304,7 +304,7 @@ export default function WhyAswanthSection() {
                     href="https://www.kannuruniversity.ac.in/en/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-fit flex gap-2 items-center bg-black text-white px-4 py-2 rounded-sm text-xs tracking-wide cursor-pointer"
+                    className="btn-primary w-fit shrink-0 flex gap-2 items-center px-4 py-2 rounded-sm text-xs tracking-wide cursor-pointer"
                   >
                     Visit
                     <MdOutlineArrowOutward />
@@ -329,7 +329,7 @@ export default function WhyAswanthSection() {
                     href="https://kannur-university-website.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-fit flex gap-2 items-center bg-black text-white px-4 py-2 rounded-sm text-xs tracking-wide cursor-pointer"
+                    className="btn-primary w-fit shrink-0 flex gap-2 items-center px-4 py-2 rounded-sm text-xs tracking-wide cursor-pointer"
                   >
                     Preview
                     <MdOutlineArrowOutward />

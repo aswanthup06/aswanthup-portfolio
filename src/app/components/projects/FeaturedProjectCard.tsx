@@ -81,7 +81,7 @@ export default function FeaturedProjectCard({
           {project.tech.join(" · ")}
         </p>
 
-        <div className="mt-6">
+        <div className="mt-6 flex flex-wrap items-center gap-3">
           <ProjectLink
             project={project}
             className="btn-primary inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-medium transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
@@ -96,6 +96,19 @@ export default function FeaturedProjectCard({
               <span className="sr-only">(opens in a new tab)</span>
             )}
           </ProjectLink>
+
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-md border border-border-default bg-surface-card px-5 py-2.5 text-sm font-medium text-text-primary transition-colors hover:border-border-strong hover:bg-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              Live Site
+              <MdOutlineArrowOutward aria-hidden="true" className="text-base" />
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          )}
         </div>
       </div>
     </motion.article>

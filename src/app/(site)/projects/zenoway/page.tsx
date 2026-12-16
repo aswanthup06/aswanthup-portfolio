@@ -27,16 +27,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Zenoway — UI Developer & Design Engineer Case Study | Aswanth U P",
+  title: "Zenoway — Full-Stack & UI Developer Case Study | Aswanth U P",
   description:
-    "A comprehensive UI/UX development case study on Zenoway: code-first design engineering, Tailwind v4 design tokens, desktop workbench layout, canvas social poster studio, and zero-friction recruitment UX.",
+    "A full-stack and UI engineering case study on Zenoway: built end-to-end with Next.js, Tailwind CSS v4, backend APIs, database, and zero-friction recruitment UX.",
 };
 
 export default function ZenowayCaseStudy() {
   const projectMeta = [
     {
       label: "My Role",
-      value: "UI Developer & Design Engineer",
+      value: "Founder · Full-Stack & UI Developer",
       icon: Sliders,
     },
     {
@@ -77,18 +77,19 @@ export default function ZenowayCaseStudy() {
               {/* Eyebrow */}
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
                 <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                <span>UI Developer &amp; Design Engineer Case Study</span>
+                <span>Full-Stack &amp; UI Developer Case Study</span>
               </div>
 
               {/* Title & Subheadline */}
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-text-primary leading-[1.12]">
-                Zenoway: Engineering a Zero-Friction Career Platform &amp; Design System
+                Zenoway: Engineering a Zero-Friction Career Platform End-to-End
               </h1>
 
               <p className="text-base sm:text-lg text-text-body leading-relaxed max-w-2xl">
-                A production-grade recruitment portal designed and engineered code-first for UI/UX and
-                Frontend professionals. Replaces traditional 10-step applicant forms with a
-                direct-to-HR copy model, an in-browser Social Poster Studio, and an isolated
+                A production-grade recruitment portal built end-to-end—covering
+                the UI, backend APIs, database, and admin dashboard. Replaces
+                traditional 10-step applicant forms with a direct-to-HR copy
+                model, an in-browser Social Poster Studio, and an isolated
                 desktop workbench powered by Tailwind CSS v4.
               </p>
 

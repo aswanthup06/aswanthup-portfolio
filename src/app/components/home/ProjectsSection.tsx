@@ -130,13 +130,14 @@ function FeaturedProject() {
         </Link>
 
         <p className="text-text-body text-sm md:text-base leading-relaxed mt-4 max-w-md">
-          A career portal that skips accounts and application forms in favor of
-          one action &mdash; a direct email to HR. Designed and built end to
-          end, from job discovery through the admin dashboard.
+          A live career portal built for fast, direct-to-HR job
+          discovery&mdash;removing multi-step application forms with 1-click HR
+          email copy, a dual-pane desktop workbench, admin dashboard, and Gemini
+          AI tools on Next.js and Supabase.
         </p>
 
         <div className="flex gap-2 flex-wrap mt-6">
-          {["Case Study", "UI/UX", "UI Development"].map((item) => (
+          {["Case Study", "UI Development", "Full-Stack"].map((item) => (
             <span
               key={item}
               className="
@@ -155,7 +156,7 @@ function FeaturedProject() {
         </div>
 
         <div className="flex gap-2 flex-wrap mt-3">
-          {["Figma", "Next.js", "Tailwind CSS", "TypeScript"].map((item) => (
+          {["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Gemini API"].map((item) => (
             <span
               key={item}
               className="
@@ -236,14 +237,14 @@ export default function ProjectsSection() {
             <h2 className="text-3xl md:text-4xl text-text-primary font-semibold tracking-tight leading-tight mt-2">
               Featured Work{" "}
               <span className="text-text-muted font-medium">
-                From Sketch to Production
+                Built for Production
               </span>
             </h2>
 
             <p className="text-text-body text-sm md:text-base leading-relaxed mt-4 max-w-xl">
               Selected case studies spanning SaaS dashboards, healthcare
-              portals, and production client websites—designed in Figma and
-              shipped in React.
+              portals, and production client websites&mdash;engineered in React,
+              Next.js, and TypeScript for production.
             </p>
           </div>
 

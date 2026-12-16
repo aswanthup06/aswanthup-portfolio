@@ -73,9 +73,9 @@ export default function HeroSection() {
 
             {/* h1 is the LCP element: no hidden initial state, no delay */}
             <h1 className="text-3xl font-semibold leading-[1.08] tracking-tight text-text-primary sm:text-4xl lg:text-5xl xl:text-[56px]">
-              Designed in Figma.
+              UI Developer
               <span className="mt-1.5 block text-brand-gradient">
-                Shipped in React.
+                shipping production UI.
               </span>
             </h1>
 
@@ -83,9 +83,9 @@ export default function HeroSection() {
               variants={item}
               className="mt-5 max-w-lg text-sm leading-relaxed text-text-body sm:text-base"
             >
-              UI/UX design and production frontend code from one person. I turn
-              complex workflows into fast, intuitive web applications without
-              handoff friction.
+              I build fast, accessible web apps and reusable component systems in
+              React, Next.js, and TypeScript—turning Figma specs into
+              pixel-accurate, production-ready code.
             </motion.p>
 
             <motion.div

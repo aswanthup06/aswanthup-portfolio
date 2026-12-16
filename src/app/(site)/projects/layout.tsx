@@ -4,7 +4,7 @@ import { createPageMetadata } from "../../lib/siteMetadata";
 export const metadata: Metadata = createPageMetadata({
   title: "Projects",
   description:
-    "Explore case studies, web applications, and UI/UX design projects built by Aswanth UP using React, Next.js, and modern frontend tools.",
+    "Explore production web apps, dashboards, and component systems built by Aswanth UP using React, Next.js, TypeScript, and Tailwind CSS.",
   path: "/projects",
 });
 
