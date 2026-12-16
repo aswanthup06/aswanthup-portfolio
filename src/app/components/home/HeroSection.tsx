@@ -229,9 +229,9 @@ type Tok = { t: string; c: string };
 
 const CODE: Tok[][] = [
   [
-    { t: "const ", c: "text-pink-400" },
-    { t: "Hero", c: "text-sky-300" },
-    { t: " = () => {", c: "text-slate-300" },
+    { t: "export function ", c: "text-pink-400" },
+    { t: "Overview", c: "text-sky-300" },
+    { t: "() {", c: "text-slate-300" },
   ],
   [
     { t: "  return ", c: "text-pink-400" },
@@ -239,25 +239,35 @@ const CODE: Tok[][] = [
   ],
   [
     { t: "    <", c: "text-slate-400" },
-    { t: "Section ", c: "text-emerald-300" },
-    { t: "from", c: "text-amber-200" },
+    { t: "Card ", c: "text-emerald-300" },
+    { t: "className", c: "text-amber-200" },
     { t: "=", c: "text-slate-400" },
-    { t: '"figma"', c: "text-orange-300" },
+    { t: '"p-4"', c: "text-orange-300" },
     { t: ">", c: "text-slate-400" },
   ],
   [
     { t: "      <", c: "text-slate-400" },
-    { t: "Pixel ", c: "text-emerald-300" },
-    { t: "perfect ", c: "text-amber-200" },
-    { t: "/>", c: "text-slate-400" },
+    { t: "KpiGrid ", c: "text-emerald-300" },
+    { t: "items", c: "text-amber-200" },
+    { t: "=", c: "text-slate-400" },
+    { t: "{stats}", c: "text-sky-300" },
+    { t: " />", c: "text-slate-400" },
+  ],
+  [
+    { t: "      <", c: "text-slate-400" },
+    { t: "BarChart ", c: "text-emerald-300" },
+    { t: "data", c: "text-amber-200" },
+    { t: "=", c: "text-slate-400" },
+    { t: "{series}", c: "text-sky-300" },
+    { t: " />", c: "text-slate-400" },
   ],
   [
     { t: "    </", c: "text-slate-400" },
-    { t: "Section", c: "text-emerald-300" },
+    { t: "Card", c: "text-emerald-300" },
     { t: ">", c: "text-slate-400" },
   ],
   [{ t: "  );", c: "text-slate-300" }],
-  [{ t: "};", c: "text-slate-300" }],
+  [{ t: "}", c: "text-slate-300" }],
 ];
 
 function DesignToCode() {
@@ -392,7 +402,7 @@ function DesignToCode() {
             <span className="h-2 w-2 rounded-full bg-yellow-400" />
             <span className="h-2 w-2 rounded-full bg-green-400" />
             <span className="ml-2 font-mono text-[10px] text-slate-400">
-              Hero.tsx
+              Overview.tsx
             </span>
           </div>
 
@@ -441,7 +451,7 @@ function DesignToCode() {
         float={{ y: [0, 10, 0] }}
         duration={6}
       >
-        <IoLogoJavascript className="text-yellow-500" /> JavaScript
+        <SiNextdotjs className="text-text-primary" /> Next.js
       </Chip>
 
       <Chip
