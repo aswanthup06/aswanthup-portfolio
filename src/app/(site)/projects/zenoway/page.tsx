@@ -1,10 +1,10 @@
 import NextProject from "../../../components/projects/NextProject";
 import ProjectHeroMeta from "../../../components/projects/ProjectHeroMeta";
+import ZenowayFeaturesModal from "../../../components/projects/ZenowayFeaturesModal";
 import React from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import {
-  ArrowRight,
   ExternalLink,
   FileText,
   CheckCircle2,
@@ -108,15 +108,7 @@ export default function ZenowayCaseStudy() {
                   <ExternalLink size={16} />
                 </a>
 
-                <a
-                  href="https://www.zenoway.online/jobs"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-text-primary hover:text-primary bg-surface-card border border-border-default hover:border-primary/50 transition-colors rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-2xs"
-                >
-                  Explore Jobs Feed
-                  <ArrowRight size={16} />
-                </a>
+                <ZenowayFeaturesModal />
               </div>
             </div>
 
