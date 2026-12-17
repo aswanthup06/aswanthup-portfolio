@@ -11,10 +11,10 @@ import { useModal } from "../context/ModalContext";
 import { PREMIUM_EASE } from "../lib/animations";
 
 /**
- * Delay before surfacing the spotlight card after landing on a page (20s),
+ * Delay before surfacing the spotlight card after landing on a page (12s),
  * and duration before it auto-dismisses if left untouched (15s).
  */
-const SHOW_DELAY_MS = 20_000;
+const SHOW_DELAY_MS = 12_000;
 const AUTO_CLOSE_MS = 15_000;
 const SEEN_STORAGE_KEY = "zenoway-spotlight-seen";
 
