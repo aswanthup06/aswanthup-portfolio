@@ -59,14 +59,19 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
         aria-haspopup="listbox"
         title={`Theme: ${activeTheme.name}`}
         className={`
-          inline-flex items-center justify-center gap-2 rounded-pill
-          bg-surface-subtle hover:bg-surface-muted
-          text-text-secondary hover:text-text-primary transition-all duration-200
-          ${compact ? "h-10 w-10" : "h-10 w-10 sm:w-auto sm:px-3"}
+          relative inline-flex items-center justify-center gap-2 rounded-pill
+          bg-surface-muted hover:bg-primary-subtle
+          text-text-primary hover:text-primary shadow-2xs transition-all duration-200 cursor-pointer
+          ${compact ? "h-10 w-10" : "h-10 w-10 sm:w-auto sm:px-3.5"}
         `}
       >
+        <Palette className="h-4 w-4 shrink-0" aria-hidden="true" />
         <span
-          className="h-3.5 w-3.5 rounded-circle shrink-0"
+          className={
+            compact
+              ? "absolute right-1.5 bottom-1.5 h-2.5 w-2.5 rounded-circle ring-2 ring-surface-card"
+              : "h-3 w-3 rounded-circle shrink-0"
+          }
           style={{
             background:
               "linear-gradient(135deg, var(--color-brand-primary), var(--color-brand-secondary))",
