@@ -184,7 +184,7 @@ export default function Navbar() {
   return (
     <motion.div
       variants={navContainerVariants}
-      initial="hidden"
+      initial={false}
       animate={hidden ? "navHidden" : "show"}
       className="navbar-fixed-container fixed top-0 left-0 w-full z-50 px-4 md:px-6 flex justify-center pointer-events-none"
     >

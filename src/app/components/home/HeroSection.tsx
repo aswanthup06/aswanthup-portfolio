@@ -56,7 +56,7 @@ export default function HeroSection() {
           {/* ------------------------------ Copy ------------------------------ */}
           <motion.div
             variants={container}
-            initial="hidden"
+            initial={false}
             animate="show"
             className="flex flex-col items-center text-center lg:items-start lg:text-left"
           >
@@ -275,9 +275,9 @@ function DesignToCode() {
 
   return (
     <motion.div
-      initial={{ opacity: 0, scale: 0.96 }}
+      initial={false}
       animate={{ opacity: 1, scale: 1 }}
-      transition={{ duration: 0.7, delay: 0.2, ease: PREMIUM_EASE }}
+      transition={{ duration: 0.5, ease: PREMIUM_EASE }}
       className="relative mx-auto h-[360px] w-full max-w-[520px] md:h-[440px]"
       aria-hidden="true"
     >

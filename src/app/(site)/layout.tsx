@@ -143,7 +143,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      data-theme="obsidian"
+      data-theme="blue"
       data-radius="rounded"
       className={`${inter.variable} ${creatoDisplay.variable}`}
       suppressHydrationWarning
@@ -151,7 +151,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('portfolio-theme');var v=['emerald','blue','indigo','terracotta','obsidian'];document.documentElement.setAttribute('data-theme',v.indexOf(t)!==-1?t:'obsidian');var r=localStorage.getItem('portfolio-radius');document.documentElement.setAttribute('data-radius',r==='small'?'small':'rounded');}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('portfolio-theme');var v=['blue','obsidian','emerald','darkroom','newsprint','oxblood','graphite'];document.documentElement.setAttribute('data-theme',v.indexOf(t)!==-1?t:'blue');var r=localStorage.getItem('portfolio-radius');document.documentElement.setAttribute('data-radius',r==='small'?'small':'rounded');}catch(e){}})();`,
           }}
         />
       </head>
