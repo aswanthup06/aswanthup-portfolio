@@ -11,11 +11,12 @@ import { useModal } from "../context/ModalContext";
 import { PREMIUM_EASE } from "../lib/animations";
 
 /**
- * Delay before surfacing the spotlight card.
- * Kept at 0ms for immediate preview; update to 20_000 (20s) before deploying.
+ * Delay before surfacing the spotlight card after landing on a page (20s),
+ * and duration before it auto-dismisses if left untouched (15s).
  */
-const SHOW_DELAY_MS = 0;
-const SESSION_DISMISS_KEY = "zenoway-spotlight-dismissed";
+const SHOW_DELAY_MS = 20_000;
+const AUTO_CLOSE_MS = 15_000;
+const SEEN_STORAGE_KEY = "zenoway-spotlight-seen";
 
 export default function ZenowaySpotlight() {
   const pathname = usePathname();
@@ -24,15 +25,25 @@ export default function ZenowaySpotlight() {
 
   const [ready, setReady] = useState(false);
   const [dismissed, setDismissed] = useState(false);
+  const [paused, setPaused] = useState(false);
 
   const isOnZenowayPage = pathname?.startsWith("/projects/zenoway");
 
   useEffect(() => {
-    if (isOnZenowayPage) return;
+    if (isOnZenowayPage) {
+      if (SHOW_DELAY_MS > 0) {
+        try {
+          localStorage.setItem(SEEN_STORAGE_KEY, "1");
+        } catch {
+          // Ignore storage access errors in restricted contexts.
+        }
+      }
+      return;
+    }
 
     if (SHOW_DELAY_MS > 0) {
       try {
-        if (sessionStorage.getItem(SESSION_DISMISS_KEY) === "1") return;
+        if (localStorage.getItem(SEEN_STORAGE_KEY) === "1") return;
       } catch {
         // Ignore storage access errors in restricted contexts.
       }
@@ -54,7 +65,7 @@ export default function ZenowaySpotlight() {
     setSpotlightOpen(false);
     if (SHOW_DELAY_MS > 0) {
       try {
-        sessionStorage.setItem(SESSION_DISMISS_KEY, "1");
+        localStorage.setItem(SEEN_STORAGE_KEY, "1");
       } catch {
         // Ignore storage access errors.
       }
@@ -72,12 +83,26 @@ export default function ZenowaySpotlight() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [visible, dismiss]);
 
+  useEffect(() => {
+    if (!visible || paused || AUTO_CLOSE_MS <= 0) return;
+    const closeTimer = window.setTimeout(dismiss, AUTO_CLOSE_MS);
+    return () => window.clearTimeout(closeTimer);
+  }, [visible, paused, dismiss]);
+
   return (
     <AnimatePresence>
       {visible && (
         <motion.aside
           role="region"
           aria-label="Featured project spotlight: Zenoway"
+          onMouseEnter={() => setPaused(true)}
+          onMouseLeave={() => setPaused(false)}
+          onFocus={() => setPaused(true)}
+          onBlur={(e) => {
+            if (!e.currentTarget.contains(e.relatedTarget)) {
+              setPaused(false);
+            }
+          }}
           initial={reduceMotion ? { opacity: 1 } : { opacity: 0, y: 24, scale: 0.96 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 16, scale: 0.96 }}
@@ -134,7 +159,7 @@ export default function ZenowaySpotlight() {
                     zenoway.online
                   </div>
                   <h2 className="mt-0.5 truncate text-sm font-semibold tracking-tight text-text-primary">
-                    Zenoway &mdash; My Best Work
+                    Zenoway &mdash; Flagship Case Study
                   </h2>
                 </div>
 
@@ -149,7 +174,7 @@ export default function ZenowaySpotlight() {
               </div>
 
               <h2 className="hidden text-base font-semibold tracking-tight text-text-primary sm:block">
-                Zenoway &mdash; My Best Work
+                Zenoway &mdash; Flagship Case Study
               </h2>
 
               <p className="text-xs leading-relaxed text-text-body sm:mt-1.5 line-clamp-2 sm:line-clamp-none">
