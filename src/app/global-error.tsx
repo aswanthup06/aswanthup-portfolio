@@ -41,23 +41,23 @@ export default function GlobalError({
                 "radial-gradient(ellipse 85% 70% at 50% 50%, black 20%, transparent 85%)",
             }}
           />
-          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[420px] w-[560px] rounded-full bg-gradient-to-tr from-blue-400/15 via-indigo-400/10 to-sky-300/15 blur-3xl" />
+          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[420px] w-[560px] rounded-circle bg-gradient-to-tr from-blue-400/15 via-indigo-400/10 to-sky-300/15 blur-3xl" />
         </div>
 
         {/* Global Error Card */}
-        <div className="relative z-10 w-full max-w-lg rounded-2xl border border-gray-200/90 bg-white/90 p-6 shadow-xl shadow-blue-900/5 backdrop-blur-xl sm:p-10 text-center">
+        <div className="relative z-10 w-full max-w-lg rounded-banner bg-white/95 p-6 shadow-xl shadow-blue-900/5 backdrop-blur-xl sm:p-10 text-center">
           <div className="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-blue-500/50 to-transparent" />
 
           {/* Icon */}
-          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border border-rose-500/25 bg-rose-500/10 text-rose-500 shadow-xs ring-4 ring-rose-500/10">
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-icon bg-rose-500/10 text-rose-500 shadow-xs">
             <AlertTriangle className="h-6 w-6 text-rose-500" strokeWidth={2.2} />
           </div>
 
           <div className="flex justify-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-rose-500/25 bg-rose-500/10 px-3 py-1 text-xs font-medium text-rose-600">
+            <span className="inline-flex items-center gap-2 rounded-tag bg-rose-500/10 px-3 py-1 text-xs font-medium text-rose-600">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-rose-400 opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-rose-500" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-circle bg-rose-400 opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-circle bg-rose-500" />
               </span>
               Critical Application Error
             </span>
@@ -74,7 +74,7 @@ export default function GlobalError({
           <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center">
             <button
               onClick={() => reset()}
-              className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-lg bg-linear-to-b from-blue-400 to-blue-600 hover:from-blue-500 hover:to-blue-700 text-white text-sm font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.25),inset_0_-1px_0_rgba(0,0,0,0.18)] shadow-blue-500/20 transition-all duration-200 cursor-pointer active:scale-[0.98]"
+              className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-pill bg-linear-to-b from-blue-400 to-blue-600 hover:from-blue-500 hover:to-blue-700 text-white text-sm font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.25),inset_0_-1px_0_rgba(0,0,0,0.18)] shadow-blue-500/20 transition-all duration-200 cursor-pointer active:scale-[0.98]"
             >
               <RotateCcw className="h-4 w-4" />
               <span>Try again</span>
@@ -82,7 +82,7 @@ export default function GlobalError({
 
             <Link
               href="/"
-              className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-lg border border-gray-200 bg-white hover:bg-gray-50 text-gray-700 hover:text-blue-600 hover:border-blue-300 text-sm font-medium transition-all duration-200 shadow-2xs hover:shadow-xs active:scale-[0.98]"
+              className="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-pill bg-gray-100 hover:bg-gray-200/70 text-gray-700 hover:text-blue-600 text-sm font-medium transition-all duration-200 shadow-2xs hover:shadow-xs active:scale-[0.98]"
             >
               <Home className="h-4 w-4" />
               <span>Back to Home</span>

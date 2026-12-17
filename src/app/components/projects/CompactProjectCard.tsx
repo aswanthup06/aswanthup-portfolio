@@ -32,7 +32,7 @@ export default function CompactProjectCard({ project }: CompactProjectCardProps)
   return (
     <motion.li {...reveal}>
       <ProjectLink project={project} className="group block">
-        <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-border-default bg-surface-muted shadow-sm transition-all duration-300 group-hover:shadow-md group-hover:border-primary/40">
+        <div className="relative aspect-[16/10] overflow-hidden rounded-card bg-surface-muted shadow-sm transition-all duration-300 group-hover:shadow-md">
           <Image
             src={project.image}
             alt={`${project.title} preview`}

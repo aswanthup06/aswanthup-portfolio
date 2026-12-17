@@ -61,9 +61,9 @@ export default function AboutJourney() {
             {(Object.keys(KIND_CONFIG) as ChapterKind[]).map((k) => (
               <li
                 key={k}
-                className={`flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold ${KIND_CONFIG[k].chip}`}
+                className={`flex items-center gap-1.5 rounded-tag px-3 py-1 text-xs font-semibold ${KIND_CONFIG[k].chip}`}
               >
-                <span className={`h-1.5 w-1.5 rounded-full ${KIND_CONFIG[k].dot}`} />
+                <span className={`h-1.5 w-1.5 rounded-circle ${KIND_CONFIG[k].dot}`} />
                 {KIND_CONFIG[k].label}
               </li>
             ))}
@@ -99,10 +99,10 @@ export default function AboutJourney() {
                 className="absolute left-3 sm:left-4 top-2.5 -translate-x-1/2 -translate-y-1/2 flex h-4 w-4 items-center justify-center"
               >
                 {c.now && (
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary/40" />
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-circle bg-primary/40" />
                 )}
                 <span
-                  className={`relative h-4 w-4 rounded-full border-4 border-surface-card shadow-sm ring-2 ring-primary/20 ${KIND_CONFIG[c.kind].dot}`}
+                  className={`relative h-4 w-4 rounded-circle border-4 border-surface-card shadow-sm ring-2 ring-primary/20 ${KIND_CONFIG[c.kind].dot}`}
                 />
               </span>
 
@@ -112,12 +112,12 @@ export default function AboutJourney() {
                     {c.period}
                   </span>
                   <span
-                    className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${KIND_CONFIG[c.kind].chip}`}
+                    className={`rounded-tag px-2.5 py-0.5 text-xs font-semibold ${KIND_CONFIG[c.kind].chip}`}
                   >
                     {KIND_CONFIG[c.kind].label}
                   </span>
                   {c.now && (
-                    <span className="rounded-full bg-primary-subtle px-2.5 py-0.5 text-xs font-semibold text-primary">
+                    <span className="rounded-tag bg-primary-subtle px-2.5 py-0.5 text-xs font-semibold text-primary">
                       Now
                     </span>
                   )}
@@ -144,7 +144,7 @@ export default function AboutJourney() {
                       >
                         <span
                           aria-hidden="true"
-                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
+                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-circle bg-primary"
                         />
                         {p}
                       </li>
@@ -153,7 +153,7 @@ export default function AboutJourney() {
                 )}
 
                 {c.sub && (
-                  <div className="mt-4 rounded-lg border border-dashed border-border-default bg-surface-muted/60 p-4">
+                  <div className="mt-4 rounded-control bg-surface-muted/60 p-4">
                     <p className="text-xs font-semibold text-primary">
                       {c.sub.period} · {c.sub.place}
                     </p>
@@ -171,7 +171,7 @@ export default function AboutJourney() {
                     {c.tags?.map((t) => (
                       <span
                         key={t}
-                        className="rounded-md bg-surface-muted px-2.5 py-1 text-xs font-medium text-text-body"
+                        className="rounded-tag bg-surface-muted px-2.5 py-1 text-xs font-medium text-text-body"
                       >
                         {t}
                       </span>
@@ -180,7 +180,7 @@ export default function AboutJourney() {
                       <Link
                         key={l.href}
                         href={l.href}
-                        className="inline-flex items-center gap-1 rounded-md border border-border-default px-2.5 py-1 text-xs font-semibold text-primary transition-colors hover:bg-surface-muted"
+                        className="inline-flex items-center gap-1 rounded-pill bg-surface-muted/75 px-2.5 py-1 text-xs font-semibold text-primary transition-colors hover:bg-surface-muted"
                       >
                         {l.label}
                         <MdOutlineArrowOutward />

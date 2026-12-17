@@ -20,15 +20,15 @@ export const Card: React.FC<CardProps> = ({
   ...props
 }) => {
   const roundedClasses = {
-    md: "rounded-md",
-    lg: "rounded-lg",
-    xl: "rounded-xl",
+    md: "rounded-control",
+    lg: "rounded-card",
+    xl: "rounded-card",
   }[rounded];
 
   const variantClasses = {
-    glass: "bg-surface-card/85 backdrop-blur-md border border-border-default shadow-xs",
-    solid: "bg-surface-card border border-border-default shadow-sm",
-    subtle: "bg-surface-subtle border border-border-subtle",
+    glass: "bg-surface-card/85 backdrop-blur-md shadow-xs",
+    solid: "bg-surface-card shadow-sm",
+    subtle: "bg-surface-subtle",
   }[variant];
 
   return (
@@ -43,7 +43,7 @@ export const Card: React.FC<CardProps> = ({
       }
       className={`
         ${roundedClasses} p-6 transition-all duration-300
-        ${interactive ? "hover:shadow-xl hover:border-border-accent cursor-pointer" : ""}
+        ${interactive ? "hover:shadow-xl cursor-pointer" : ""}
         ${variantClasses}
         ${className}
       `}

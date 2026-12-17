@@ -28,7 +28,7 @@ export default function AboutBeyondCode() {
       aria-labelledby="beyond-code-heading"
       className="mt-16 md:mt-20"
     >
-      <div className="rounded-2xl border border-border-default bg-surface-subtle p-6 sm:p-8">
+      <div className="rounded-banner bg-surface-subtle p-6 sm:p-8">
         <div className="max-w-2xl">
           <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-text-muted">
             <span>Beyond Code</span>
@@ -56,7 +56,7 @@ export default function AboutBeyondCode() {
           {EARLY_AWARDS.map((award) => (
             <div
               key={award.title}
-              className="rounded-xl border border-border-default bg-surface-card p-4"
+              className="rounded-card bg-surface-card p-4 shadow-2xs"
             >
               <p className="text-sm font-bold text-text-primary">
                 {award.title}

@@ -82,7 +82,7 @@ export default function ProjectShowcase({
             <div
               data-cursor="view"
               data-cursor-label="Preview"
-              className="group relative aspect-square w-full rounded-2xl overflow-hidden border border-border-default bg-surface-muted shadow-[0_12px_40px_rgba(0,0,0,0.06)]"
+              className="group relative aspect-square w-full rounded-banner overflow-hidden bg-surface-muted shadow-[0_12px_40px_rgba(0,0,0,0.06)]"
             >
               <Image
                 src={image}
@@ -98,12 +98,12 @@ export default function ProjectShowcase({
               {imageBadges && (imageBadges.left || imageBadges.right) && (
                 <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white text-xs">
                   {imageBadges.left && (
-                    <span className="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 font-medium">
+                    <span className="px-3 py-1 rounded-tag bg-black/60 backdrop-blur-md font-medium">
                       {imageBadges.left}
                     </span>
                   )}
                   {imageBadges.right && (
-                    <span className="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-[11px] font-medium">
+                    <span className="px-2.5 py-1 rounded-tag bg-white/20 backdrop-blur-md text-[11px] font-medium">
                       {imageBadges.right}
                     </span>
                   )}
@@ -122,7 +122,7 @@ export default function ProjectShowcase({
           <div className="lg:col-span-7 flex flex-col justify-center">
             {/* Category Tag / Eyebrow */}
             <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-text-muted mb-3">
-              <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+              <span className="w-1.5 h-1.5 rounded-circle bg-primary animate-pulse" />
               {eyebrow}
             </div>
 
@@ -147,7 +147,7 @@ export default function ProjectShowcase({
                 {specs.map(({ label, value, icon: Icon }) => (
                   <div
                     key={label}
-                    className="rounded-xl border border-border-default bg-surface-card p-3 sm:p-3.5 shadow-2xs min-w-0"
+                    className="rounded-card bg-surface-card p-3 sm:p-3.5 shadow-xs min-w-0"
                   >
                     {Icon && <Icon className="text-primary text-base mb-1.5" />}
                     <p className="text-[11px] text-text-muted uppercase tracking-wider font-medium truncate">
@@ -163,7 +163,7 @@ export default function ProjectShowcase({
 
             {/* Optional Curriculum / Structured Items */}
             {curriculum && (
-              <div className="mt-8 rounded-2xl border border-border-default bg-surface-subtle p-5 sm:p-6">
+              <div className="mt-8 rounded-card bg-surface-subtle p-5 sm:p-6">
                 <h2 className="text-base sm:text-lg font-semibold tracking-tight text-text-primary flex items-center gap-2 mb-4">
                   {curriculum.icon && <curriculum.icon className="text-primary" />}
                   {curriculum.title}
@@ -173,9 +173,9 @@ export default function ProjectShowcase({
                   {curriculum.items.map((topic, idx) => (
                     <div
                       key={idx}
-                      className="flex items-center gap-2 text-xs sm:text-sm text-text-secondary bg-surface-card px-3 sm:px-3.5 py-2.5 rounded-lg border border-border-subtle min-w-0"
+                      className="flex items-center gap-2 text-xs sm:text-sm text-text-secondary bg-surface-card px-3 sm:px-3.5 py-2.5 rounded-control shadow-2xs min-w-0"
                     >
-                      <span className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
+                      <span className="w-1.5 h-1.5 rounded-circle bg-primary shrink-0" />
                       <span className="truncate">{topic}</span>
                     </div>
                   ))}
@@ -185,7 +185,7 @@ export default function ProjectShowcase({
 
             {/* Optional Highlights */}
             {highlights && (
-              <div className="mt-6 rounded-2xl border border-border-default bg-surface-card p-5 sm:p-6 shadow-2xs">
+              <div className="mt-6 rounded-card bg-surface-card p-5 sm:p-6 shadow-xs">
                 <h2 className="text-base sm:text-lg font-semibold tracking-tight text-text-primary flex items-center gap-2 mb-4">
                   <HighlightIcon className="text-primary" />
                   {highlights.title}
@@ -222,7 +222,7 @@ export default function ProjectShowcase({
                   {tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 rounded-md bg-surface-muted border border-border-default text-xs font-medium text-text-secondary"
+                      className="px-3 py-1 rounded-tag bg-surface-muted text-xs font-medium text-text-secondary"
                     >
                       {tag}
                     </span>
@@ -232,14 +232,14 @@ export default function ProjectShowcase({
             )}
 
             {/* CTA Buttons */}
-            <div className="mt-10 pt-6 border-t border-border-default flex flex-wrap items-center gap-4">
+            <div className="mt-10 pt-2 flex flex-wrap items-center gap-4">
               <ContactModalButton size="lg">
                 {contactText}
               </ContactModalButton>
 
               <Link
                 href="/projects"
-                className="inline-flex items-center gap-2 rounded-lg border border-border-default bg-surface-card px-5 py-3 text-sm font-semibold text-text-primary hover:bg-surface-muted transition-colors"
+                className="group inline-flex h-10 items-center justify-center gap-2 rounded-pill bg-surface-card/90 px-5 text-sm font-medium text-text-primary shadow-xs backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98]"
               >
                 All Projects
               </Link>

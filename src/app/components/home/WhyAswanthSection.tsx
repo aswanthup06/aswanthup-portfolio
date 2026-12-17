@@ -50,17 +50,17 @@ export default function WhyAswanthSection() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: "some" }}
-          className="bg-gray-600/10 w-full mt-10 md:mt-12 p-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 rounded-xl"
+          className="bg-gray-600/10 w-full mt-10 md:mt-12 p-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 rounded-banner"
         >
           {/* Column 1: Work Approach */}
           <motion.div
             variants={fadeUp}
             whileHover={smoothHover}
-            className="bg-surface-card rounded-xl overflow-hidden relative min-h-[580px] sm:min-h-[620px] lg:h-full group border border-border-default flex flex-col"
+            className="bg-surface-card rounded-card overflow-hidden relative min-h-[580px] sm:min-h-[620px] lg:h-full group shadow-xs flex flex-col"
           >
             <div className="relative z-10 p-5 sm:p-6 flex flex-col justify-between h-full min-h-[580px] sm:min-h-[620px] lg:min-h-0 bg-gradient-to-b from-black/35 via-black/25 to-black/75 text-white transition-colors duration-300">
               <div>
-                <div className="w-fit px-3 py-1 rounded-sm bg-white/10 border border-white/10 backdrop-blur-md text-xs font-semibold tracking-wider uppercase text-white/90">
+                <div className="w-fit px-3 py-1 rounded-tag bg-white/10 backdrop-blur-md text-xs font-semibold tracking-wider uppercase text-white/90">
                   Work Approach
                 </div>
 
@@ -88,9 +88,9 @@ export default function WhyAswanthSection() {
                     <motion.div
                       key={index}
                       variants={fadeUp}
-                      className="flex items-center gap-3 rounded-lg border border-white/10 bg-white/5 backdrop-blur-sm px-3.5 sm:px-4 py-2.5 sm:py-3"
+                      className="flex items-center gap-3 rounded-control bg-white/5 backdrop-blur-sm px-3.5 sm:px-4 py-2.5 sm:py-3"
                     >
-                      <div className="w-7 h-7 sm:w-8 sm:h-8 shrink-0 rounded-full bg-primary/15 border border-primary-light/30 flex items-center justify-center">
+                      <div className="w-7 h-7 sm:w-8 sm:h-8 shrink-0 rounded-circle bg-primary/15 flex items-center justify-center">
                         <LuCircleArrowRight className="text-primary-light text-sm" />
                       </div>
 
@@ -101,7 +101,7 @@ export default function WhyAswanthSection() {
                   ))}
                 </motion.div>
 
-                <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-5">
+                <div className="mt-6 flex items-center justify-between pt-4">
                   <div>
                     <h4 className="text-sm sm:text-base font-semibold leading-snug">
                       UI Developer &middot; Design-to-Code
@@ -119,7 +119,7 @@ export default function WhyAswanthSection() {
                     <Link
                       href="/about"
                       aria-label="Learn more about Aswanth UP on the About page"
-                      className="w-10 h-10 sm:w-11 sm:h-11 rounded-md bg-white text-black flex items-center justify-center cursor-pointer shadow-sm hover:shadow-md transition-shadow"
+                      className="w-10 h-10 sm:w-11 sm:h-11 rounded-pill bg-white text-black flex items-center justify-center cursor-pointer shadow-sm hover:shadow-md transition-shadow"
                     >
                       <MdOutlineArrowOutward aria-hidden="true" className="text-lg" />
                       <span className="sr-only">Learn more about Aswanth UP</span>
@@ -144,7 +144,7 @@ export default function WhyAswanthSection() {
             <motion.div
               variants={fadeUp}
               whileHover={smoothHover}
-              className="p-5 sm:p-6 bg-surface-card rounded-xl border border-border-default flex flex-col justify-between"
+              className="p-5 sm:p-6 bg-surface-card rounded-card shadow-xs flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
@@ -152,7 +152,7 @@ export default function WhyAswanthSection() {
                     Figma To Code
                   </p>
 
-                  <span className="px-2.5 py-0.5 rounded-md bg-primary-subtle text-primary text-xs font-semibold">
+                  <span className="px-2.5 py-0.5 rounded-tag bg-primary-subtle text-primary text-xs font-semibold">
                     Dev Mode
                   </span>
                 </div>
@@ -171,7 +171,7 @@ export default function WhyAswanthSection() {
             <motion.div
               variants={fadeUp}
               whileHover={smoothHover}
-              className="rounded-xl overflow-hidden relative flex-1 min-h-[380px] sm:min-h-[420px] border border-border-default group p-4 sm:p-5 flex flex-col justify-between"
+              className="rounded-card overflow-hidden relative flex-1 min-h-[380px] sm:min-h-[420px] shadow-xs group p-4 sm:p-5 flex flex-col justify-between"
             >
               <Image
                 src="/images/home/Dashboard.webp"
@@ -183,7 +183,7 @@ export default function WhyAswanthSection() {
               />
               <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/20 to-black/75 pointer-events-none" />
 
-              <div className="relative z-10 w-fit px-3 py-1 rounded-sm bg-white/10 backdrop-blur-md text-white text-xs tracking-wider uppercase font-semibold">
+              <div className="relative z-10 w-fit px-3 py-1 rounded-tag bg-white/10 backdrop-blur-md text-white text-xs tracking-wider uppercase font-semibold">
                 Design To Development
               </div>
 
@@ -195,7 +195,7 @@ export default function WhyAswanthSection() {
                   duration: 0.7,
                   delay: 0.2,
                 }}
-                className="relative z-10 rounded-xl overflow-hidden shadow-lg border border-white/10 my-3 max-h-36 sm:max-h-44"
+                className="relative z-10 rounded-control overflow-hidden shadow-lg my-3 max-h-36 sm:max-h-44"
               >
                 <Image
                   src="/images/home/Home.webp"
@@ -203,11 +203,11 @@ export default function WhyAswanthSection() {
                   width={480}
                   height={308}
                   loading="eager"
-                  className="w-full h-full max-h-36 sm:max-h-44 object-cover object-top rounded-xl"
+                  className="w-full h-full max-h-36 sm:max-h-44 object-cover object-top rounded-control"
                 />
               </motion.div>
 
-              <div className="relative z-10 border-white/10 bg-white/5 backdrop-blur-sm rounded-xl p-3.5 sm:p-4 border">
+              <div className="relative z-10 bg-white/5 backdrop-blur-sm rounded-control p-3.5 sm:p-4">
                 <h3 className="text-white text-lg sm:text-xl font-semibold tracking-tight leading-snug">
                   From Design To Live Product
                 </h3>
@@ -222,7 +222,7 @@ export default function WhyAswanthSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     href="https://www.figma.com/design/4RJXqMbDXP8MuLAeBXF0Ih/Dashboard-UI?node-id=0-1&t=jJTB5a9L2tY9fhRu-1"
-                    className="w-fit flex gap-1.5 sm:gap-2 items-center bg-white text-black px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-sm text-xs font-medium tracking-wide cursor-pointer"
+                    className="w-fit flex gap-1.5 sm:gap-2 items-center bg-white text-black px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-pill text-xs font-medium tracking-wide cursor-pointer"
                   >
                     Figma File
                     <MdOutlineArrowOutward />
@@ -232,7 +232,7 @@ export default function WhyAswanthSection() {
                     href="https://dashboard-ui-five-umber.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-fit flex gap-1.5 sm:gap-2 items-center px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-sm text-xs tracking-wide cursor-pointer"
+                    className="btn-primary w-fit flex gap-1.5 sm:gap-2 items-center px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-pill text-xs tracking-wide cursor-pointer"
                   >
                     View Live
                     <MdOutlineArrowOutward />
@@ -247,7 +247,7 @@ export default function WhyAswanthSection() {
             <motion.div
               variants={fadeUp}
               whileHover={smoothHover}
-              className="bg-surface-card rounded-xl p-5 sm:p-6 border border-border-default flex flex-col justify-between"
+              className="bg-surface-card rounded-card p-5 sm:p-6 shadow-xs flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between">
@@ -274,7 +274,7 @@ export default function WhyAswanthSection() {
               >
                 <motion.div
                   variants={fadeUp}
-                  className="border border-border-default rounded-lg overflow-hidden bg-surface-muted"
+                  className="rounded-control overflow-hidden bg-surface-muted"
                 >
                   <Image
                     src="/images/home/kannur.webp"
@@ -304,7 +304,7 @@ export default function WhyAswanthSection() {
                     href="https://www.kannuruniversity.ac.in/en/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-fit shrink-0 flex gap-2 items-center px-4 py-2 rounded-sm text-xs tracking-wide cursor-pointer"
+                    className="btn-primary w-fit shrink-0 flex gap-2 items-center px-4 py-2 rounded-pill text-xs tracking-wide cursor-pointer"
                   >
                     Visit
                     <MdOutlineArrowOutward />
@@ -329,7 +329,7 @@ export default function WhyAswanthSection() {
                     href="https://kannur-university-website.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-fit shrink-0 flex gap-2 items-center px-4 py-2 rounded-sm text-xs tracking-wide cursor-pointer"
+                    className="btn-primary w-fit shrink-0 flex gap-2 items-center px-4 py-2 rounded-pill text-xs tracking-wide cursor-pointer"
                   >
                     Preview
                     <MdOutlineArrowOutward />

@@ -109,10 +109,10 @@ export default function DoctorIconShowcase() {
       <div className="mt-4">
         <Link
           href="/projects/doctor-one"
-          className="inline-flex items-center gap-2 rounded-lg border border-border-default bg-surface-card px-5 py-3 text-sm font-semibold text-text-primary hover:bg-surface-muted transition-colors"
+          className="group inline-flex h-10 items-center justify-center gap-2 rounded-pill bg-surface-card/90 px-5 text-sm font-medium text-text-primary shadow-xs backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98]"
         >
           View Doctor One Platform
-          <MdOutlineArrowOutward className="text-sm text-text-muted" />
+          <MdOutlineArrowOutward className="text-sm text-text-muted transition-colors group-hover:text-primary" />
         </Link>
       </div>
     </ProjectShowcase>

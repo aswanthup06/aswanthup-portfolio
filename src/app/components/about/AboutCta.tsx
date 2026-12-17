@@ -3,13 +3,14 @@
 import React from "react";
 import { motion, type Variants } from "framer-motion";
 import { MdOutlineArrowOutward } from "react-icons/md";
-import { FaDownload, FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { IoLogoWhatsapp } from "react-icons/io";
 import { Check } from "lucide-react";
 import { useContactModal } from "../../context/ContactModalContext";
 import { useClipboard } from "../../hooks/useClipboard";
 import { PREMIUM_EASE } from "../../lib/animations";
 import { SITE_CONFIG } from "../../data/site";
+import { ResumeDownloadButton } from "../ui/ResumeDownloadButton";
 
 const container: Variants = {
   hidden: {},
@@ -70,7 +71,7 @@ export default function AboutCta() {
       variants={item}
       {...inView}
       aria-labelledby="cta-heading"
-      className="relative mt-16 md:mt-20 overflow-hidden rounded-3xl border border-border-default bg-brand-banner p-6 sm:p-8 md:p-14"
+      className="relative mt-16 md:mt-20 overflow-hidden rounded-banner bg-brand-banner p-6 sm:p-8 md:p-14 shadow-xs"
     >
       {/* soft decoration */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -87,13 +88,13 @@ export default function AboutCta() {
           }}
         />
         <motion.div
-          className="absolute -left-12 -top-12 h-64 w-64 rounded-full blur-3xl"
+          className="absolute -left-12 -top-12 h-64 w-64 rounded-circle blur-3xl"
           style={{ backgroundColor: "var(--color-blob-1)" }}
           animate={{ x: [0, 30, 0], y: [0, 20, 0] }}
           transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
         />
         <motion.div
-          className="absolute -bottom-16 right-1/3 h-64 w-64 rounded-full blur-3xl"
+          className="absolute -bottom-16 right-1/3 h-64 w-64 rounded-circle blur-3xl"
           style={{ backgroundColor: "var(--color-blob-2)" }}
           animate={{ x: [0, -30, 0], y: [0, -20, 0] }}
           transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
@@ -126,22 +127,13 @@ export default function AboutCta() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <button
               onClick={openModal}
-              className="btn-primary inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold transition-all duration-300"
+              className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer"
             >
               Get in Touch
               <MdOutlineArrowOutward className="text-base" />
             </button>
 
-            <a
-              href={SITE_CONFIG.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              download="Aswanth_UP_Resume.pdf"
-              className="group inline-flex items-center gap-2 rounded-md border border-border-default bg-surface-card px-5 py-3 text-sm font-medium text-text-primary transition-all duration-300 hover:border-border-strong hover:bg-surface-muted"
-            >
-              <FaDownload className="text-xs text-text-muted transition-transform group-hover:-translate-y-0.5" />
-              <span>Download Resume</span>
-            </a>
+            <ResumeDownloadButton />
           </div>
         </div>
 
@@ -149,7 +141,7 @@ export default function AboutCta() {
         <motion.ul
           variants={container}
           {...inView}
-          className="border-t border-border-default"
+          className="space-y-1"
         >
           {contacts.map((contact) => (
             <motion.li key={contact.label} variants={item}>
@@ -157,10 +149,10 @@ export default function AboutCta() {
                 <button
                   type="button"
                   onClick={() => copy(contact.handle)}
-                  className="group flex w-full text-left items-center gap-4 border-b border-border-default py-4 transition-colors duration-500 cursor-pointer"
+                  className="group flex w-full text-left items-center gap-4 py-3.5 transition-colors duration-200 cursor-pointer"
                   aria-label="Copy email address to clipboard"
                 >
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-text-body duration-300 transition-colors group-hover:text-primary">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-circle text-text-body transition-all duration-200 group-hover:scale-110 group-hover:text-primary">
                     {copied ? (
                       <Check size={18} className="text-primary" />
                     ) : (
@@ -183,7 +175,7 @@ export default function AboutCta() {
                     </span>
                   </span>
 
-                  <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-surface-muted text-text-muted group-hover:text-primary transition-colors">
+                  <span className="text-xs font-semibold px-2.5 py-1 rounded-tag bg-surface-muted text-text-muted group-hover:text-primary transition-colors">
                     {copied ? "Copied!" : "Copy"}
                   </span>
                 </button>
@@ -192,9 +184,9 @@ export default function AboutCta() {
                   href={contact.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center gap-4 border-b border-border-default py-4 transition-colors duration-500"
+                  className="group flex items-center gap-4 py-3.5 transition-colors duration-200"
                 >
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-text-body duration-300 transition-colors group-hover:text-primary">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-circle text-text-body transition-all duration-200 group-hover:scale-110 group-hover:text-primary">
                     <contact.Icon aria-hidden="true" />
                   </span>
 
@@ -209,7 +201,7 @@ export default function AboutCta() {
 
                   <MdOutlineArrowOutward
                     aria-hidden="true"
-                    className="shrink-0 text-lg text-text-muted transition-colors group-hover:text-primary"
+                    className="shrink-0 text-lg text-text-muted transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary"
                   />
                 </a>
               )}

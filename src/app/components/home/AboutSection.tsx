@@ -2,18 +2,13 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
 import { MdOutlineArrowOutward } from "react-icons/md";
-import {
-  FaCheck,
-  FaDownload,
-  FaGithub,
-  FaLinkedinIn,
-} from "react-icons/fa6";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { IoLogoWhatsapp } from "react-icons/io";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { FEATURED, LIVE_SITES } from "../../data/projects";
 import { fadeUp, stagger } from "../../lib/animations";
+import { ResumeDownloadButton } from "../ui/ResumeDownloadButton";
 
 export default function AboutSection() {
   const shippedCount = FEATURED.length + LIVE_SITES.length;
@@ -52,7 +47,7 @@ export default function AboutSection() {
           className="
             md:mt-0 mt-3
             btn-primary
-            rounded-md
+            rounded-pill
             px-6 py-2.5
             text-sm font-medium
             inline-flex items-center gap-2
@@ -78,14 +73,14 @@ export default function AboutSection() {
           variants={fadeUp}
           whileHover={{ y: -5 }}
           transition={{ duration: 0.25 }}
-          className="bg-surface-card md:col-span-1 lg:row-span-3 border border-border-default rounded-xl p-5 sm:p-6 hover:shadow-xl flex flex-col justify-between duration-500"
+          className="bg-surface-card md:col-span-1 lg:row-span-3 rounded-card p-5 sm:p-6 shadow-xs hover:shadow-xl flex flex-col justify-between duration-500"
         >
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-text-muted mb-4">
               Profile
             </p>
 
-            <div className="w-20 h-20 border border-border-default rounded-full flex items-center justify-center mb-4 overflow-hidden bg-surface-muted">
+            <div className="w-20 h-20 rounded-circle flex items-center justify-center mb-4 overflow-hidden bg-surface-muted shadow-2xs">
               <Image
                 src="/images/about/me.webp"
                 alt="Aswanth UP UI Developer"
@@ -114,7 +109,7 @@ export default function AboutSection() {
               {["JavaScript", "TypeScript", "React", "Next.js", "Tailwind", "Figma"].map((item) => (
                 <span
                   key={item}
-                  className="px-3 py-1 rounded-sm bg-surface-muted text-xs text-text-body font-medium"
+                  className="px-3 py-1 rounded-tag bg-surface-muted text-xs text-text-body font-medium"
                 >
                   {item}
                 </span>
@@ -122,7 +117,7 @@ export default function AboutSection() {
             </div>
           </div>
 
-          <div className="pt-6 border-t border-border-subtle mt-6">
+          <div className="pt-4 mt-4">
             <p className="text-sm text-text-muted">Based in Kerala, India</p>
 
             <p className="text-sm text-text-primary font-medium mt-1">
@@ -135,7 +130,7 @@ export default function AboutSection() {
         <motion.article
           variants={fadeUp}
           whileHover={{ y: -5 }}
-          className="bg-surface-card rounded-xl p-5 sm:p-6 border border-border-default hover:shadow-xl flex flex-col justify-between md:col-span-1 lg:row-span-2 h-full"
+          className="bg-surface-card rounded-card p-5 sm:p-6 shadow-xs hover:shadow-xl flex flex-col justify-between md:col-span-1 lg:row-span-2 h-full"
         >
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
@@ -153,10 +148,10 @@ export default function AboutSection() {
 
           <div className="mt-6 space-y-4">
             <div className="flex flex-wrap gap-2">
-              <span className="px-2.5 py-1 rounded-md bg-primary-subtle text-primary text-xs font-medium">
+              <span className="px-2.5 py-1 rounded-tag bg-primary-subtle text-primary text-xs font-medium">
                 {FEATURED.length} Case Studies
               </span>
-              <span className="px-2.5 py-1 rounded-md bg-surface-muted text-text-body text-xs font-medium">
+              <span className="px-2.5 py-1 rounded-tag bg-surface-muted text-text-body text-xs font-medium">
                 {LIVE_SITES.length} Live Client Sites
               </span>
             </div>
@@ -172,7 +167,7 @@ export default function AboutSection() {
         <motion.article
           variants={fadeUp}
           whileHover={{ y: -5 }}
-          className="bg-surface-card border rounded-xl border-border-default hover:shadow-xl p-5 sm:p-6 flex items-center gap-4 h-fit md:col-span-1"
+          className="bg-surface-card rounded-card shadow-xs hover:shadow-xl p-5 sm:p-6 flex items-center gap-4 h-fit md:col-span-1"
         >
           <motion.div
             animate={{
@@ -183,7 +178,7 @@ export default function AboutSection() {
               repeat: Infinity,
               repeatDelay: 2,
             }}
-            className="w-10 h-10 shrink-0 rounded-xl bg-primary-subtle text-primary flex items-center justify-center font-bold text-sm"
+            className="w-10 h-10 shrink-0 rounded-icon bg-primary-subtle text-primary flex items-center justify-center font-bold text-sm"
           >
             ⚡
           </motion.div>
@@ -207,7 +202,7 @@ export default function AboutSection() {
         <motion.article
           variants={fadeUp}
           whileHover={{ y: -4 }}
-          className="bg-surface-card rounded-xl p-5 sm:p-6 border border-border-default hover:shadow-lg h-full flex flex-col justify-between md:col-span-1"
+          className="bg-surface-card rounded-card p-5 sm:p-6 shadow-xs hover:shadow-lg h-full flex flex-col justify-between md:col-span-1"
         >
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
@@ -230,7 +225,7 @@ export default function AboutSection() {
               {["Design Tokens", "Reusable Components", "Tailwind CSS"].map((item) => (
                 <span
                   key={item}
-                  className="px-2.5 py-1 rounded-md bg-primary-subtle text-primary text-xs font-medium"
+                  className="px-2.5 py-1 rounded-tag bg-primary-subtle text-primary text-xs font-medium"
                 >
                   {item}
                 </span>
@@ -243,7 +238,7 @@ export default function AboutSection() {
         <motion.article
           variants={fadeUp}
           whileHover={{ y: -5 }}
-          className="bg-surface-card rounded-xl p-5 sm:p-6 border border-border-default hover:shadow-xl flex flex-wrap items-center justify-between gap-4 md:col-span-2 lg:col-span-2"
+          className="bg-surface-card rounded-card p-5 sm:p-6 shadow-xs hover:shadow-xl flex flex-wrap items-center justify-between gap-4 md:col-span-2 lg:col-span-2"
         >
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
@@ -260,7 +255,7 @@ export default function AboutSection() {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <ResumeDownloadPill />
+            <ResumeDownloadButton variant="pill" label="Resume" />
 
             <SocialLink
               href="https://github.com/aswanthup06"
@@ -317,7 +312,7 @@ function SocialLink({
       className="
         h-8
         w-8
-        rounded-full
+        rounded-circle
         bg-surface-muted
         flex
         items-center
@@ -329,121 +324,6 @@ function SocialLink({
       "
     >
       {children}
-    </motion.a>
-  );
-}
-
-/* Resume Download Pill with Progress & Confirmation */
-
-type DownloadPhase = "idle" | "downloading" | "done";
-
-function ResumeDownloadPill() {
-  const reduceMotion = useReducedMotion();
-  const [phase, setPhase] = useState<DownloadPhase>("idle");
-  const timersRef = useRef<number[]>([]);
-
-  useEffect(() => {
-    return () => {
-      timersRef.current.forEach((id) => window.clearTimeout(id));
-    };
-  }, []);
-
-  const handleClick = () => {
-    timersRef.current.forEach((id) => window.clearTimeout(id));
-    timersRef.current = [];
-
-    if (reduceMotion) {
-      setPhase("done");
-      timersRef.current.push(
-        window.setTimeout(() => setPhase("idle"), 2000)
-      );
-      return;
-    }
-
-    setPhase("downloading");
-    timersRef.current.push(
-      window.setTimeout(() => setPhase("done"), 850),
-      window.setTimeout(() => setPhase("idle"), 2850)
-    );
-  };
-
-  const stateClasses =
-    phase === "done"
-      ? "bg-primary text-white"
-      : phase === "downloading"
-      ? "bg-surface-muted text-primary"
-      : "bg-surface-muted text-text-body hover:bg-primary hover:text-white";
-
-  return (
-    <motion.a
-      href="/Aswanth_UP_Resume.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-      download="Aswanth_UP_Resume.pdf"
-      onClick={handleClick}
-      whileHover={reduceMotion ? undefined : { scale: 1.06, y: -2 }}
-      whileTap={reduceMotion ? undefined : { scale: 0.94 }}
-      className={`group relative inline-flex h-8 items-center gap-1.5 overflow-hidden rounded-full px-3.5 text-xs font-semibold transition-colors ${stateClasses}`}
-    >
-      {phase === "downloading" && (
-        <motion.span
-          aria-hidden="true"
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 0.85, ease: "easeInOut" }}
-          className="pointer-events-none absolute inset-0 origin-left bg-primary/20"
-        />
-      )}
-
-      <AnimatePresence mode="wait" initial={false}>
-        {phase === "done" ? (
-          <motion.span
-            key="done"
-            initial={reduceMotion ? false : { opacity: 0, y: 4 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
-            transition={{ duration: 0.18 }}
-            className="relative z-10 inline-flex items-center gap-1.5"
-          >
-            <FaCheck size={11} aria-hidden="true" />
-            Saved
-          </motion.span>
-        ) : phase === "downloading" ? (
-          <motion.span
-            key="downloading"
-            initial={reduceMotion ? false : { opacity: 0, y: 4 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
-            transition={{ duration: 0.18 }}
-            className="relative z-10 inline-flex items-center gap-1.5"
-          >
-            <motion.span
-              animate={{ y: [0, 2, 0] }}
-              transition={{ duration: 0.45, repeat: Infinity, ease: "easeInOut" }}
-              className="inline-flex"
-            >
-              <FaDownload size={11} aria-hidden="true" />
-            </motion.span>
-            Saving...
-          </motion.span>
-        ) : (
-          <motion.span
-            key="idle"
-            initial={reduceMotion ? false : { opacity: 0, y: 4 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
-            transition={{ duration: 0.18 }}
-            className="relative z-10 inline-flex items-center gap-1.5"
-          >
-            <FaDownload
-              size={11}
-              aria-hidden="true"
-              className="transition-transform duration-200 group-hover:translate-y-0.5"
-            />
-            Resume
-          </motion.span>
-        )}
-      </AnimatePresence>
     </motion.a>
   );
 }

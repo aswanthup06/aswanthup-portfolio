@@ -51,7 +51,7 @@ export default function FeaturedProjectCard({
         decorative
         className={`block md:col-span-7 ${flip ? "md:order-2" : ""}`}
       >
-        <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-border-default bg-surface-muted shadow-sm transition-shadow duration-500 group-hover:shadow-xl">
+        <div className="relative aspect-[16/10] overflow-hidden rounded-card bg-surface-muted shadow-sm transition-shadow duration-500 group-hover:shadow-xl">
           <Image
             src={project.image}
             alt={`${project.title} preview`}
@@ -84,7 +84,7 @@ export default function FeaturedProjectCard({
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <ProjectLink
             project={project}
-            className="btn-primary inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-medium transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
             {ctaLabel(project)}
             {project.href ? (
@@ -102,7 +102,7 @@ export default function FeaturedProjectCard({
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-md border border-border-default bg-surface-card px-5 py-2.5 text-sm font-medium text-text-primary transition-colors hover:border-border-strong hover:bg-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              className="group inline-flex h-10 items-center justify-center gap-2 rounded-pill bg-surface-card/90 px-5 text-sm font-medium text-text-primary shadow-xs backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               Live Site
               <MdOutlineArrowOutward aria-hidden="true" className="text-base" />

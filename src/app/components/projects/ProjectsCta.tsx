@@ -55,7 +55,7 @@ export default function ProjectsCta() {
         <button
           type="button"
           onClick={openModal}
-          className="btn-primary inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-medium transition-all duration-300 cursor-pointer"
+          className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer"
         >
           Get in Touch
           <MdOutlineArrowOutward aria-hidden="true" className="text-base" />

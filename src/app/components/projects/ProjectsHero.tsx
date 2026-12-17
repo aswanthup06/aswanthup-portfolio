@@ -67,7 +67,7 @@ function Sticker({
       <motion.div
         animate={{ y: float }}
         transition={{ duration, repeat: Infinity, ease: "easeInOut" }}
-        className="flex items-center gap-1.5 whitespace-nowrap rounded-full border border-border-default bg-surface-card/95 backdrop-blur-xs px-2.5 py-1 text-[10px] font-semibold text-text-primary shadow-md shadow-black/5 sm:px-3 sm:py-1.5 sm:text-xs"
+        className="flex items-center gap-1.5 whitespace-nowrap rounded-tag bg-surface-card/95 backdrop-blur-xs px-2.5 py-1 text-[10px] font-semibold text-text-primary shadow-md shadow-black/5 sm:px-3 sm:py-1.5 sm:text-xs"
       >
         {children}
       </motion.div>
@@ -128,7 +128,7 @@ function ShotStack() {
                 repeat: Infinity,
                 ease: "easeInOut",
               }}
-              className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-border-default bg-surface-muted shadow-xl shadow-black/10"
+              className="relative aspect-[4/3] w-full overflow-hidden rounded-card bg-surface-muted shadow-xl shadow-black/10"
             >
               <Image
                 src={p.image}
@@ -145,7 +145,7 @@ function ShotStack() {
 
       {/* slow spinning dashed ring */}
       <motion.div
-        className="absolute right-2 -top-3 sm:-right-2 sm:-top-5 h-16 w-16 sm:h-20 sm:w-20 rounded-full border-2 border-dashed border-primary/30 pointer-events-none"
+        className="absolute right-2 -top-3 sm:-right-2 sm:-top-5 h-16 w-16 sm:h-20 sm:w-20 rounded-circle border-2 border-dashed border-primary/30 pointer-events-none"
         animate={{ rotate: 360 }}
         transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
       />
@@ -174,7 +174,7 @@ function ShotStack() {
         duration={5.5}
         delay={1.3}
       >
-        <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+        <span className="h-1.5 w-1.5 rounded-circle bg-primary" />
         {FEATURED.length} case studies
       </Sticker>
     </div>
@@ -200,8 +200,8 @@ export default function ProjectsHero() {
           className="mb-5 inline-flex items-center gap-2 text-xs font-medium text-text-body md:text-sm"
         >
           <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-full bg-primary opacity-60" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
+            <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-circle bg-primary opacity-60" />
+            <span className="relative inline-flex h-2 w-2 rounded-circle bg-primary" />
           </span>
           Selected Work · UI Development
         </motion.div>
@@ -229,7 +229,7 @@ export default function ProjectsHero() {
         >
           <a
             href="#case-studies"
-            className="btn-primary inline-flex items-center gap-2 rounded-md px-6 py-2.5 text-sm font-medium transition-all duration-300"
+            className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
           >
             View case studies
             <MdArrowForward aria-hidden="true" className="rotate-90 text-base" />
@@ -238,7 +238,7 @@ export default function ProjectsHero() {
           <button
             type="button"
             onClick={openModal}
-            className="inline-flex items-center gap-2 rounded-md border border-border-default bg-surface-card px-5 py-2.5 text-sm font-medium text-text-primary transition-colors hover:bg-surface-muted cursor-pointer"
+            className="group inline-flex h-10 items-center justify-center gap-2 rounded-pill bg-surface-card/90 px-5 text-sm font-medium text-text-primary shadow-xs backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98] cursor-pointer"
           >
             Get in Touch
             <MdOutlineArrowOutward aria-hidden="true" className="text-base" />

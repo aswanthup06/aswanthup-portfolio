@@ -25,10 +25,9 @@ function FeaturedProject() {
         grid-cols-1
         lg:grid-cols-2
         overflow-hidden
-        rounded-2xl
-        border
-        border-border-default
+        rounded-banner
         bg-surface-card
+        shadow-xs
         mt-10 md:mt-12
       "
     >
@@ -74,7 +73,7 @@ function FeaturedProject() {
             py-1.5
             sm:px-4
             sm:py-2
-            rounded-md
+            rounded-tag
             bg-white/10
             backdrop-blur-xl
             shadow-[0_4px_24px_rgba(0,0,0,0.15)]
@@ -84,7 +83,7 @@ function FeaturedProject() {
             pointer-events-none
           "
         >
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
+          <span className="w-1.5 h-1.5 rounded-circle bg-emerald-400 shrink-0" />
 
           <p className="text-white text-xs md:text-sm font-medium tracking-wide">
             Helping first-time job seekers land their first role
@@ -100,7 +99,7 @@ function FeaturedProject() {
             right-4
             w-11
             h-11
-            rounded-full
+            rounded-circle
             bg-white
             text-black
             flex
@@ -143,7 +142,7 @@ function FeaturedProject() {
               className="
                 px-3
                 py-1
-                rounded-md
+                rounded-tag
                 bg-surface-muted
                 text-xs
                 text-text-secondary
@@ -162,7 +161,7 @@ function FeaturedProject() {
               className="
                 px-3
                 py-1
-                rounded-md
+                rounded-tag
                 bg-primary-subtle
                 text-xs
                 text-primary
@@ -254,18 +253,20 @@ export default function ProjectsSection() {
             className="
               group
               btn-primary
-              rounded-md
-              h-11
+              rounded-pill
+              h-10
               px-6
               font-semibold
               text-sm
-              flex
+              inline-flex
               items-center
+              justify-center
               gap-2
               w-fit
-              justify-center
               transition-all
-              duration-300
+              duration-200
+              hover:-translate-y-0.5
+              active:scale-[0.98]
             "
           >
             Explore All Projects
@@ -304,7 +305,7 @@ export default function ProjectsSection() {
                     duration: 0.55,
                     ease: "easeOut",
                   }}
-                  className="overflow-hidden rounded-xl relative border border-border-default bg-surface-muted"
+                  className="overflow-hidden rounded-card relative bg-surface-muted shadow-xs"
                 >
                   <Link
                     href={project.slug}
@@ -337,10 +338,8 @@ export default function ProjectsSection() {
                         className="
                           px-3
                           py-1
-                          rounded-md
-                          bg-black
-                          border
-                          border-white/10
+                          rounded-tag
+                          bg-black/80
                           backdrop-blur-md
                           text-xs
                           text-white
@@ -361,7 +360,7 @@ export default function ProjectsSection() {
                       right-4
                       w-11
                       h-11
-                      rounded-full
+                      rounded-circle
                       bg-white
                       text-black
                       flex

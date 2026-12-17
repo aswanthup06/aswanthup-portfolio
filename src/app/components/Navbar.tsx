@@ -197,7 +197,7 @@ export default function Navbar() {
           delay: 0.1,
           ease: "easeOut",
         }}
-        className="navbar-pill pointer-events-auto relative border shadow-2xl bg-surface-card border-border-default rounded-lg h-14 flex items-center justify-between px-2 w-full md:w-fit mt-4 md:gap-24"
+        className="navbar-pill pointer-events-auto relative shadow-xl bg-surface-card/95 backdrop-blur-md rounded-pill h-14 flex items-center justify-between px-2 w-full md:w-fit mt-4 md:gap-24"
       >
         <motion.div
           initial={{ opacity: 0, scale: 0.8, rotate: -8 }}
@@ -216,7 +216,7 @@ export default function Navbar() {
             className="
     navbar-logo
     btn-primary
-    h-10 w-10 rounded
+    h-10 w-10 rounded-pill
     flex items-center justify-center
   "
           >
@@ -279,7 +279,7 @@ export default function Navbar() {
             className="
               hidden md:flex
               btn-primary
-              rounded-md
+              rounded-pill
               h-10 px-5
               font-semibold text-sm
               items-center gap-2 justify-center
@@ -315,7 +315,7 @@ export default function Navbar() {
             className="
               md:hidden
               btn-primary
-              rounded-md
+              rounded-pill
               h-10 w-10
               flex items-center justify-center
               cursor-pointer
@@ -357,8 +357,8 @@ export default function Navbar() {
               data-lenis-prevent
               className="
                 absolute top-16 left-0 w-full
-                bg-surface-card border border-border-default
-                rounded-lg shadow-xl p-4
+                bg-surface-card/95 backdrop-blur-md shadow-2xl
+                rounded-card shadow-xl p-4
                 flex flex-col gap-4
                 max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain chat-scrollbar touch-pan-y
                 md:hidden
@@ -394,7 +394,7 @@ export default function Navbar() {
                   className="
                     mt-2
                     btn-primary
-                    rounded-md
+                    rounded-pill
                     h-11
                     font-semibold text-sm
                     flex items-center gap-2 justify-center

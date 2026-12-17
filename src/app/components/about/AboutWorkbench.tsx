@@ -30,7 +30,7 @@ const inView = {
 } as const;
 
 const card =
-  "bg-surface-card border border-border-default rounded-xl transition-shadow duration-300 hover:shadow-xl";
+  "bg-surface-card rounded-card shadow-xs transition-shadow duration-300 hover:shadow-xl";
 
 export default function AboutWorkbench() {
   return (
@@ -59,12 +59,12 @@ export default function AboutWorkbench() {
               whileHover={hover}
               className={`${card} relative flex flex-col justify-between p-5 sm:p-6 ${
                 isHighlight
-                  ? "!border-2 !border-primary shadow-sm md:col-span-2 lg:col-span-1"
+                  ? "border-2 border-primary shadow-sm md:col-span-2 lg:col-span-1"
                   : ""
               }`}
             >
               {isHighlight && (
-                <div className="absolute -top-[1px] -translate-y-1/2 right-4 sm:right-6 inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1 sm:py-1.5 text-xs font-medium text-[var(--color-btn-primary-text,#ffffff)] shadow-sm select-none">
+                <div className="absolute -top-[1px] -translate-y-1/2 right-4 sm:right-6 inline-flex items-center gap-1.5 rounded-tag bg-primary px-3 py-1 sm:py-1.5 text-xs font-medium text-[var(--color-btn-primary-text,#ffffff)] shadow-sm select-none">
                   <HiSparkles className="h-3.5 w-3.5 shrink-0" />
                   Productivity Multiplier
                 </div>
@@ -89,16 +89,16 @@ export default function AboutWorkbench() {
                 </p>
 
                 <ul
-                  className={`mt-6 divide-y divide-border-subtle/70 ${
+                  className={`mt-6 ${
                     isHighlight
-                      ? "md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-3 md:divide-y-0 lg:block lg:divide-y lg:divide-border-subtle/70"
-                      : ""
+                      ? "space-y-3 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-3 md:space-y-0 lg:block lg:space-y-3"
+                      : "space-y-3"
                   }`}
                 >
                   {group.items.map(({ name, role, Icon, pill, textColor }) => (
                     <li
                       key={name}
-                      className="flex items-start sm:items-center justify-between gap-3 py-2.5 first:pt-0 last:pb-0 md:py-2 lg:py-2.5"
+                      className="flex items-start sm:items-center justify-between gap-3"
                     >
                       <div className="flex min-w-0 items-start sm:items-center gap-3">
                         <span className="flex h-5 w-5 sm:h-6 sm:w-6 shrink-0 items-center justify-center text-text-secondary mt-0.5 sm:mt-0">
@@ -129,7 +129,7 @@ export default function AboutWorkbench() {
               </div>
 
               {isHighlight && (
-                <p className="mt-6 border-t border-border-subtle pt-4 text-[11px] italic leading-relaxed text-text-muted">
+                <p className="mt-6 pt-2 text-[11px] italic leading-relaxed text-text-muted">
                   &ldquo;I treat AI as a high-precision power tool: it doesn’t replace foundational knowledge, but it multiplies speed and shortens the loop from idea to production.&rdquo;
                 </p>
               )}

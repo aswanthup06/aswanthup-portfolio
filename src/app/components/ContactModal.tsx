@@ -21,10 +21,10 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function getInputClassName(hasError: boolean, shapeClasses: string): string {
   const baseClasses =
-    "w-full text-sm border transition-all focus:outline-none focus:ring-2 text-text-primary placeholder:text-text-muted/60";
+    "w-full text-sm transition-all focus:outline-none focus:ring-2 text-text-primary placeholder:text-text-muted/60";
   const stateClasses = hasError
-    ? "bg-error-subtle border-error-border focus:border-error-text focus:ring-error-text/20"
-    : "bg-surface-subtle border-border-default focus:bg-surface-card focus:border-primary focus:ring-primary/20";
+    ? "bg-error-subtle focus:ring-error-text/25"
+    : "bg-surface-subtle focus:bg-surface-muted/60 focus:ring-primary/20";
 
   return `${baseClasses} ${shapeClasses} ${stateClasses}`;
 }
@@ -268,7 +268,7 @@ export default function ContactModal() {
           >
             <div
               data-lenis-prevent
-              className="relative h-full bg-surface-card rounded-2xl border border-border-default shadow-2xl p-6 overflow-y-auto overscroll-contain no-scrollbar flex flex-col justify-between"
+              className="relative h-full bg-surface-card rounded-banner shadow-2xl p-6 overflow-y-auto overscroll-contain no-scrollbar flex flex-col justify-between"
             >
               {/* Absolute Close Button: exactly 24px (top-6 right-6) matching card p-6 */}
               <motion.button
@@ -276,7 +276,7 @@ export default function ContactModal() {
                 whileTap={{ scale: 0.92 }}
                 onClick={handleClose}
                 aria-label="Close modal"
-                className="absolute top-6 right-6 z-20 h-8 w-8 rounded-full border border-border-default/70 flex items-center justify-center text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors cursor-pointer"
+                className="absolute top-6 right-6 z-20 h-8 w-8 rounded-circle bg-surface-subtle flex items-center justify-center text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors cursor-pointer"
               >
                 <IoMdClose className="text-base" />
               </motion.button>
@@ -291,7 +291,7 @@ export default function ContactModal() {
                     transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                     className="my-auto py-8 text-center flex flex-col items-center"
                   >
-                    <div className="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-200/80 text-emerald-600 flex items-center justify-center shadow-md shadow-emerald-500/10">
+                    <div className="w-16 h-16 rounded-circle bg-emerald-500/15 text-emerald-600 flex items-center justify-center shadow-md shadow-emerald-500/10">
                       <CheckCircle2 className="w-8 h-8 text-emerald-600" />
                     </div>
 
@@ -304,7 +304,7 @@ export default function ContactModal() {
                     </p>
 
                     {sentEmail ? (
-                      <div className="mt-5 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-subtle border border-border-default text-xs text-text-secondary">
+                      <div className="mt-5 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-pill bg-surface-subtle text-xs text-text-secondary">
                         <span className="text-text-muted">Replying to:</span>
                         <span className="font-semibold text-text-primary">{sentEmail}</span>
                       </div>
@@ -314,14 +314,14 @@ export default function ContactModal() {
                       <button
                         type="button"
                         onClick={handleClose}
-                        className="btn-primary h-11 w-full rounded-md text-sm font-semibold flex items-center justify-center transition-all cursor-pointer"
+                        className="btn-primary h-11 w-full rounded-pill text-sm font-semibold flex items-center justify-center transition-all cursor-pointer"
                       >
                         Done
                       </button>
                       <button
                         type="button"
                         onClick={handleResetForm}
-                        className="h-10 w-full rounded-md text-xs font-medium text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors cursor-pointer"
+                        className="h-10 w-full rounded-pill text-xs font-medium text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors cursor-pointer"
                       >
                         Send another note
                       </button>
@@ -373,7 +373,7 @@ export default function ContactModal() {
                           aria-invalid={Boolean(errors.name && touched.name)}
                           className={getInputClassName(
                             Boolean(errors.name && touched.name),
-                            "h-11 px-3.5 rounded-md"
+                            "h-11 px-3.5 rounded-control"
                           )}
                         />
                         <FieldError message={touched.name ? errors.name : undefined} />
@@ -392,7 +392,7 @@ export default function ContactModal() {
                           aria-invalid={Boolean(errors.email && touched.email)}
                           className={getInputClassName(
                             Boolean(errors.email && touched.email),
-                            "h-11 px-3.5 rounded-md"
+                            "h-11 px-3.5 rounded-control"
                           )}
                         />
                         <FieldError message={touched.email ? errors.email : undefined} />
@@ -416,7 +416,7 @@ export default function ContactModal() {
                           aria-invalid={Boolean(errors.message && touched.message)}
                           className={getInputClassName(
                             Boolean(errors.message && touched.message),
-                            "px-3.5 py-2.5 rounded-xl resize-none"
+                            "px-3.5 py-2.5 rounded-control resize-none"
                           )}
                         />
                         <FieldError message={touched.message ? errors.message : undefined} />
@@ -430,7 +430,7 @@ export default function ContactModal() {
                             animate={{ opacity: 1, height: "auto", y: 0 }}
                             exit={{ opacity: 0, height: 0, y: -6 }}
                             transition={{ duration: 0.25 }}
-                            className="rounded-lg border border-error-border bg-error-subtle p-3 text-xs flex items-start gap-2.5 text-error-text"
+                            className="rounded-control bg-error-subtle p-3 text-xs flex items-start gap-2.5 text-error-text"
                           >
                             <AlertCircle className="w-4 h-4 text-error-text shrink-0 mt-0.5" />
                             <div className="flex-1">
@@ -448,11 +448,11 @@ export default function ContactModal() {
                         whileTap={{ scale: 0.98 }}
                         type="submit"
                         disabled={loading}
-                        className="btn-primary h-11 w-full rounded-md text-sm font-semibold flex items-center justify-center gap-2 transition-all duration-300 cursor-pointer disabled:opacity-70"
+                        className="btn-primary h-11 w-full rounded-pill text-sm font-semibold flex items-center justify-center gap-2 transition-all duration-300 cursor-pointer disabled:opacity-70"
                       >
                         {loading ? (
                           <>
-                            <div className="w-4 h-4 border-2 border-current/30 border-t-current rounded-full animate-spin" />
+                            <div className="w-4 h-4 border-2 border-current/30 border-t-current rounded-circle animate-spin" />
                             <span>Sending message...</span>
                           </>
                         ) : (
@@ -468,7 +468,7 @@ export default function ContactModal() {
               </AnimatePresence>
 
               {/* Quiet Direct Channels Footer */}
-              <div className="pt-4 mt-6 border-t border-border-default/70">
+              <div className="pt-4 mt-5">
                 <p className="text-[11px] font-medium uppercase tracking-wider text-text-muted mb-2">
                   Or connect directly
                 </p>

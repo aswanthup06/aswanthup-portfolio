@@ -109,7 +109,7 @@ export default function ZenowaySpotlight() {
           transition={{ duration: 0.35, ease: PREMIUM_EASE }}
           className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-3 right-3 z-50 sm:bottom-6 sm:right-6 sm:left-auto sm:w-[348px]"
         >
-          <div className="overflow-hidden rounded-xl bg-surface-card/95 backdrop-blur-md shadow-[var(--shadow-card-hover)]">
+          <div className="overflow-hidden rounded-card bg-surface-card/95 backdrop-blur-md shadow-[var(--shadow-card-hover)]">
             {/* Desktop / tablet banner preview */}
             <div className="relative hidden aspect-[16/7] w-full overflow-hidden bg-surface-muted sm:block">
               <Image
@@ -126,8 +126,8 @@ export default function ZenowaySpotlight() {
 
               <div className="absolute left-3 top-3 inline-flex items-center gap-1.5 text-[11px] font-medium text-white/95">
                 <span className="relative flex h-1.5 w-1.5">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75 motion-reduce:animate-none" />
-                  <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-circle bg-emerald-400 opacity-75 motion-reduce:animate-none" />
+                  <span className="relative inline-flex h-1.5 w-1.5 rounded-circle bg-emerald-400" />
                 </span>
                 Flagship Build · Live
               </div>
@@ -136,7 +136,7 @@ export default function ZenowaySpotlight() {
                 type="button"
                 onClick={dismiss}
                 aria-label="Dismiss Zenoway spotlight"
-                className="absolute right-2.5 top-2.5 flex h-7 w-7 items-center justify-center rounded-full text-white/85 transition-colors hover:text-white cursor-pointer"
+                className="absolute right-2.5 top-2.5 flex h-7 w-7 items-center justify-center rounded-circle text-white/85 transition-colors hover:text-white cursor-pointer"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -153,8 +153,8 @@ export default function ZenowaySpotlight() {
                 <div className="min-w-0 flex-1">
                   <div className="inline-flex items-center gap-1.5 text-[11px] font-medium text-primary">
                     <span className="relative flex h-1.5 w-1.5">
-                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75 motion-reduce:animate-none" />
-                      <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                      <span className="absolute inline-flex h-full w-full animate-ping rounded-circle bg-emerald-400 opacity-75 motion-reduce:animate-none" />
+                      <span className="relative inline-flex h-1.5 w-1.5 rounded-circle bg-emerald-400" />
                     </span>
                     zenoway.online
                   </div>
@@ -167,7 +167,7 @@ export default function ZenowaySpotlight() {
                   type="button"
                   onClick={dismiss}
                   aria-label="Dismiss Zenoway spotlight"
-                  className="-mr-1 -mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-text-muted transition-colors hover:text-text-primary cursor-pointer"
+                  className="-mr-1 -mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-circle text-text-muted transition-colors hover:text-text-primary cursor-pointer"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                 </button>
@@ -191,7 +191,7 @@ export default function ZenowaySpotlight() {
                 <Link
                   href="/projects/zenoway"
                   onClick={dismiss}
-                  className="btn-primary inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all duration-200"
+                  className="btn-primary inline-flex flex-1 items-center justify-center gap-1.5 rounded-pill px-3.5 py-2 text-xs font-semibold transition-all duration-200"
                 >
                   Read Case Study
                   <MdArrowForward aria-hidden="true" className="text-sm" />
@@ -202,7 +202,7 @@ export default function ZenowaySpotlight() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={dismiss}
-                  className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-surface-muted px-3.5 py-2 text-xs font-medium text-text-primary transition-colors hover:bg-surface-subtle"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-pill bg-surface-muted px-3.5 py-2 text-xs font-medium text-text-primary transition-colors hover:bg-surface-subtle"
                 >
                   Live Site
                   <MdOutlineArrowOutward aria-hidden="true" className="text-sm" />

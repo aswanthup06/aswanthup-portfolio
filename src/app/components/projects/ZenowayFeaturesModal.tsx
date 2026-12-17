@@ -162,7 +162,7 @@ export default function ZenowayFeaturesModal() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-text-primary hover:text-primary bg-surface-card border border-border-default hover:border-primary/50 transition-colors rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-2xs cursor-pointer"
+        className="group inline-flex h-10 items-center justify-center gap-2 px-5 text-sm font-medium text-text-primary bg-surface-card/90 backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98] rounded-pill focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-xs cursor-pointer"
       >
         <Layers size={16} aria-hidden="true" />
         Key Features
@@ -194,7 +194,7 @@ export default function ZenowayFeaturesModal() {
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 16, scale: 0.97 }}
                   transition={{ duration: 0.25, ease: PREMIUM_EASE }}
-                  className="relative z-10 flex max-h-[90dvh] w-full max-w-2xl flex-col overflow-hidden rounded-t-2xl sm:rounded-2xl bg-surface-card shadow-2xl"
+                  className="relative z-10 flex max-h-[90dvh] w-full max-w-2xl flex-col overflow-hidden rounded-t-banner sm:rounded-banner bg-surface-card shadow-2xl"
                 >
                   {/* Header */}
                   <div className="flex items-start justify-between gap-4 px-5 pt-5 pb-3 sm:px-6 sm:pt-6 sm:pb-3">
@@ -214,7 +214,7 @@ export default function ZenowayFeaturesModal() {
                       type="button"
                       onClick={close}
                       aria-label="Close features modal"
-                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-surface-muted text-text-muted transition-colors hover:text-text-primary cursor-pointer"
+                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-circle bg-surface-muted text-text-muted transition-colors hover:text-text-primary cursor-pointer"
                     >
                       <X size={16} aria-hidden="true" />
                     </button>
@@ -236,7 +236,7 @@ export default function ZenowayFeaturesModal() {
                             role="tab"
                             aria-selected={selected}
                             onClick={() => setActiveTab(id)}
-                            className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                            className={`rounded-pill px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
                               selected
                                 ? "btn-primary"
                                 : "bg-surface-muted text-text-body hover:text-text-primary"
@@ -261,10 +261,10 @@ export default function ZenowayFeaturesModal() {
                       {activeGroup.items.map(({ title, desc, Icon }) => (
                         <div
                           key={title}
-                          className="rounded-xl bg-surface-subtle p-4"
+                          className="rounded-card bg-surface-subtle p-4"
                         >
                           <div className="flex items-center gap-2.5">
-                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary-subtle text-primary">
+                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-icon bg-primary-subtle text-primary">
                               <Icon size={16} />
                             </span>
                             <h3 className="text-sm font-semibold text-text-primary">
@@ -293,7 +293,7 @@ export default function ZenowayFeaturesModal() {
                       href="https://www.zenoway.online"
                       target="_blank"
                       rel="noreferrer"
-                      className="btn-primary inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold transition-all"
+                      className="btn-primary inline-flex items-center gap-1.5 rounded-pill px-4 py-2 text-xs font-semibold transition-all"
                     >
                       Launch Live App
                       <ExternalLink size={14} aria-hidden="true" />

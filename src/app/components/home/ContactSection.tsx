@@ -2,13 +2,14 @@
 
 import { motion, MotionConfig } from "framer-motion";
 import { MdOutlineArrowOutward } from "react-icons/md";
-import { FaDownload, FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { Check } from "lucide-react";
 import { useContactModal } from "../../context/ContactModalContext";
 import { useClipboard } from "../../hooks/useClipboard";
 import { fadeUp } from "../../lib/animations";
 import { SITE_CONFIG } from "../../data/site";
 import { Container } from "../ui/Container";
+import { ResumeDownloadButton } from "../ui/ResumeDownloadButton";
 
 export default function ContactSection() {
   const { openModal } = useContactModal();
@@ -27,7 +28,7 @@ export default function ContactSection() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, amount: 0.2 }}
-            className="relative overflow-hidden rounded-2xl border border-border-default bg-brand-banner p-6 sm:p-10 md:p-12"
+            className="relative overflow-hidden rounded-banner bg-brand-banner p-6 sm:p-10 md:p-12 shadow-xs"
           >
             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
               <div className="max-w-xl">
@@ -57,22 +58,13 @@ export default function ContactSection() {
                   <button
                     type="button"
                     onClick={openModal}
-                    className="btn-primary inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold transition-all duration-300 cursor-pointer"
+                    className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer"
                   >
                     Get in Touch
                     <MdOutlineArrowOutward aria-hidden="true" className="text-base" />
                   </button>
 
-                  <a
-                    href={SITE_CONFIG.resumeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    download="Aswanth_UP_Resume.pdf"
-                    className="inline-flex items-center gap-2 rounded-md border border-border-default bg-surface-card px-5 py-3 text-sm font-medium text-text-primary hover:bg-surface-muted transition-colors"
-                  >
-                    <FaDownload aria-hidden="true" className="text-xs text-text-muted" />
-                    Resume
-                  </a>
+                  <ResumeDownloadButton label="Resume" />
                 </div>
 
                 <div className="flex flex-wrap items-center gap-4 text-xs font-medium text-text-muted">

@@ -23,16 +23,16 @@ export const CopyButton: React.FC<CopyButtonProps> = ({
   const { copied, copy } = useClipboard();
 
   const sizeClasses =
-    size === "sm" ? "px-3 py-1.5 text-xs" : "px-5 py-3 text-sm";
+    size === "sm" ? "h-8 px-3 text-xs" : "h-10 px-5 text-sm";
 
   return (
     <button
       type="button"
       onClick={() => copy(text)}
       className={`
-        inline-flex items-center gap-2 rounded-md border border-border-default
-        bg-surface-card font-medium text-text-primary transition-all duration-200
-        hover:border-primary/50 hover:bg-surface-muted cursor-pointer
+        group inline-flex items-center justify-center gap-2 rounded-pill
+        bg-surface-card/90 font-medium text-text-primary shadow-xs backdrop-blur-sm transition-all duration-200
+        hover:-translate-y-0.5 hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98] cursor-pointer
         ${sizeClasses}
         ${className}
       `.trim()}
@@ -45,7 +45,7 @@ export const CopyButton: React.FC<CopyButtonProps> = ({
         </>
       ) : (
         <>
-          <Copy className="text-base text-text-muted shrink-0" size={16} />
+          <Copy className="text-base text-text-muted shrink-0 transition-colors group-hover:text-primary" size={16} />
           <span>{label}</span>
         </>
       )}

@@ -33,17 +33,17 @@ export const Button: React.FC<ButtonProps> = ({
   }[size];
 
   const roundedClasses = {
-    sm: "rounded-sm",
-    md: "rounded-md",
-    lg: "rounded-lg",
+    sm: "rounded-tag",
+    md: "rounded-pill",
+    lg: "rounded-pill",
   }[rounded];
 
   const variantClasses = {
     primary: "btn-primary",
     secondary:
-      "bg-surface-card/85 hover:bg-surface-card text-text-secondary hover:text-primary border border-border-default hover:border-border-accent backdrop-blur-sm shadow-xs",
+      "bg-surface-card/90 hover:bg-surface-card text-text-primary hover:text-primary backdrop-blur-sm shadow-xs hover:shadow-sm font-medium",
     outline:
-      "bg-transparent border border-border-strong text-text-secondary hover:bg-surface-subtle hover:border-primary hover:text-primary",
+      "bg-surface-subtle text-text-secondary hover:bg-surface-muted hover:text-primary",
     ghost:
       "bg-transparent text-text-body hover:text-primary hover:bg-primary-subtle",
   }[variant];

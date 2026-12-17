@@ -108,7 +108,7 @@ export default function ChaavieSolutionsPage() {
       tags={tags}
     >
       {/* Core Services Breakdown */}
-      <div className="mt-8 rounded-2xl border border-border-default bg-surface-subtle p-5 sm:p-6">
+      <div className="mt-8 rounded-card bg-surface-subtle p-5 sm:p-6">
         <h2 className="text-base sm:text-lg font-semibold tracking-tight text-text-primary flex items-center gap-2 mb-4">
           <LuServer className="text-primary" />
           Featured Capabilities
@@ -118,7 +118,7 @@ export default function ChaavieSolutionsPage() {
           {services.map((item, idx) => (
             <div
               key={idx}
-              className="bg-surface-card p-3.5 rounded-xl border border-border-subtle"
+              className="bg-surface-card p-3.5 rounded-control shadow-2xs"
             >
               <p className="text-sm font-semibold text-text-primary">
                 {item.title}

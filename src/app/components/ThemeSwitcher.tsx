@@ -59,14 +59,14 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
         aria-haspopup="listbox"
         title={`Theme: ${activeTheme.name}`}
         className={`
-          inline-flex items-center justify-center gap-2 rounded-full border border-border-default
-          bg-surface-subtle hover:bg-surface-muted hover:border-border-accent
+          inline-flex items-center justify-center gap-2 rounded-pill
+          bg-surface-subtle hover:bg-surface-muted
           text-text-secondary hover:text-text-primary transition-all duration-200
           ${compact ? "h-10 w-10" : "h-10 w-10 sm:w-auto sm:px-3"}
         `}
       >
         <span
-          className="h-3.5 w-3.5 rounded-full border border-black/15 shrink-0"
+          className="h-3.5 w-3.5 rounded-circle shrink-0"
           style={{
             background:
               "linear-gradient(135deg, var(--color-brand-primary), var(--color-brand-secondary))",
@@ -104,8 +104,8 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
             exit={{ opacity: 0, y: 6, scale: 0.96 }}
             transition={{ duration: 0.18, ease: "easeOut" }}
             className={`
-              absolute right-0 z-50 w-[calc(100vw-2rem)] max-w-[272px] sm:w-68 rounded-xl
-              border border-border-default bg-surface-card p-2.5
+              absolute right-0 z-50 w-[calc(100vw-2rem)] max-w-[272px] sm:w-68 rounded-card
+              bg-surface-card p-2.5
               shadow-2xl
               max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain chat-scrollbar touch-pan-y
               ${compact ? "top-16 md:top-[57px]" : "top-12"}
@@ -121,11 +121,10 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
                 disabled={!isCustomized}
                 aria-label="Reset theme to default"
                 title="Reset to default theme & corners"
-                className={`flex h-5 w-5 items-center justify-center rounded-md text-text-muted hover:text-primary hover:bg-surface-subtle transition-all duration-200 ${
-                  isCustomized
-                    ? "cursor-pointer opacity-100 hover:-rotate-45"
-                    : "opacity-0 pointer-events-none"
-                }`}
+                className={`flex h-5 w-5 items-center justify-center rounded-icon text-text-muted hover:text-primary hover:bg-surface-subtle transition-all duration-200 ${isCustomized
+                  ? "cursor-pointer opacity-100 hover:-rotate-45"
+                  : "opacity-0 pointer-events-none"
+                  }`}
               >
                 <RotateCcw className="h-3.5 w-3.5" />
               </button>
@@ -145,22 +144,21 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
                       closeModal("theme");
                     }}
                     className={`
-                      w-full flex items-center gap-3 rounded-lg px-2.5 py-2 text-left
+                      w-full flex items-center gap-3 rounded-control px-2.5 py-2 text-left
                       transition-colors duration-150
-                      ${
-                        selected
-                          ? "bg-primary-subtle text-text-primary"
-                          : "hover:bg-surface-subtle text-text-secondary"
+                      ${selected
+                        ? "bg-primary-subtle text-text-primary"
+                        : "hover:bg-surface-subtle text-text-secondary"
                       }
                     `}
                   >
                     {/* Dual swatch preview */}
                     <span
-                      className="relative flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-border-default shadow-2xs"
+                      className="relative flex h-7 w-7 shrink-0 items-center justify-center rounded-icon shadow-2xs"
                       style={{ backgroundColor: item.surface }}
                     >
                       <span
-                        className="h-3.5 w-3.5 rounded-full"
+                        className="h-3.5 w-3.5 rounded-circle"
                         style={{
                           background: `linear-gradient(135deg, ${item.primary}, ${item.secondary})`,
                         }}
@@ -185,7 +183,7 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
             </div>
 
             {/* Corner Style Toggle */}
-            <div className="mt-2.5 pt-2.5 border-t border-border-subtle px-1">
+            <div className="mt-2.5 pt-2.5 px-1">
               <div className="px-1 mb-1.5 flex items-center justify-between">
                 <span className="text-xs font-semibold uppercase tracking-wider text-text-muted">
                   Corner Style
@@ -195,19 +193,18 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 gap-1.5 rounded-lg bg-surface-subtle p-1 border border-border-subtle">
+              <div className="grid grid-cols-2 gap-1.5 rounded-pill bg-surface-subtle p-1">
                 <button
                   type="button"
                   role="option"
                   aria-selected={radius === "small"}
                   onClick={() => setRadius("small")}
-                  className={`flex items-center justify-center gap-1.5 rounded-md py-1.5 text-xs font-medium transition-all ${
-                    radius === "small"
-                      ? "bg-surface-card text-text-primary shadow-xs border border-border-default"
-                      : "text-text-muted hover:text-text-primary"
-                  }`}
+                  className={`flex items-center justify-center gap-1.5 rounded-pill py-1.5 text-xs font-medium transition-all ${radius === "small"
+                    ? "bg-surface-card text-text-primary shadow-xs"
+                    : "text-text-muted hover:text-text-primary"
+                    }`}
                 >
-                  <span className="h-3 w-3 rounded-[2px] border-[1.5px] border-current" />
+                  <span className="h-3 w-3 rounded-micro border-[1.5px] border-current" />
                   <span>Small</span>
                 </button>
 
@@ -216,13 +213,12 @@ export default function ThemeSwitcher({ compact = false }: { compact?: boolean }
                   role="option"
                   aria-selected={radius === "rounded"}
                   onClick={() => setRadius("rounded")}
-                  className={`flex items-center justify-center gap-1.5 rounded-md py-1.5 text-xs font-medium transition-all ${
-                    radius === "rounded"
-                      ? "bg-surface-card text-text-primary shadow-xs border border-border-default"
-                      : "text-text-muted hover:text-text-primary"
-                  }`}
+                  className={`flex items-center justify-center gap-1.5 rounded-pill py-1.5 text-xs font-medium transition-all ${radius === "rounded"
+                    ? "bg-surface-card text-text-primary shadow-xs"
+                    : "text-text-muted hover:text-text-primary"
+                    }`}
                 >
-                  <span className="h-3 w-3 rounded-full border-[1.5px] border-current" />
+                  <span className="h-3 w-3 rounded-circle border-[1.5px] border-current" />
                   <span>Rounded</span>
                 </button>
               </div>

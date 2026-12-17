@@ -24,17 +24,17 @@ export const ContactModalButton: React.FC<ContactModalButtonProps> = ({
   const { openModal } = useContactModal();
 
   const variantClasses = {
-    primary: "btn-primary",
+    primary: "btn-primary font-semibold",
     secondary:
-      "border border-border-default bg-surface-card text-text-primary hover:bg-surface-muted",
+      "bg-surface-card/90 text-text-primary shadow-xs backdrop-blur-sm font-medium hover:bg-surface-card hover:text-primary hover:shadow-sm",
     outline:
-      "border border-border-default bg-transparent text-text-primary hover:bg-surface-muted",
+      "bg-surface-subtle text-text-primary font-medium hover:bg-surface-muted hover:text-primary",
   }[variant];
 
   const sizeClasses = {
-    sm: "px-4 py-2 text-xs",
-    md: "px-6 py-2.5 text-sm",
-    lg: "px-6 py-3 text-sm font-semibold",
+    sm: "h-8 px-4 text-xs",
+    md: "h-10 px-6 text-sm",
+    lg: "h-10 px-6 text-sm",
   }[size];
 
   return (
@@ -42,8 +42,8 @@ export const ContactModalButton: React.FC<ContactModalButtonProps> = ({
       type="button"
       onClick={openModal}
       className={`
-        inline-flex items-center justify-center gap-2 rounded-md
-        font-medium transition-all duration-300 cursor-pointer
+        group inline-flex items-center justify-center gap-2 rounded-pill
+        transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer
         ${sizeClasses}
         ${variantClasses}
         ${className}

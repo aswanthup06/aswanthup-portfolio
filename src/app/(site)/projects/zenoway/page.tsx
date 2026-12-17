@@ -76,7 +76,7 @@ export default function ZenowayCaseStudy() {
             <div className="lg:col-span-7 space-y-6">
               {/* Eyebrow */}
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
-                <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                <span className="w-2 h-2 rounded-circle bg-primary animate-pulse" />
                 <span>Full-Stack &amp; UI Developer Case Study</span>
               </div>
 
@@ -102,7 +102,7 @@ export default function ZenowayCaseStudy() {
                   href="https://www.zenoway.online"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold btn-primary transition-all rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                  className="inline-flex h-10 items-center justify-center gap-2 px-6 text-sm font-semibold btn-primary transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] rounded-pill focus:outline-none focus:ring-2 focus:ring-primary/40"
                 >
                   Launch Live App
                   <ExternalLink size={16} />
@@ -115,13 +115,13 @@ export default function ZenowayCaseStudy() {
             {/* Right Column: Hero Mockup / Video Showcase */}
             <div className="lg:col-span-5">
               <div className="relative">
-                <div className="rounded-2xl border border-border-default bg-surface-card shadow-md overflow-hidden">
-                  <div className="px-4 py-3 border-b border-border-default bg-surface-subtle flex items-center justify-between text-xs text-text-body">
+                <div className="rounded-banner bg-surface-card shadow-md overflow-hidden">
+                  <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs text-text-body">
                     <div className="flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
+                      <span className="w-2.5 h-2.5 rounded-circle bg-emerald-500" />
                       <span className="font-medium text-text-primary">zenoway.online</span>
                     </div>
-                    <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-surface-muted text-text-muted">
+                    <span className="text-[11px] font-mono px-2 py-0.5 rounded-micro bg-surface-muted text-text-muted">
                       Production Live
                     </span>
                   </div>
@@ -181,39 +181,39 @@ export default function ZenowayCaseStudy() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="p-7 rounded-2xl border border-border-default bg-surface-card space-y-4 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
+            <div className="p-7 rounded-card bg-surface-card space-y-4 shadow-xs">
+              <div className="w-10 h-10 rounded-icon bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
                 01
               </div>
               <h3 className="text-lg font-semibold tracking-tight text-text-primary">
                 Code-First Token Architecture
               </h3>
               <p className="text-sm text-text-body leading-relaxed">
-                Authored the visual identity and complete CSS-first design token system in Tailwind CSS v4 (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">@theme</code>), eliminating legacy configuration scripts and establishing strict semantic roles for surfaces, borders, and interaction states.
+                Authored the visual identity and complete CSS-first design token system in Tailwind CSS v4 (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">@theme</code>), eliminating legacy configuration scripts and establishing strict semantic roles for surfaces, borders, and interaction states.
               </p>
             </div>
 
-            <div className="p-7 rounded-2xl border border-border-default bg-surface-card space-y-4 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
+            <div className="p-7 rounded-card bg-surface-card space-y-4 shadow-xs">
+              <div className="w-10 h-10 rounded-icon bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
                 02
               </div>
               <h3 className="text-lg font-semibold tracking-tight text-text-primary">
                 Bespoke Component Engineering
               </h3>
               <p className="text-sm text-text-body leading-relaxed">
-                Engineered 100% custom UI components without heavy third-party UI runtime kits (no MUI, no AntD). Developed the viewport dual-pane layout (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">h-dvh</code>), the keyboard-accessible combobox, segmented filters, and in-feed preview drawer from scratch.
+                Engineered 100% custom UI components without heavy third-party UI runtime kits (no MUI, no AntD). Developed the viewport dual-pane layout (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">h-dvh</code>), the keyboard-accessible combobox, segmented filters, and in-feed preview drawer from scratch.
               </p>
             </div>
 
-            <div className="p-7 rounded-2xl border border-border-default bg-surface-card space-y-4 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
+            <div className="p-7 rounded-card bg-surface-card space-y-4 shadow-xs">
+              <div className="w-10 h-10 rounded-icon bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
                 03
               </div>
               <h3 className="text-lg font-semibold tracking-tight text-text-primary">
                 In-Browser Social Poster Studio
               </h3>
               <p className="text-sm text-text-body leading-relaxed">
-                Designed and engineered an in-browser social poster studio (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">JobPosterCreator.tsx</code>) with customizable layouts, live typography switching, and dynamic QR codes, allowing hiring teams to instantly export high-resolution social graphics for LinkedIn and Instagram without third-party design tools.
+                Designed and engineered an in-browser social poster studio (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">JobPosterCreator.tsx</code>) with customizable layouts, live typography switching, and dynamic QR codes, allowing hiring teams to instantly export high-resolution social graphics for LinkedIn and Instagram without third-party design tools.
               </p>
             </div>
           </div>
@@ -231,47 +231,47 @@ export default function ZenowayCaseStudy() {
               Eliminating recruitment friction through design engineering.
             </h2>
             <p className="text-base md:text-lg text-text-body leading-relaxed">
-              Standard hiring boards (Naukri, Indeed, LinkedIn) impose massive interaction friction on candidates: forced multi-step registration, clunky double-scrollbars, dead HR inboxes, and frustrating OS-level <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">mailto:</code> popups. Zenoway replaces these with deliberate, empathetic UI patterns:
+              Standard hiring boards (Naukri, Indeed, LinkedIn) impose massive interaction friction on candidates: forced multi-step registration, clunky double-scrollbars, dead HR inboxes, and frustrating OS-level <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">mailto:</code> popups. Zenoway replaces these with deliberate, empathetic UI patterns:
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
             {/* UX Decision 01 */}
-            <div className="p-7 rounded-2xl border border-border-default bg-surface-card space-y-4 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
+            <div className="p-7 rounded-card bg-surface-card space-y-4 shadow-xs">
+              <div className="w-10 h-10 rounded-icon bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
                 <Copy size={18} />
               </div>
               <h3 className="text-lg font-medium text-text-primary">
                 1-Click Copy Email (No mailto: Popups)
               </h3>
               <p className="text-sm text-text-body leading-relaxed">
-                Clicking <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">mailto:</code> links is notoriously frustrating on desktop because it forcefully opens unconfigured native mail clients (like Outlook or Apple Mail). Zenoway replaces this with an instant <strong>1-Click Copy HR Email</strong> action with tactile copied feedback, letting candidates paste directly into Gmail or their preferred webmail.
+                Clicking <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">mailto:</code> links is notoriously frustrating on desktop because it forcefully opens unconfigured native mail clients (like Outlook or Apple Mail). Zenoway replaces this with an instant <strong>1-Click Copy HR Email</strong> action with tactile copied feedback, letting candidates paste directly into Gmail or their preferred webmail.
               </p>
             </div>
 
             {/* UX Decision 02 */}
-            <div className="p-7 rounded-2xl border border-border-default bg-surface-card space-y-4 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
+            <div className="p-7 rounded-card bg-surface-card space-y-4 shadow-xs">
+              <div className="w-10 h-10 rounded-icon bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
                 <Laptop size={18} />
               </div>
               <h3 className="text-lg font-medium text-text-primary">
                 Dual-Pane Layout Without Double-Scrollbars
               </h3>
               <p className="text-sm text-text-body leading-relaxed">
-                Combining a fixed filter sidebar with dynamic job feeds usually causes annoying nested double-scrollbars. I locked the root container to <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">h-dvh</code> and isolated scroll boundaries with <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">overscroll-contain</code> so the sidebar and job cards scroll independently with zero viewport jumping.
+                Combining a fixed filter sidebar with dynamic job feeds usually causes annoying nested double-scrollbars. I locked the root container to <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">h-dvh</code> and isolated scroll boundaries with <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">overscroll-contain</code> so the sidebar and job cards scroll independently with zero viewport jumping.
               </p>
             </div>
 
             {/* UX Decision 03 */}
-            <div className="p-7 rounded-2xl border border-border-default bg-surface-card space-y-4 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
+            <div className="p-7 rounded-card bg-surface-card space-y-4 shadow-xs">
+              <div className="w-10 h-10 rounded-icon bg-primary-subtle text-primary flex items-center justify-center font-mono font-medium text-sm">
                 <ShieldCheck size={18} />
               </div>
               <h3 className="text-lg font-medium text-text-primary">
                 Automated DNS MX Record Verification
               </h3>
               <p className="text-sm text-text-body leading-relaxed">
-                To guarantee zero dead-end applications, I engineered a background DNS MX record validator (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">dns/promises</code>) in the publishing pipeline. The system validates that employer domains possess active mail exchange servers before allowing listings into the public feed.
+                To guarantee zero dead-end applications, I engineered a background DNS MX record validator (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">dns/promises</code>) in the publishing pipeline. The system validates that employer domains possess active mail exchange servers before allowing listings into the public feed.
               </p>
             </div>
           </div>
@@ -294,8 +294,8 @@ export default function ZenowayCaseStudy() {
               </h2>
 
               <p className="text-base text-text-body leading-relaxed">
-                Rather than relying on legacy JavaScript configuration files (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">tailwind.config.ts</code>),
-                Zenoway adopts Tailwind CSS v4&apos;s modern <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">@theme</code> directive.
+                Rather than relying on legacy JavaScript configuration files (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">tailwind.config.ts</code>),
+                Zenoway adopts Tailwind CSS v4&apos;s modern <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">@theme</code> directive.
                 All tokens are defined directly as native CSS custom properties across three distinct layers.
               </p>
 
@@ -337,20 +337,20 @@ export default function ZenowayCaseStudy() {
 
             {/* Right: Code Token Preview Card */}
             <div className="lg:col-span-6 min-w-0 w-full">
-              <div className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-lg w-full max-w-full">
-                <div className="px-4 py-3 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-xs text-slate-400">
+              <div className="rounded-banner bg-surface-card overflow-hidden shadow-lg w-full max-w-full">
+                <div className="px-4 py-3 bg-slate-900 flex items-center justify-between text-xs text-slate-400">
                   <div className="flex items-center gap-2.5">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
-                      <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
+                      <span className="w-2.5 h-2.5 rounded-circle bg-rose-500/80" />
+                      <span className="w-2.5 h-2.5 rounded-circle bg-amber-500/80" />
+                      <span className="w-2.5 h-2.5 rounded-circle bg-emerald-500/80" />
                     </div>
                     <div className="flex items-center gap-1.5 ml-1">
                       <Terminal size={13} className="text-primary" />
                       <span className="font-mono text-slate-200">src/app/globals.css</span>
                     </div>
                   </div>
-                  <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-800 text-primary border border-slate-700/60">
+                  <span className="text-[11px] font-mono px-2 py-0.5 rounded-micro bg-slate-800 text-primary">
                     Tailwind CSS v4 · @theme
                   </span>
                 </div>
@@ -379,7 +379,7 @@ export default function ZenowayCaseStudy() {
                   </pre>
                 </div>
 
-                <div className="p-4 bg-surface-card border-t border-border-default text-xs text-text-muted flex items-center justify-between">
+                <div className="p-4 bg-surface-card text-xs text-text-muted flex items-center justify-between">
                   <span>Single source of truth in CSS</span>
                   <span className="font-semibold text-primary">0 Runtime JS Overrides</span>
                 </div>
@@ -407,12 +407,12 @@ export default function ZenowayCaseStudy() {
           {/* 5-Stage Stepper Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-12">
             {/* Stage 1 */}
-            <div className="p-5 rounded-2xl border border-border-default bg-surface-card space-y-3 relative shadow-xs">
+            <div className="p-5 rounded-card bg-surface-card space-y-3 relative shadow-xs">
               <div className="flex items-center justify-between">
-                <span className="w-7 h-7 rounded-lg bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
+                <span className="w-7 h-7 rounded-icon bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
                   01
                 </span>
-                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-full bg-primary-subtle">
+                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-tag bg-primary-subtle">
                   JobsClient.tsx
                 </span>
               </div>
@@ -423,12 +423,12 @@ export default function ZenowayCaseStudy() {
             </div>
 
             {/* Stage 2 */}
-            <div className="p-5 rounded-2xl border border-border-default bg-surface-card space-y-3 relative shadow-xs">
+            <div className="p-5 rounded-card bg-surface-card space-y-3 relative shadow-xs">
               <div className="flex items-center justify-between">
-                <span className="w-7 h-7 rounded-lg bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
+                <span className="w-7 h-7 rounded-icon bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
                   02
                 </span>
-                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-full bg-primary-subtle">
+                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-tag bg-primary-subtle">
                   Modal.tsx
                 </span>
               </div>
@@ -439,12 +439,12 @@ export default function ZenowayCaseStudy() {
             </div>
 
             {/* Stage 3 */}
-            <div className="p-5 rounded-2xl border border-border-default bg-surface-card space-y-3 relative shadow-xs">
+            <div className="p-5 rounded-card bg-surface-card space-y-3 relative shadow-xs">
               <div className="flex items-center justify-between">
-                <span className="w-7 h-7 rounded-lg bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
+                <span className="w-7 h-7 rounded-icon bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
                   03
                 </span>
-                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-full bg-primary-subtle">
+                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-tag bg-primary-subtle">
                   JobDetailsClient.tsx
                 </span>
               </div>
@@ -455,12 +455,12 @@ export default function ZenowayCaseStudy() {
             </div>
 
             {/* Stage 4 */}
-            <div className="p-5 rounded-2xl border border-border-default bg-surface-card space-y-3 relative shadow-xs">
+            <div className="p-5 rounded-card bg-surface-card space-y-3 relative shadow-xs">
               <div className="flex items-center justify-between">
-                <span className="w-7 h-7 rounded-lg bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
+                <span className="w-7 h-7 rounded-icon bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
                   04
                 </span>
-                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-full bg-primary-subtle">
+                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-tag bg-primary-subtle">
                   JobFormWizard.tsx
                 </span>
               </div>
@@ -471,12 +471,12 @@ export default function ZenowayCaseStudy() {
             </div>
 
             {/* Stage 5 */}
-            <div className="p-5 rounded-2xl border border-border-default bg-surface-card space-y-3 relative shadow-xs">
+            <div className="p-5 rounded-card bg-surface-card space-y-3 relative shadow-xs">
               <div className="flex items-center justify-between">
-                <span className="w-7 h-7 rounded-lg bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
+                <span className="w-7 h-7 rounded-icon bg-primary-subtle text-primary font-mono text-xs font-medium flex items-center justify-center">
                   05
                 </span>
-                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-full bg-primary-subtle">
+                <span className="text-[10px] font-mono text-primary font-medium px-2 py-0.5 rounded-tag bg-primary-subtle">
                   JobPosterCreator.tsx
                 </span>
               </div>
@@ -488,33 +488,38 @@ export default function ZenowayCaseStudy() {
           </div>
 
           {/* Component Ownership & Engineering Highlights Table */}
-          <div className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-xs">
-            <div className="px-5 py-3.5 border-b border-border-default bg-surface-subtle flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+          <div className="rounded-card bg-surface-card overflow-hidden shadow-xs">
+            <div className="px-5 py-3.5 bg-surface-subtle flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
               <span className="font-medium text-text-primary uppercase tracking-wider">Custom Component Ownership Matrix</span>
               <span className="font-mono text-primary font-medium">100% Bespoke Code · 70+ Vitest Automated Tests</span>
             </div>
-            <div className="divide-y divide-border-default text-xs">
-              <div className="p-4 grid sm:grid-cols-12 gap-3 items-center">
+            <div className="p-2 space-y-1 text-xs">
+              <div className="p-4 rounded-control even:bg-surface-subtle/50 grid sm:grid-cols-12 gap-3 items-center">
                 <div className="sm:col-span-3 font-mono font-medium text-text-primary">JobsClient &amp; comp/</div>
                 <div className="sm:col-span-3 text-primary font-medium">Modular Workbench Architecture</div>
                 <div className="sm:col-span-6 text-text-body">Decomposed into single-responsibility subcomponents (<code className="text-primary font-mono text-[11px]">JobFilterSidebar</code>, <code className="text-primary font-mono text-[11px]">JobLocationBar</code>, <code className="text-primary font-mono text-[11px]">JobCardItem</code>, <code className="text-primary font-mono text-[11px]">JobDetailModal</code>) with root <code className="text-primary font-mono text-[11px]">h-dvh</code> container, isolated overscroll containment, and 0 runtime UI kit overhead.</div>
               </div>
-              <div className="p-4 grid sm:grid-cols-12 gap-3 items-center">
+              <div className="p-4 rounded-control even:bg-surface-subtle/50 grid sm:grid-cols-12 gap-3 items-center">
                 <div className="sm:col-span-3 font-mono font-medium text-text-primary">Location Combobox</div>
                 <div className="sm:col-span-3 text-primary font-medium">Accessible Autocomplete</div>
                 <div className="sm:col-span-6 text-text-body">WCAG compliant <code className="text-primary font-mono text-[11px]">role=&quot;combobox&quot;</code> with arrow-key navigation (<code className="text-primary font-mono text-[11px]">ArrowDown/Up</code>, <code className="text-primary font-mono text-[11px]">Enter</code>, <code className="text-primary font-mono text-[11px]">Esc</code>) and Indian city alias fuzzy lookup.</div>
               </div>
-              <div className="p-4 grid sm:grid-cols-12 gap-3 items-center">
+              <div className="p-4 rounded-control even:bg-surface-subtle/50 grid sm:grid-cols-12 gap-3 items-center">
                 <div className="sm:col-span-3 font-mono font-medium text-text-primary">JobDetailsClient.tsx</div>
                 <div className="sm:col-span-3 text-primary font-medium">1-Click Direct Application UX</div>
                 <div className="sm:col-span-6 text-text-body">Replaces broken <code className="text-primary font-mono text-[11px]">mailto:</code> links with async clipboard copy, pre-composed subject lines, native Web Share API, and local storage job bookmarking.</div>
               </div>
-              <div className="p-4 grid sm:grid-cols-12 gap-3 items-center">
+              <div className="p-4 rounded-control even:bg-surface-subtle/50 grid sm:grid-cols-12 gap-3 items-center">
                 <div className="sm:col-span-3 font-mono font-medium text-text-primary">JobPosterCreator.tsx</div>
                 <div className="sm:col-span-3 text-primary font-medium">In-Browser Social Poster Studio</div>
                 <div className="sm:col-span-6 text-text-body">Interactive layout studio with live typography switches, dynamic vector QR codes, template format selection, and 1-click social poster export.</div>
               </div>
-              <div className="p-4 grid sm:grid-cols-12 gap-3 items-center">
+              <div className="p-4 rounded-control even:bg-surface-subtle/50 grid sm:grid-cols-12 gap-3 items-center">
+                <div className="sm:col-span-3 font-mono font-medium text-text-primary">CandidatesDirectoryClient.tsx</div>
+                <div className="sm:col-span-3 text-primary font-medium">Talent Directory &amp; Contact Requests</div>
+                <div className="sm:col-span-6 text-text-body">Filterable candidate directory (<code className="text-primary font-mono text-[11px]">/candidates</code>) with role, experience, work-mode, and city/state alias filters, quick-view profile modal, shortlisting, and privacy-gated recruiter contact unlock requests.</div>
+              </div>
+              <div className="p-4 rounded-control even:bg-surface-subtle/50 grid sm:grid-cols-12 gap-3 items-center">
                 <div className="sm:col-span-3 font-mono font-medium text-text-primary">Vitest Test Suites</div>
                 <div className="sm:col-span-3 text-primary font-medium">Automated Regression Harness</div>
                 <div className="sm:col-span-6 text-text-body">70+ automated tests across 8 suites verifying Edge Middleware redirects, cryptographic SubtleCrypto HMAC token signatures, API payload constraints, and payment routes.</div>
@@ -530,7 +535,7 @@ export default function ZenowayCaseStudy() {
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             {/* Visual Figure matching live-jobs-catalog.webp */}
             <div className="lg:col-span-7">
-              <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-md">
                 <a
                   href="/images/projects/zenoway/live-jobs-catalog.webp"
                   target="_blank"
@@ -548,7 +553,7 @@ export default function ZenowayCaseStudy() {
                     unoptimized
                   />
                 </a>
-                <figcaption className="px-5 py-3.5 border-t border-border-default bg-surface-subtle text-xs text-text-body flex justify-between items-center">
+                <figcaption className="px-5 py-3.5 bg-surface-subtle text-xs text-text-body flex justify-between items-center">
                   <span className="font-medium">Primary Job Discovery Feed &amp; Left Filter Sidebar</span>
                   <a
                     href="https://www.zenoway.online/jobs"
@@ -574,7 +579,7 @@ export default function ZenowayCaseStudy() {
               </h3>
 
               <p className="text-sm md:text-base text-text-body leading-relaxed">
-                The primary discovery surface at <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">/jobs</code>.
+                The primary discovery surface at <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">/jobs</code>.
                 Designed for high information density without visual clutter:
               </p>
 
@@ -593,7 +598,7 @@ export default function ZenowayCaseStudy() {
                   <div>
                     <h4 className="text-sm font-medium text-text-primary">Accessible Location Combobox</h4>
                     <p className="text-xs sm:text-sm text-text-body mt-0.5 leading-relaxed">
-                      Autocomplete input supporting Indian city/state aliases (typing &ldquo;Bangalore&rdquo; resolves to &ldquo;Bengaluru&rdquo;) with full keyboard navigation (<code className="text-xs bg-surface-muted px-1 py-0.5 rounded text-primary font-mono">ArrowDown</code>, <code className="text-xs bg-surface-muted px-1 py-0.5 rounded text-primary font-mono">Enter</code>).
+                      Autocomplete input supporting Indian city/state aliases (typing &ldquo;Bangalore&rdquo; resolves to &ldquo;Bengaluru&rdquo;) with full keyboard navigation (<code className="text-xs bg-surface-muted px-1 py-0.5 rounded-micro text-primary font-mono">ArrowDown</code>, <code className="text-xs bg-surface-muted px-1 py-0.5 rounded-micro text-primary font-mono">Enter</code>).
                     </p>
                   </div>
                 </li>
@@ -667,7 +672,7 @@ export default function ZenowayCaseStudy() {
 
             {/* Visual Figure matching live-jobs-modal.webp */}
             <div className="lg:col-span-7 order-1 lg:order-2">
-              <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-md">
                 <a
                   href="/images/projects/zenoway/live-jobs-modal.webp"
                   target="_blank"
@@ -685,7 +690,7 @@ export default function ZenowayCaseStudy() {
                     unoptimized
                   />
                 </a>
-                <figcaption className="px-5 py-3.5 border-t border-border-default bg-surface-subtle text-xs text-text-body flex justify-between items-center">
+                <figcaption className="px-5 py-3.5 bg-surface-subtle text-xs text-text-body flex justify-between items-center">
                   <span className="font-medium">Quick Preview Modal (In-Feed Inspection &amp; Direct Actions)</span>
                   <span className="text-text-muted font-mono">Modal.tsx / Live Capture</span>
                 </figcaption>
@@ -701,7 +706,7 @@ export default function ZenowayCaseStudy() {
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             {/* Visual Figure matching live-job-detail.webp */}
             <div className="lg:col-span-7">
-              <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-md">
                 <a
                   href="/images/projects/zenoway/live-job-detail.webp"
                   target="_blank"
@@ -719,7 +724,7 @@ export default function ZenowayCaseStudy() {
                     unoptimized
                   />
                 </a>
-                <figcaption className="px-5 py-3.5 border-t border-border-default bg-surface-subtle text-xs text-text-body flex justify-between items-center">
+                <figcaption className="px-5 py-3.5 bg-surface-subtle text-xs text-text-body flex justify-between items-center">
                   <span className="font-medium">Dedicated Job Detail Page &amp; Canonical URL</span>
                   <a
                     href="https://www.zenoway.online/jobs/JOB1074"
@@ -745,7 +750,7 @@ export default function ZenowayCaseStudy() {
               </h3>
 
               <p className="text-sm md:text-base text-text-body leading-relaxed">
-                Every listing is server-rendered at its own canonical permalink (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">/jobs/[id]</code>)
+                Every listing is server-rendered at its own canonical permalink (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">/jobs/[id]</code>)
                 for direct link sharing, deep linking, and automated search engine indexing:
               </p>
 
@@ -764,8 +769,8 @@ export default function ZenowayCaseStudy() {
                   <div>
                     <h4 className="text-sm font-medium text-text-primary">Automated JSON-LD Schema</h4>
                     <p className="text-xs sm:text-sm text-text-body mt-0.5 leading-relaxed">
-                      Generates Google <code className="text-xs bg-surface-muted px-1 py-0.5 rounded text-primary font-mono">JobPosting</code> structured
-                      markup with <code className="text-xs bg-surface-muted px-1 py-0.5 rounded text-primary font-mono">TELECOMMUTE</code> flags and regional requirements.
+                      Generates Google <code className="text-xs bg-surface-muted px-1 py-0.5 rounded-micro text-primary font-mono">JobPosting</code> structured
+                      markup with <code className="text-xs bg-surface-muted px-1 py-0.5 rounded-micro text-primary font-mono">TELECOMMUTE</code> flags and regional requirements.
                     </p>
                   </div>
                 </li>
@@ -800,7 +805,7 @@ export default function ZenowayCaseStudy() {
               </h3>
 
               <p className="text-sm md:text-base text-text-body leading-relaxed">
-                To simplify posting new roles for founders and HR managers, the <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">/post-job</code> flow
+                To simplify posting new roles for founders and HR managers, the <code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">/post-job</code> flow
                 combines structured progressive disclosure with generative AI assistance:
               </p>
 
@@ -842,7 +847,7 @@ export default function ZenowayCaseStudy() {
 
             {/* Visual Figure matching live-post-job.webp */}
             <div className="lg:col-span-7 order-1 lg:order-2">
-              <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-md">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-md">
                 <a
                   href="/images/projects/zenoway/live-post-job.webp"
                   target="_blank"
@@ -860,7 +865,7 @@ export default function ZenowayCaseStudy() {
                     unoptimized
                   />
                 </a>
-                <figcaption className="px-5 py-3.5 border-t border-border-default bg-surface-subtle text-xs text-text-body flex justify-between items-center">
+                <figcaption className="px-5 py-3.5 bg-surface-subtle text-xs text-text-body flex justify-between items-center">
                   <span className="font-medium">Live Job Creation Wizard with Gemini AI</span>
                   <a
                     href="https://www.zenoway.online/post-job"
@@ -880,114 +885,114 @@ export default function ZenowayCaseStudy() {
       {/* ---------------- SECTION 9: SOCIAL POSTER CREATOR WORKSPACE & OUTPUTS ---------------- */}
       <section className="mt-16 md:mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mb-14">
+          <div className="max-w-3xl mb-10">
             <div className="inline-flex items-center gap-2 text-xs font-semibold text-primary uppercase tracking-wider mb-3">
               <QrCode size={16} />
               <span>Canvas Tooling &amp; Live Studio</span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-text-primary mb-4">
-              Social Job Poster Creator: Live Studio &amp; Real Outputs.
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-text-primary mb-3">
+              Social Job Poster Creator: Live Studio &amp; Outputs.
             </h2>
 
-            <p className="text-base md:text-lg text-text-body leading-relaxed">
-              To amplify job listings across LinkedIn, Instagram, and WhatsApp communities, I built a
-              complete browser-based graphics studio (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded text-primary font-mono">JobPosterCreator.tsx</code>)
-              allowing one-click generation of high-resolution branded posters with dynamic vector QR codes.
+            <p className="text-base text-text-body leading-relaxed">
+              A browser-based graphics studio (<code className="text-xs bg-surface-muted px-1.5 py-0.5 rounded-micro text-primary font-mono">JobPosterCreator.tsx</code>)
+              that turns any listing into a high-resolution social poster with dynamic vector QR codes.
             </p>
           </div>
 
-          {/* Live Poster Studio Workspace Screenshot */}
-          <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-lg mb-12">
-            <a
-              href="/images/projects/zenoway/live-job-posters.webp"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block group cursor-zoom-in relative aspect-[16/9] sm:aspect-[21/10] w-full bg-slate-100 overflow-hidden"
-              title="Click to view full uncropped screenshot"
-            >
-              <Image
-                src="/images/projects/zenoway/live-job-posters.webp"
-                alt="Zenoway Social Job Poster Creator Studio live interface showing template options and live canvas preview"
-                fill
-                sizes="(max-width: 1200px) 100vw, 1100px"
-                className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
-                loading="eager"
-                unoptimized
-              />
-            </a>
-            <figcaption className="px-5 py-3.5 border-t border-border-default bg-surface-subtle text-xs text-text-body flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <span className="font-medium text-text-primary">Live Poster Studio Workspace (zenoway.online/job-posters)</span>
-              <a
-                href="https://www.zenoway.online/job-posters"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-text-muted font-mono flex items-center gap-1.5 hover:text-primary transition-colors"
-              >
-                zenoway.online/job-posters <ExternalLink size={12} />
-              </a>
-            </figcaption>
-          </figure>
-
-          {/* Real Generated Outputs Grid */}
-          <div className="grid md:grid-cols-2 gap-8 items-start">
-            {/* Real Poster 1: Bold Emerald Feed Template */}
-            <figure className="rounded-2xl border border-border-default bg-surface-card p-4 shadow-sm space-y-3">
-              <a
-                href="/images/projects/zenoway/poster-bold.webp"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-slate-900/5"
-                title="Click to view full poster"
-              >
-                <Image
-                  src="/images/projects/zenoway/poster-bold.webp"
-                  alt="Real exported Zenoway Bold Template Job Poster with dynamic QR code"
-                  fill
-                  sizes="(max-width: 768px) 100vw, 550px"
-                  className="object-contain transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="eager"
-                  unoptimized
-                />
-              </a>
-              <figcaption className="pt-2 px-1 text-xs text-text-body flex justify-between items-center">
-                <span className="font-medium text-text-primary">Exported: Bold Hiring Template</span>
-                <span className="text-text-muted font-mono">4:5 Feed · Vector QR Code</span>
-              </figcaption>
-            </figure>
-
-            {/* Real Poster 2: Portrait Creative Editorial Template */}
-            <figure className="rounded-2xl border border-border-default bg-surface-card p-4 shadow-sm space-y-3">
-              <a
-                href="/images/projects/zenoway/poster-portrait.webp"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-slate-900/5"
-                title="Click to view full poster"
-              >
-                <Image
-                  src="/images/projects/zenoway/poster-portrait.webp"
-                  alt="Real exported Zenoway Portrait Template Job Poster with cutout photography"
-                  fill
-                  sizes="(max-width: 768px) 100vw, 550px"
-                  className="object-contain transition-transform duration-300 group-hover:scale-[1.01]"
-                  loading="eager"
-                  unoptimized
-                />
-              </a>
-              <figcaption className="pt-2 px-1 text-xs text-text-body flex justify-between items-center">
-                <span className="font-medium text-text-primary">Exported: Editorial Portrait Template</span>
-                <span className="text-text-muted font-mono">4:5 Feed · Optical Typography</span>
-              </figcaption>
-            </figure>
-          </div>
-
-          <div className="mt-8 p-5 rounded-xl border border-border-default text-xs text-text-body flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <span className="font-medium text-text-primary">Studio UI Capabilities: </span>
-              <span>Supports real-time typography switching, dynamic vector QR codes linked to the live job URL, aspect-ratio previews (4:5 Feed &amp; 9:16 Story), and 1-click high-resolution social downloads.</span>
+          <div className="grid lg:grid-cols-12 gap-6 items-start">
+            {/* Left: Live Poster Studio Workspace Screenshot */}
+            <div className="lg:col-span-7">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-md">
+                <a
+                  href="/images/projects/zenoway/live-job-posters.webp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block group cursor-zoom-in relative aspect-[16/10] w-full bg-slate-100 overflow-hidden"
+                  title="Click to view full uncropped screenshot"
+                >
+                  <Image
+                    src="/images/projects/zenoway/live-job-posters.webp"
+                    alt="Zenoway Social Job Poster Creator Studio live interface showing template options and live canvas preview"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 720px"
+                    className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
+                    loading="eager"
+                    unoptimized
+                  />
+                </a>
+                <figcaption className="px-5 py-3.5 bg-surface-subtle text-xs text-text-body flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <span className="font-medium text-text-primary">Live Poster Studio Workspace</span>
+                  <a
+                    href="https://www.zenoway.online/job-posters"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-text-muted font-mono flex items-center gap-1.5 hover:text-primary transition-colors"
+                  >
+                    zenoway.online/job-posters <ExternalLink size={12} />
+                  </a>
+                </figcaption>
+              </figure>
             </div>
-            <span className="font-mono text-primary shrink-0">Custom Studio Controls + @ttsalpha/qrcode</span>
+
+            {/* Right: Compact Exported Outputs + Capabilities */}
+            <div className="lg:col-span-5 space-y-4">
+              <div className="grid grid-cols-2 gap-4">
+                <figure className="rounded-card bg-surface-card p-2.5 shadow-xs space-y-2">
+                  <a
+                    href="/images/projects/zenoway/poster-bold.webp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-control overflow-hidden bg-slate-900/5"
+                    title="Click to view full poster"
+                  >
+                    <Image
+                      src="/images/projects/zenoway/poster-bold.webp"
+                      alt="Real exported Zenoway Bold Template Job Poster with dynamic QR code"
+                      fill
+                      sizes="(max-width: 1024px) 50vw, 240px"
+                      className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                      loading="eager"
+                      unoptimized
+                    />
+                  </a>
+                  <figcaption className="px-1 text-[11px] font-medium text-text-primary truncate">
+                    Bold Hiring Template
+                  </figcaption>
+                </figure>
+
+                <figure className="rounded-card bg-surface-card p-2.5 shadow-xs space-y-2">
+                  <a
+                    href="/images/projects/zenoway/poster-portrait.webp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-control overflow-hidden bg-slate-900/5"
+                    title="Click to view full poster"
+                  >
+                    <Image
+                      src="/images/projects/zenoway/poster-portrait.webp"
+                      alt="Real exported Zenoway Portrait Template Job Poster with cutout photography"
+                      fill
+                      sizes="(max-width: 1024px) 50vw, 240px"
+                      className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                      loading="eager"
+                      unoptimized
+                    />
+                  </a>
+                  <figcaption className="px-1 text-[11px] font-medium text-text-primary truncate">
+                    Editorial Portrait
+                  </figcaption>
+                </figure>
+              </div>
+
+              <div className="p-4 rounded-control bg-surface-subtle text-xs text-text-body space-y-1.5">
+                <p className="font-medium text-text-primary">Studio Capabilities</p>
+                <p className="leading-relaxed">
+                  Real-time typography switching, 4:5 Feed &amp; 9:16 Story previews, and 1-click social exports with dynamic <span className="font-mono text-primary">@ttsalpha/qrcode</span> links.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1011,7 +1016,7 @@ export default function ZenowayCaseStudy() {
           {/* Admin Screenshots Grid */}
           <div className="grid md:grid-cols-3 gap-6">
             {/* Screen 1: zenad1.webp */}
-            <figure className="rounded-xl border border-border-default bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
+            <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
               <a
                 href="/images/projects/zenoway/zenad1.webp"
                 target="_blank"
@@ -1028,7 +1033,7 @@ export default function ZenowayCaseStudy() {
                   loading="eager"
                 />
               </a>
-              <figcaption className="p-4 bg-surface-subtle border-t border-border-default">
+              <figcaption className="p-4 bg-surface-subtle">
                 <h4 className="text-sm font-medium text-text-primary mb-1">
                   1. Real-Time Admin Dashboard
                 </h4>
@@ -1039,7 +1044,7 @@ export default function ZenowayCaseStudy() {
             </figure>
 
             {/* Screen 2: zenad2.webp */}
-            <figure className="rounded-xl border border-border-default bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
+            <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
               <a
                 href="/images/projects/zenoway/zenad2.webp"
                 target="_blank"
@@ -1056,7 +1061,7 @@ export default function ZenowayCaseStudy() {
                   loading="eager"
                 />
               </a>
-              <figcaption className="p-4 bg-surface-subtle border-t border-border-default">
+              <figcaption className="p-4 bg-surface-subtle">
                 <h4 className="text-sm font-medium text-text-primary mb-1">
                   2. Catalog Management &amp; Actions
                 </h4>
@@ -1067,7 +1072,7 @@ export default function ZenowayCaseStudy() {
             </figure>
 
             {/* Screen 3: zenad3.webp */}
-            <figure className="rounded-xl border border-border-default bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
+            <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
               <a
                 href="/images/projects/zenoway/zenad3.webp"
                 target="_blank"
@@ -1084,7 +1089,7 @@ export default function ZenowayCaseStudy() {
                   loading="eager"
                 />
               </a>
-              <figcaption className="p-4 bg-surface-subtle border-t border-border-default">
+              <figcaption className="p-4 bg-surface-subtle">
                 <h4 className="text-sm font-medium text-text-primary mb-1">
                   3. 5-Step Publishing Wizard
                 </h4>
@@ -1116,8 +1121,8 @@ export default function ZenowayCaseStudy() {
           </div>
 
           {/* Verified Lighthouse & Core Web Vitals Audit */}
-          <div className="rounded-2xl border border-border-default bg-surface-card p-6 md:p-8 mb-14 shadow-xs">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-border-default">
+          <div className="rounded-card bg-surface-card p-6 md:p-8 mb-14 shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5">
               <div>
                 <div className="flex items-center gap-2 text-primary font-semibold text-xs uppercase tracking-wider mb-1">
                   <Zap size={14} />
@@ -1127,17 +1132,17 @@ export default function ZenowayCaseStudy() {
                   Near-Perfect 100s Across Production Routes
                 </h3>
               </div>
-              <span className="text-xs font-mono text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full font-medium self-start sm:self-auto border border-emerald-500/20">
+              <span className="text-xs font-mono text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-tag font-medium self-start sm:self-auto">
                 Sub-300ms LCP · 0 CLS · Fast Interactive
               </span>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6 pt-6">
               {/* Home Page Audit */}
-              <figure className="rounded-xl border border-border-default bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
-                <div className="px-4 py-3 border-b border-border-default bg-surface-subtle flex items-center justify-between text-xs">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+                <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs">
                   <span className="font-mono font-medium text-text-primary">zenoway.online</span>
-                  <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20 text-[11px]">
+                  <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-tag text-[11px]">
                     99 Perf
                   </span>
                 </div>
@@ -1161,27 +1166,27 @@ export default function ZenowayCaseStudy() {
                   />
                 </a>
 
-                <figcaption className="p-4 bg-surface-subtle border-t border-border-default space-y-3 flex-1 flex flex-col justify-between">
+                <figcaption className="p-4 bg-surface-subtle space-y-3 flex-1 flex flex-col justify-between">
                   <div className="grid grid-cols-4 gap-1.5 text-center">
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">99</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">Perf</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">A11y</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">BP</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">SEO</span>
                     </div>
                   </div>
 
-                  <div className="text-[11px] font-mono text-text-muted flex justify-between pt-1 border-t border-border-default/60">
+                  <div className="text-[11px] font-mono text-text-muted flex justify-between pt-1">
                     <span>LCP: <strong className="text-emerald-500 font-semibold">0.2s</strong></span>
                     <span>TBT: <strong className="text-emerald-500 font-semibold">30ms</strong></span>
                     <span>CLS: <strong className="text-emerald-500 font-semibold">0</strong></span>
@@ -1190,10 +1195,10 @@ export default function ZenowayCaseStudy() {
               </figure>
 
               {/* Join Page Audit */}
-              <figure className="rounded-xl border border-border-default bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
-                <div className="px-4 py-3 border-b border-border-default bg-surface-subtle flex items-center justify-between text-xs">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+                <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs">
                   <span className="font-mono font-medium text-text-primary">/join</span>
-                  <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20 text-[11px]">
+                  <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-tag text-[11px]">
                     98 Perf
                   </span>
                 </div>
@@ -1217,27 +1222,27 @@ export default function ZenowayCaseStudy() {
                   />
                 </a>
 
-                <figcaption className="p-4 bg-surface-subtle border-t border-border-default space-y-3 flex-1 flex flex-col justify-between">
+                <figcaption className="p-4 bg-surface-subtle space-y-3 flex-1 flex flex-col justify-between">
                   <div className="grid grid-cols-4 gap-1.5 text-center">
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">98</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">Perf</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">A11y</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">BP</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">SEO</span>
                     </div>
                   </div>
 
-                  <div className="text-[11px] font-mono text-text-muted flex justify-between pt-1 border-t border-border-default/60">
+                  <div className="text-[11px] font-mono text-text-muted flex justify-between pt-1">
                     <span>LCP: <strong className="text-emerald-500 font-semibold">0.2s</strong></span>
                     <span>TBT: <strong className="text-emerald-500 font-semibold">40ms</strong></span>
                     <span>CLS: <strong className="text-emerald-500 font-semibold">0.001</strong></span>
@@ -1246,10 +1251,10 @@ export default function ZenowayCaseStudy() {
               </figure>
 
               {/* Jobs Catalog Page Audit */}
-              <figure className="rounded-xl border border-border-default bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
-                <div className="px-4 py-3 border-b border-border-default bg-surface-subtle flex items-center justify-between text-xs">
+              <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+                <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs">
                   <span className="font-mono font-medium text-text-primary">/jobs (catalog)</span>
-                  <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20 text-[11px]">
+                  <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-tag text-[11px]">
                     97 Perf
                   </span>
                 </div>
@@ -1273,27 +1278,27 @@ export default function ZenowayCaseStudy() {
                   />
                 </a>
 
-                <figcaption className="p-4 bg-surface-subtle border-t border-border-default space-y-3 flex-1 flex flex-col justify-between">
+                <figcaption className="p-4 bg-surface-subtle space-y-3 flex-1 flex flex-col justify-between">
                   <div className="grid grid-cols-4 gap-1.5 text-center">
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">97</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">Perf</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">93</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">A11y</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">BP</span>
                     </div>
-                    <div className="bg-surface-card border border-border-default rounded-lg py-2 px-1">
+                    <div className="bg-surface-card rounded-control py-2 px-1">
                       <span className="block text-sm font-bold text-emerald-500 leading-tight">100</span>
                       <span className="text-[10px] uppercase font-mono text-text-muted">SEO</span>
                     </div>
                   </div>
 
-                  <div className="text-[11px] font-mono text-text-muted flex justify-between pt-1 border-t border-border-default/60">
+                  <div className="text-[11px] font-mono text-text-muted flex justify-between pt-1">
                     <span>LCP: <strong className="text-emerald-500 font-semibold">0.6s</strong></span>
                     <span>TBT: <strong className="text-emerald-500 font-semibold">140ms</strong></span>
                     <span>CLS: <strong className="text-emerald-500 font-semibold">0</strong></span>
@@ -1314,7 +1319,7 @@ export default function ZenowayCaseStudy() {
                   128
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-600 dark:text-emerald-400 shrink-0">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                  <span className="w-1.5 h-1.5 rounded-circle bg-emerald-500 animate-pulse" />
                   peak live
                 </span>
               </div>
@@ -1378,8 +1383,8 @@ export default function ZenowayCaseStudy() {
           {/* Real Analytics Dashboards Grid */}
           <div className="grid lg:grid-cols-2 gap-8 items-start">
             {/* Analytics Figure 1: Vercel Analytics */}
-            <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-sm space-y-0">
-              <div className="px-4 py-3 border-b border-border-default bg-surface-subtle flex items-center justify-between text-xs">
+            <figure className="rounded-card bg-surface-card overflow-hidden shadow-sm space-y-0">
+              <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <BarChart3 size={15} className="text-primary" />
                   <span className="font-medium text-text-primary">Vercel Production Analytics</span>
@@ -1403,15 +1408,15 @@ export default function ZenowayCaseStudy() {
                   unoptimized
                 />
               </a>
-              <figcaption className="p-4 border-t border-border-default bg-surface-card text-xs text-text-body flex justify-between items-center">
+              <figcaption className="p-4 bg-surface-card text-xs text-text-body flex justify-between items-center">
                 <span>Verified 306 visitors, 654 pageviews, and 128 online users</span>
                 <span className="text-text-muted font-mono">uxion (zenoway.com)</span>
               </figcaption>
             </figure>
 
             {/* Analytics Figure 2: Google Analytics GA4 Realtime */}
-            <figure className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-sm space-y-0">
-              <div className="px-4 py-3 border-b border-border-default bg-surface-subtle flex items-center justify-between text-xs">
+            <figure className="rounded-card bg-surface-card overflow-hidden shadow-sm space-y-0">
+              <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <Globe size={15} className="text-primary" />
                   <span className="font-medium text-text-primary">Google Analytics (GA4) Realtime Map</span>
@@ -1435,7 +1440,7 @@ export default function ZenowayCaseStudy() {
                   unoptimized
                 />
               </a>
-              <figcaption className="p-4 border-t border-border-default bg-surface-card text-xs text-text-body flex justify-between items-center">
+              <figcaption className="p-4 bg-surface-card text-xs text-text-body flex justify-between items-center">
                 <span>Verified 131 active users in 30m across Bengaluru, Mumbai, Pune, Kerala</span>
                 <span className="text-text-muted font-mono">GA4 Realtime Feed</span>
               </figcaption>
@@ -1460,7 +1465,7 @@ export default function ZenowayCaseStudy() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="p-6 rounded-2xl border border-border-default bg-surface-card space-y-3">
+            <div className="p-6 rounded-card bg-surface-card shadow-xs space-y-3">
               <div className="flex items-center gap-2 text-primary font-medium text-sm">
                 <Code2 size={16} />
                 <span>Q1: Why design code-first instead of starting in Figma?</span>
@@ -1470,27 +1475,27 @@ export default function ZenowayCaseStudy() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl border border-border-default bg-surface-card space-y-3">
+            <div className="p-6 rounded-card bg-surface-card shadow-xs space-y-3">
               <div className="flex items-center gap-2 text-primary font-medium text-sm">
                 <MousePointerClick size={16} />
                 <span>Q2: Why choose 1-Click Copy Email over a standard mailto: link?</span>
               </div>
               <p className="text-xs sm:text-sm text-text-body leading-relaxed">
-                &ldquo;<code className="text-xs font-mono bg-surface-muted px-1 rounded text-primary">mailto:</code> links are one of the most frustrating patterns on desktop web: clicking them launches unconfigured native email clients (like Outlook or Apple Mail), which jars candidates and breaks their flow. I replaced this with an asynchronous clipboard copy with tactile confirmation toast, allowing job seekers to paste cleanly into Gmail or webmail without interruption.&rdquo;
+                &ldquo;<code className="text-xs font-mono bg-surface-muted px-1 rounded-micro text-primary">mailto:</code> links are one of the most frustrating patterns on desktop web: clicking them launches unconfigured native email clients (like Outlook or Apple Mail), which jars candidates and breaks their flow. I replaced this with an asynchronous clipboard copy with tactile confirmation toast, allowing job seekers to paste cleanly into Gmail or webmail without interruption.&rdquo;
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl border border-border-default bg-surface-card space-y-3">
+            <div className="p-6 rounded-card bg-surface-card shadow-xs space-y-3">
               <div className="flex items-center gap-2 text-primary font-medium text-sm">
                 <Laptop size={16} />
                 <span>Q3: How did you eliminate double-scrollbars in the desktop workbench?</span>
               </div>
               <p className="text-xs sm:text-sm text-text-body leading-relaxed">
-                &ldquo;Traditional dual-pane layouts suffer from nested viewport jumping. I solved this by locking the root container to <code className="text-xs font-mono bg-surface-muted px-1 rounded text-primary">h-dvh</code> and applying <code className="text-xs font-mono bg-surface-muted px-1 rounded text-primary">overscroll-behavior: contain</code> to both the sticky filter sidebar and the primary job stream. This isolates scroll chaining and gives the web app the solid, fluid feel of a native desktop application.&rdquo;
+                &ldquo;Traditional dual-pane layouts suffer from nested viewport jumping. I solved this by locking the root container to <code className="text-xs font-mono bg-surface-muted px-1 rounded-micro text-primary">h-dvh</code> and applying <code className="text-xs font-mono bg-surface-muted px-1 rounded-micro text-primary">overscroll-behavior: contain</code> to both the sticky filter sidebar and the primary job stream. This isolates scroll chaining and gives the web app the solid, fluid feel of a native desktop application.&rdquo;
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl border border-border-default bg-surface-card space-y-3">
+            <div className="p-6 rounded-card bg-surface-card shadow-xs space-y-3">
               <div className="flex items-center gap-2 text-primary font-medium text-sm">
                 <QrCode size={16} />
                 <span>Q4: Why build an in-browser Poster Studio instead of letting employers create graphics in Canva?</span>
@@ -1500,7 +1505,7 @@ export default function ZenowayCaseStudy() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl border border-border-default bg-surface-card space-y-3">
+            <div className="p-6 rounded-card bg-surface-card shadow-xs space-y-3">
               <div className="flex items-center gap-2 text-primary font-medium text-sm">
                 <Zap size={16} />
                 <span>Q5: How did you achieve 99/100 Lighthouse scores and sub-300ms LCP?</span>
@@ -1510,7 +1515,7 @@ export default function ZenowayCaseStudy() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl border border-border-default bg-surface-card space-y-3">
+            <div className="p-6 rounded-card bg-surface-card shadow-xs space-y-3">
               <div className="flex items-center gap-2 text-primary font-medium text-sm">
                 <ShieldCheck size={16} />
                 <span>Q6: How do you balance rapid prototyping velocity with production reliability?</span>

@@ -14,7 +14,6 @@ import {
 import { HiSparkles } from "react-icons/hi2";
 import { useContactModal } from "../context/ContactModalContext";
 import { useModal } from "../context/ModalContext";
-import { useTheme } from "../context/ThemeContext";
 import { PREMIUM_EASE, SPRING_SMOOTH } from "../lib/animations";
 import {
   INITIAL_MESSAGES,
@@ -30,7 +29,7 @@ function createMessageId(prefix: string): string {
 function AssistantAvatar({ showSparkBadge = false }: { showSparkBadge?: boolean }) {
   return (
     <span className="relative h-9 w-9 shrink-0 block">
-      <span className="block h-full w-full rounded-full overflow-hidden bg-surface-card">
+      <span className="block h-full w-full rounded-circle overflow-hidden bg-surface-card">
         <Image
           src="/images/about/me.webp"
           alt="Aswanth UP"
@@ -43,7 +42,7 @@ function AssistantAvatar({ showSparkBadge = false }: { showSparkBadge?: boolean 
       {showSparkBadge && (
         <span
           aria-hidden="true"
-          className="absolute -bottom-0.5 -right-0.5 h-4 w-4 rounded-full bg-brand-gradient ring-2 ring-surface-card flex items-center justify-center text-white"
+          className="absolute -bottom-0.5 -right-0.5 h-4 w-4 rounded-circle bg-brand-gradient ring-2 ring-surface-card flex items-center justify-center text-white"
         >
           <HiSparkles className="h-2.5 w-2.5 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
         </span>
@@ -53,22 +52,13 @@ function AssistantAvatar({ showSparkBadge = false }: { showSparkBadge?: boolean 
 }
 
 function TypingIndicator() {
-  const { radius } = useTheme();
-  const isSmall = radius === "small";
-
   return (
     <div className="flex justify-start">
-      <div
-        className={`chat-bubble bg-surface-muted/75 border border-border-default px-3.5 py-2.5 flex items-center gap-1.5 transition-[border-radius] duration-200 ${
-          isSmall
-            ? "rounded-md rounded-tl-[2px]"
-            : "rounded-[18px] rounded-tl-[4px]"
-        }`}
-      >
+      <div className="chat-bubble bg-surface-muted/75 px-3.5 py-2.5 flex items-center gap-1.5 rounded-bubble rounded-tl-tail transition-[border-radius] duration-200">
         {[0, 1, 2].map((dot) => (
           <motion.span
             key={dot}
-            className="h-1.5 w-1.5 rounded-full bg-text-muted"
+            className="h-1.5 w-1.5 rounded-circle bg-text-muted"
             animate={{ opacity: [0.35, 1, 0.35], y: [0, -3, 0] }}
             transition={{
               duration: 0.9,
@@ -92,12 +82,8 @@ function ActionButton({
   onOpenContact: () => void;
   onNavigate: () => void;
 }) {
-  const { radius } = useTheme();
-  const isSmall = radius === "small";
-
-  const baseClass = `chat-chip inline-flex items-center gap-1 border border-border-default bg-surface-card hover:border-border-accent hover:bg-primary-subtle px-2.5 py-1 text-xs font-medium text-text-secondary hover:text-text-primary transition-all duration-200 ${
-    isSmall ? "rounded-md" : "rounded-full"
-  }`;
+  const baseClass =
+    "chat-chip inline-flex items-center gap-1 rounded-pill bg-surface-subtle hover:bg-primary-subtle px-2.5 py-1 text-xs font-medium text-text-secondary hover:text-text-primary transition-all duration-200";
 
   if (action.actionType === "open-contact") {
     return (
@@ -208,8 +194,6 @@ function MessageBubble({
   onNavigate: () => void;
 }) {
   const isUser = message.role === "user";
-  const { radius } = useTheme();
-  const isSmall = radius === "small";
 
   if (isUser) {
     return (
@@ -219,13 +203,7 @@ function MessageBubble({
         transition={{ duration: 0.2, ease: PREMIUM_EASE }}
         className="flex justify-end"
       >
-        <div
-          className={`chat-bubble max-w-[82%] bg-primary-subtle border border-primary-border px-3.5 py-2.5 text-xs sm:text-[13px] leading-relaxed text-text-primary transition-[border-radius] duration-200 ${
-            isSmall
-              ? "rounded-md rounded-tr-[2px]"
-              : "rounded-[18px] rounded-tr-[4px]"
-          }`}
-        >
+        <div className="chat-bubble max-w-[82%] bg-primary-subtle px-3.5 py-2.5 text-xs sm:text-[13px] leading-relaxed text-text-primary rounded-bubble rounded-tr-tail transition-[border-radius] duration-200">
           <p className="whitespace-pre-wrap break-words">{message.content}</p>
         </div>
       </motion.div>
@@ -240,13 +218,7 @@ function MessageBubble({
       className="flex justify-start"
     >
       <div className="max-w-[88%] space-y-2">
-        <div
-          className={`chat-bubble bg-surface-muted/75 border border-border-default px-3.5 py-2.5 text-xs sm:text-[13px] leading-relaxed text-text-primary transition-[border-radius] duration-200 ${
-            isSmall
-              ? "rounded-md rounded-tl-[2px]"
-              : "rounded-[18px] rounded-tl-[4px]"
-          }`}
-        >
+        <div className="chat-bubble bg-surface-muted/75 px-3.5 py-2.5 text-xs sm:text-[13px] leading-relaxed text-text-primary rounded-bubble rounded-tl-tail transition-[border-radius] duration-200">
           <FormattedMessageText text={message.content} onNavigate={onNavigate} />
         </div>
         {message.actions && message.actions.length > 0 && (
@@ -274,8 +246,6 @@ const LAUNCHER_PROMPTS = [
 ] as const;
 
 export default function ChatWidget() {
-  const { radius } = useTheme();
-  const isSmall = radius === "small";
   const { isOpen: isContactOpen, openModal: openContactModal } = useContactModal();
   const { activeModal, spotlightOpen, isModalOpen, openModal, closeModal } = useModal();
   const isOpen = isModalOpen("chat");
@@ -630,12 +600,10 @@ export default function ChatWidget() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 12 }}
             transition={SPRING_SMOOTH}
-            className={`chat-modal-window pointer-events-auto w-full h-full rounded-none border-0 sm:w-[390px] sm:h-[min(520px,calc(100dvh-9.5rem))] sm:border sm:border-border-default bg-surface-card sm:shadow-[0_20px_50px_-12px_rgba(0,0,0,0.45)] flex flex-col overflow-hidden overscroll-contain transition-[border-radius] duration-200 ${
-              isSmall ? "sm:rounded-lg" : "sm:rounded-[20px]"
-            }`}
+            className="chat-modal-window pointer-events-auto w-full h-full rounded-none sm:w-[390px] sm:h-[min(520px,calc(100dvh-9.5rem))] bg-surface-card sm:shadow-[0_20px_50px_-12px_rgba(0,0,0,0.45)] flex flex-col overflow-hidden overscroll-contain sm:rounded-banner transition-[border-radius] duration-200"
           >
             {/* Header */}
-            <header className="px-4 py-3.5 pt-[max(0.875rem,env(safe-area-inset-top))] sm:pt-3.5 border-b border-border-default bg-surface-subtle/80 backdrop-blur-md flex items-center justify-between gap-3 shrink-0">
+            <header className="px-4 py-3.5 pt-[max(0.875rem,env(safe-area-inset-top))] sm:pt-3.5 bg-surface-subtle/85 backdrop-blur-md flex items-center justify-between gap-3 shrink-0">
               <div className="flex items-center gap-2.5 min-w-0">
                 <AssistantAvatar />
                 <div className="min-w-0">
@@ -643,7 +611,7 @@ export default function ChatWidget() {
                     Ask Aswanth&apos;s AI
                   </h2>
                   <div className="flex items-center gap-1.5 mt-0.5">
-                    <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
+                    <span className="h-1.5 w-1.5 rounded-circle bg-primary animate-pulse" />
                     <span className="text-xs text-text-muted truncate">
                       Portfolio Assistant
                     </span>
@@ -657,7 +625,7 @@ export default function ChatWidget() {
                   onClick={handleReset}
                   aria-label="Reset conversation"
                   title="New chat"
-                  className="h-8 w-8 rounded-full flex items-center justify-center text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors"
+                  className="h-8 w-8 rounded-circle flex items-center justify-center text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors"
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
                 </button>
@@ -666,7 +634,7 @@ export default function ChatWidget() {
                   onClick={() => closeModal("chat")}
                   aria-label="Close chat"
                   title="Close"
-                  className="h-8 w-8 rounded-full flex items-center justify-center text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors"
+                  className="h-8 w-8 rounded-circle flex items-center justify-center text-text-muted hover:text-text-primary hover:bg-surface-muted transition-colors"
                 >
                   <X className="h-4 w-4" />
                 </button>
@@ -697,13 +665,9 @@ export default function ChatWidget() {
                 e.preventDefault();
                 handleSend();
               }}
-              className="p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:pb-3 border-t border-border-default bg-surface-subtle/60 shrink-0"
+              className="p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:pb-3 bg-surface-subtle/75 shrink-0"
             >
-              <div
-                className={`chat-input-container flex items-end gap-2 border border-border-default bg-surface-card px-3 py-2 focus-within:border-border-accent transition-[border-radius] duration-200 ${
-                  isSmall ? "rounded-md" : "rounded-[14px]"
-                }`}
-              >
+              <div className="chat-input-container flex items-end gap-2 bg-surface-card px-3 py-2 rounded-control focus-within:ring-2 focus-within:ring-primary/20 transition-[border-radius,box-shadow] duration-200">
                 <textarea
                   ref={inputRef}
                   rows={1}
@@ -720,9 +684,7 @@ export default function ChatWidget() {
                   disabled={!input.trim() || isStreaming}
                   onMouseDown={(e) => e.preventDefault()}
                   aria-label="Send message"
-                  className={`chat-send-btn btn-primary h-8 w-8 shrink-0 flex items-center justify-center disabled:opacity-40 disabled:pointer-events-none transition-[border-radius] duration-200 ${
-                    isSmall ? "rounded-md" : "rounded-full"
-                  }`}
+                  className="chat-send-btn btn-primary h-8 w-8 shrink-0 rounded-pill flex items-center justify-center disabled:opacity-40 disabled:pointer-events-none transition-[border-radius] duration-200"
                 >
                   <SendHorizontal className="h-3.5 w-3.5" />
                 </button>
@@ -746,9 +708,9 @@ export default function ChatWidget() {
             whileTap={{ scale: 0.96 }}
             aria-label={isOpen ? "Close chat assistant" : "Open Aswanth's AI assistant"}
             aria-expanded={isOpen}
-            className={`group pointer-events-auto glass-panel rounded-lg items-center text-left transition-all duration-200 hover:border-border-accent hover:shadow-primary-glow ${
+            className={`group pointer-events-auto glass-panel rounded-pill items-center text-left transition-all duration-200 hover:shadow-primary-glow ${
               isOpen
-                ? "hidden sm:flex h-11 w-11 justify-center border-border-accent"
+                ? "hidden sm:flex h-11 w-11 justify-center shadow-primary-glow"
                 : "flex py-1.5 pl-1.5 pr-3.5 gap-2.5 shadow-[0_12px_32px_-8px_rgba(0,0,0,0.4)]"
             }`}
           >

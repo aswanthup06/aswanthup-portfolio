@@ -9,10 +9,11 @@ import {
   type Variants,
 } from "framer-motion";
 import { MdOutlineArrowOutward } from "react-icons/md";
-import { FaLocationDot, FaBriefcase, FaDownload } from "react-icons/fa6";
+import { FaLocationDot, FaBriefcase } from "react-icons/fa6";
 import { useContactModal } from "../../context/ContactModalContext";
 import { PREMIUM_EASE } from "../../lib/animations";
 import { SITE_CONFIG } from "../../data/site";
+import { ResumeDownloadButton } from "../ui/ResumeDownloadButton";
 
 /* -------------------------------------------------------------------------- */
 /*  Animation variants                                                         */
@@ -146,7 +147,7 @@ function Portrait() {
 
       {/* Frame */}
       <div
-        className={`relative rounded-xl border-[1.5px] bg-surface-card p-2 shadow-[var(--shadow-card)] transition-colors duration-300 ${isCode ? "border-pink-500/70" : "border-primary/65"
+        className={`relative rounded-card border-[1.5px] bg-surface-card p-2 shadow-[var(--shadow-card)] transition-colors duration-300 ${isCode ? "border-pink-500/70" : "border-primary/65"
           }`}
       >
         {/* Selection handles (design mode) */}
@@ -159,12 +160,12 @@ function Portrait() {
           <span
             key={pos}
             aria-hidden="true"
-            className={`absolute ${pos} h-2 w-2 rounded-[2px] border-[1.5px] border-primary bg-surface-card transition-opacity duration-200 ${isCode ? "opacity-0" : "opacity-100"
+            className={`absolute ${pos} h-2 w-2 rounded-micro border-[1.5px] border-primary bg-surface-card transition-opacity duration-200 ${isCode ? "opacity-0" : "opacity-100"
               }`}
           />
         ))}
 
-        <div className="relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-muted">
+        <div className="relative aspect-[4/5] w-full overflow-hidden rounded-control bg-surface-muted">
           <Image
             src="/images/about/me.webp"
             alt={SITE_CONFIG.name}
@@ -180,11 +181,11 @@ function Portrait() {
             className={`pointer-events-none absolute inset-0 transition-opacity duration-300 ${isCode ? "opacity-100" : "opacity-0"
               }`}
           >
-            <div className="absolute inset-0 rounded-lg border-2 border-dashed border-pink-500/70" />
-            <span className="absolute left-1/2 top-2 -translate-x-1/2 rounded bg-pink-500 px-1.5 py-0.5 font-mono text-[10px] font-medium text-white">
+            <div className="absolute inset-0 rounded-control border-2 border-dashed border-pink-500/70" />
+            <span className="absolute left-1/2 top-2 -translate-x-1/2 rounded-micro bg-pink-500 px-1.5 py-0.5 font-mono text-[10px] font-medium text-white">
               4:5
             </span>
-            <span className="absolute right-2 top-2 rounded bg-pink-500 px-1.5 py-0.5 font-mono text-[10px] font-medium text-white">
+            <span className="absolute right-2 top-2 rounded-micro bg-pink-500 px-1.5 py-0.5 font-mono text-[10px] font-medium text-white">
               r 8
             </span>
           </div>
@@ -208,7 +209,7 @@ function Portrait() {
             <svg viewBox="0 0 16 16" className="h-4 w-4 fill-primary">
               <path d="M2 1.5 13 7l-4.6 1.4L6.6 13 2 1.5Z" />
             </svg>
-            <span className="-ml-0.5 mt-3 rounded-full rounded-tl-none bg-primary px-2.5 py-1 text-[11px] font-medium text-white shadow-md">
+            <span className="-ml-0.5 mt-3 rounded-pill rounded-tl-none bg-primary px-2.5 py-1 text-[11px] font-medium text-white shadow-md">
               Aswanth
             </span>
           </motion.div>
@@ -223,7 +224,7 @@ function Portrait() {
             animate={{ opacity: 1, y: 0 }}
             exit={reduce ? undefined : { opacity: 0, y: 10 }}
             transition={{ duration: 0.25, ease: PREMIUM_EASE }}
-            className="absolute -bottom-1 -right-2 z-10 w-[205px] rounded-lg border border-border-default bg-surface-card p-3 shadow-[var(--shadow-card)] sm:-right-6 sm:w-[225px]"
+            className="absolute -bottom-1 -right-2 z-10 w-[205px] rounded-control bg-surface-card p-3 shadow-[var(--shadow-card)] sm:-right-6 sm:w-[225px]"
           >
             <p className="mb-1.5 flex items-center justify-between text-[10px] font-medium uppercase tracking-wider text-text-muted">
               <span>Inspect</span>
@@ -252,7 +253,7 @@ function Portrait() {
       {/* Bottom meta */}
       <div className="mt-2.5 flex items-center justify-between px-0.5 text-[11px] text-text-muted">
         <span className="inline-flex items-center gap-1.5 font-medium text-text-secondary">
-          <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+          <span className="h-1.5 w-1.5 rounded-circle bg-primary" />
           UI Developer · React &amp; Next.js
         </span>
         <span className="font-mono text-[10px]">720 × 900</span>
@@ -284,8 +285,8 @@ export default function AboutHero() {
           className="mb-5 inline-flex items-center gap-2 text-xs font-medium text-text-body md:text-sm"
         >
           <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-75 motion-reduce:animate-none" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-circle bg-green-500 opacity-75 motion-reduce:animate-none" />
+            <span className="relative inline-flex h-2 w-2 rounded-circle bg-green-500" />
           </span>
           Open to work · Remote or on-site across India
         </motion.div>
@@ -315,22 +316,13 @@ export default function AboutHero() {
           <button
             type="button"
             onClick={openModal}
-            className="btn-primary inline-flex items-center gap-2 rounded-md px-6 py-2.5 text-sm font-semibold transition-all duration-300"
+            className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer"
           >
             Get in Touch
             <MdOutlineArrowOutward className="text-base" />
           </button>
 
-          <a
-            href={SITE_CONFIG.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            download="Aswanth_UP_Resume.pdf"
-            className="group inline-flex items-center gap-2 rounded-md border border-border-default bg-surface-card px-5 py-2.5 text-sm font-medium text-text-primary transition-all duration-300 hover:border-border-strong hover:bg-surface-muted"
-          >
-            <FaDownload className="text-xs text-text-muted transition-transform group-hover:-translate-y-0.5" />
-            <span>Download Resume</span>
-          </a>
+          <ResumeDownloadButton />
         </motion.div>
 
         <motion.ul

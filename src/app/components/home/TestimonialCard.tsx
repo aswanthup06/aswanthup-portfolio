@@ -27,7 +27,7 @@ export default function TestimonialCard({
           delay: Math.min(index, 4) * 0.08,
           ease: PREMIUM_EASE,
         }}
-        className="relative flex h-full flex-col overflow-hidden rounded-xl border border-border-default bg-surface-card p-6 transition-shadow duration-300 hover:shadow-xl"
+        className="relative flex h-full flex-col overflow-hidden rounded-card bg-surface-card p-6 shadow-xs transition-shadow duration-300 hover:shadow-xl"
       >
         {/* decorative quote mark */}
         <FaQuoteLeft
@@ -36,7 +36,7 @@ export default function TestimonialCard({
         />
 
         <div className="mb-5 flex items-center gap-4">
-          <div className="h-14 w-14 overflow-hidden rounded-full border border-border-default bg-surface-muted">
+          <div className="h-14 w-14 overflow-hidden rounded-circle bg-surface-muted">
             <Image
               src={testimonial.avatar}
               alt={testimonial.name}
@@ -53,7 +53,7 @@ export default function TestimonialCard({
         </blockquote>
 
         <figcaption className="mt-auto pt-6">
-          <div className="mb-4 h-px w-full bg-border-subtle" />
+          <div className="mb-4 w-full" />
 
           <p className="text-sm font-semibold text-text-primary">
             {testimonial.name}

@@ -18,7 +18,7 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8 md:mb-10">
           <div>
             <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-text-muted mb-2">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+              <span className="w-2 h-2 rounded-circle bg-primary animate-pulse" />
               <span>Selected Work</span>
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-text-primary tracking-tight leading-tight">
@@ -30,7 +30,7 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
             href="/projects"
             className="
               btn-primary
-              rounded-md
+              rounded-pill
               h-10
               px-5
               font-semibold
@@ -41,6 +41,8 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
               w-fit
               transition-all
               duration-200
+              hover:-translate-y-0.5
+              active:scale-[0.98]
             "
           >
             <span>View all projects</span>
@@ -54,10 +56,10 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
             <Link
               key={project.slug}
               href={project.href || project.slug}
-              className="group relative flex flex-col overflow-hidden rounded-2xl border border-border-default bg-surface-card hover:border-primary/50 transition-all duration-300 shadow-sm hover:shadow-xl hover:-translate-y-1"
+              className="group relative flex flex-col overflow-hidden rounded-card bg-surface-card transition-all duration-300 shadow-xs hover:shadow-xl hover:-translate-y-1"
             >
               {/* Thumbnail */}
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted border-b border-border-default">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
                 <Image
                   src={project.image}
                   alt={project.title}
@@ -86,11 +88,11 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
                 </div>
 
                 {/* Tech Pills */}
-                <div className="flex flex-wrap items-center gap-1.5 pt-3 border-t border-border-default/60">
+                <div className="flex flex-wrap items-center gap-1.5 pt-2">
                   {project.tech.map((t) => (
                     <span
                       key={t}
-                      className="px-2.5 py-0.5 rounded text-xs font-medium bg-surface-muted text-text-muted"
+                      className="px-2.5 py-0.5 rounded-tag text-xs font-medium bg-surface-muted text-text-muted"
                     >
                       {t}
                     </span>

@@ -141,8 +141,8 @@ export default function HappyERPPage() {
             {/* Live Indicator Badge */}
             <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary mb-3">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-primary-light opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
+                <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-circle bg-primary-light opacity-75" />
+                <span className="relative inline-flex rounded-circle h-2 w-2 bg-primary" />
               </span>
               Enterprise Resource Planning · Case Study
             </div>
@@ -168,7 +168,7 @@ export default function HappyERPPage() {
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <a
                 href="#gallery"
-                className="btn-primary inline-flex h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium whitespace-nowrap transition-all duration-300"
+                className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold whitespace-nowrap transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
               >
                 <LuPlay className="text-xs shrink-0" />
                 <span>Explore Platform Screens</span>
@@ -177,7 +177,7 @@ export default function HappyERPPage() {
               <ContactModalButton
                 variant="secondary"
                 showIcon={false}
-                className="h-11 px-5 whitespace-nowrap hover:border-border-accent"
+                className="whitespace-nowrap"
               >
                 Discuss Similar Project
               </ContactModalButton>
@@ -186,15 +186,15 @@ export default function HappyERPPage() {
 
           {/* Right Column: Hero Mockup */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-full rounded-2xl border border-border-default bg-surface-card shadow-2xl overflow-hidden group">
+            <div className="relative w-full rounded-banner bg-surface-card shadow-2xl overflow-hidden group">
               {/* Browser Header Bar */}
-              <div className="flex items-center gap-2 px-4 py-3 border-b border-border-subtle bg-surface-subtle">
+              <div className="flex items-center gap-2 px-4 py-3 bg-surface-subtle">
                 <div className="flex gap-1.5">
-                  <span className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
+                  <span className="w-2.5 h-2.5 rounded-circle bg-red-400/80" />
+                  <span className="w-2.5 h-2.5 rounded-circle bg-amber-400/80" />
+                  <span className="w-2.5 h-2.5 rounded-circle bg-emerald-400/80" />
                 </div>
-                <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 border border-border-default px-3 py-0.5 rounded-md">
+                <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 px-3 py-0.5 rounded-tag">
                   Happy ERP · Dashboard Preview
                 </div>
               </div>
@@ -237,7 +237,7 @@ export default function HappyERPPage() {
               {stats.map((stat, idx) => (
                 <div
                   key={idx}
-                  className="p-5 rounded-xl border border-border-default bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300"
+                  className="p-5 rounded-card bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300"
                 >
                   <p className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">
                     {stat.value}
@@ -257,9 +257,9 @@ export default function HappyERPPage() {
         {/* ---------------- SECTION 3: THE CHALLENGE & SOLUTION ---------------- */}
         <section className="mt-16 md:mt-24">
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="p-8 rounded-2xl border border-border-default bg-surface-subtle">
+            <div className="p-8 rounded-card bg-surface-subtle">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-600 mb-3">
-                <span className="w-2 h-2 rounded-full bg-amber-500" />
+                <span className="w-2 h-2 rounded-circle bg-amber-500" />
                 The Core Challenge
               </div>
               <h3 className="text-xl font-bold text-text-primary mb-3">
@@ -270,9 +270,9 @@ export default function HappyERPPage() {
               </p>
             </div>
 
-            <div className="p-8 rounded-2xl border border-border-default bg-surface-subtle">
+            <div className="p-8 rounded-card bg-surface-subtle">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 mb-3">
-                <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                <span className="w-2 h-2 rounded-circle bg-emerald-500" />
                 The Solution
               </div>
               <h3 className="text-xl font-bold text-text-primary mb-3">
@@ -305,9 +305,9 @@ export default function HappyERPPage() {
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl border border-border-default bg-surface-card hover:border-primary/40 hover:shadow-md transition-all duration-300"
+                  className="p-6 rounded-card bg-surface-card shadow-xs hover:shadow-md transition-all duration-300"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-surface-muted flex items-center justify-center text-primary mb-5">
+                  <div className="w-12 h-12 rounded-icon bg-surface-muted flex items-center justify-center text-primary mb-5">
                     <Icon className="text-xl" />
                   </div>
                   <h3 className="text-lg font-bold text-text-primary">
@@ -342,10 +342,10 @@ export default function HappyERPPage() {
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl border border-border-default bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+                  className="p-6 rounded-card bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 rounded-lg bg-surface-card border border-border-default flex items-center justify-center text-primary mb-4 shadow-sm">
+                    <div className="w-10 h-10 rounded-icon bg-surface-card flex items-center justify-center text-primary mb-4 shadow-sm">
                       <Icon className="text-lg" />
                     </div>
                     <h3 className="text-base font-bold text-text-primary">
@@ -379,20 +379,20 @@ export default function HappyERPPage() {
             {screens.map((screen) => (
               <div
                 key={screen.id}
-                className="group rounded-2xl border border-border-default bg-surface-card p-4 shadow-sm hover:shadow-xl hover:border-primary/40 transition-all duration-300"
+                className="group rounded-card bg-surface-card p-4 shadow-sm hover:shadow-xl transition-all duration-300"
               >
                 {/* Browser-style frame */}
-                <div className="rounded-xl overflow-hidden border border-border-subtle bg-surface-subtle">
-                  <div className="flex items-center justify-between px-3 py-2 border-b border-border-subtle bg-surface-subtle text-[11px] text-text-muted">
+                <div className="rounded-control overflow-hidden bg-surface-subtle">
+                  <div className="flex items-center justify-between px-3 py-2 bg-surface-subtle text-[11px] text-text-muted">
                     <div className="flex gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-border-strong" />
-                      <span className="w-2 h-2 rounded-full bg-border-strong" />
-                      <span className="w-2 h-2 rounded-full bg-border-strong" />
+                      <span className="w-2 h-2 rounded-circle bg-border-strong" />
+                      <span className="w-2 h-2 rounded-circle bg-border-strong" />
+                      <span className="w-2 h-2 rounded-circle bg-border-strong" />
                     </div>
                     <span className="font-mono text-[10px] text-text-caption">
                       module-0{screen.id}.screen
                     </span>
-                    <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-primary/10 text-primary">
+                    <span className="px-2 py-0.5 rounded-tag text-[10px] font-semibold bg-primary/10 text-primary">
                       {screen.tag}
                     </span>
                   </div>
@@ -424,7 +424,7 @@ export default function HappyERPPage() {
 
         {/* ---------------- SECTION 7: RESULTS & IMPACT ---------------- */}
         <section className="mt-16 md:mt-24">
-          <div className="rounded-2xl bg-slate-900 border border-slate-800 text-white p-8 sm:p-12 shadow-xl">
+          <div className="rounded-banner bg-slate-900 text-white p-8 sm:p-12 shadow-xl">
             <div className="max-w-2xl mx-auto text-center mb-10">
               <span className="text-xs font-semibold uppercase tracking-wider text-primary-light">
                 Engineering Outcomes
@@ -438,19 +438,19 @@ export default function HappyERPPage() {
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 text-center">
-              <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <div className="p-6 rounded-card bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Unified UI</p>
                 <p className="text-white font-semibold text-sm mt-2">Consolidated Entry Flows</p>
                 <p className="text-xs text-gray-400 mt-1">Moved spreadsheet workflows into structured forms</p>
               </div>
 
-              <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <div className="p-6 rounded-card bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Data-Dense</p>
                 <p className="text-white font-semibold text-sm mt-2">Operator-First Tables</p>
                 <p className="text-xs text-gray-400 mt-1">Tabular numeric alignment, filters &amp; quick actions</p>
               </div>
 
-              <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <div className="p-6 rounded-card bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Reusable</p>
                 <p className="text-white font-semibold text-sm mt-2">Shared Component Library</p>
                 <p className="text-xs text-gray-400 mt-1">Consistent dialogs, status badges &amp; API states</p>
@@ -472,7 +472,7 @@ export default function HappyERPPage() {
             </div>
 
             <div className="space-y-4">
-              <div className="p-6 rounded-2xl border border-border-default bg-surface-subtle">
+              <div className="p-6 rounded-card bg-surface-subtle">
                 <h3 className="font-bold text-text-primary text-base flex items-center gap-2">
                   <LuCircleCheck className="text-primary text-lg" />
                   High-Density Information Architecture
@@ -482,7 +482,7 @@ export default function HappyERPPage() {
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl border border-border-default bg-surface-subtle">
+              <div className="p-6 rounded-card bg-surface-subtle">
                 <h3 className="font-bold text-text-primary text-base flex items-center gap-2">
                   <LuCircleCheck className="text-primary text-lg" />
                   Optimistic State &amp; Resilient State Management

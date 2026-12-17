@@ -59,10 +59,9 @@ export default function TestimonialSection() {
             flex
             flex-col
             justify-between
-            rounded-xl
-            border
-            border-border-default
+            rounded-card
             bg-surface-card
+            shadow-xs
             p-6
             md:p-8
             text-text-primary
@@ -98,7 +97,7 @@ export default function TestimonialSection() {
                       delay: index * 0.1,
                     }}
                   >
-                    <div className="w-8 h-8 rounded-full border-2 border-slate-900 overflow-hidden bg-slate-800">
+                    <div className="w-8 h-8 rounded-circle border-2 border-slate-900 overflow-hidden bg-slate-800">
                       <Image
                         src={src}
                         alt={alt}
@@ -128,7 +127,7 @@ export default function TestimonialSection() {
           </div>
 
           <div className="pt-8">
-            <div className="mb-6 border-t border-border-default pt-5">
+            <div className="mb-6 pt-2">
               <p className="text-base font-semibold text-text-primary">
                 {TESTIMONIALS.length} recommendations
               </p>
@@ -142,19 +141,23 @@ export default function TestimonialSection() {
               onClick={openModal}
               aria-label="Let's Work Together"
               whileHover={{
+                y: -2,
                 scale: 1.02,
               }}
               whileTap={{
-                scale: 0.97,
+                scale: 0.96,
               }}
               className="
                 btn-primary
                 w-full
+                h-10
                 text-sm
-                font-medium
+                font-semibold
                 px-6
-                py-3.5
-                rounded-md
+                rounded-pill
+                inline-flex
+                items-center
+                justify-center
               "
             >
               Let’s Work Together

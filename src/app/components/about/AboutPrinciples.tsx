@@ -44,14 +44,16 @@ export default function AboutPrinciples() {
       >
         {PRINCIPLES.map(({ tag, title, text }, i) => (
           <motion.article key={title} variants={item}>
-            <span className="font-mono text-xs font-bold text-primary">
-              0{i + 1}
-            </span>
+            <div className="flex items-center gap-2.5">
+              <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-icon bg-primary-subtle font-mono text-[11px] font-bold text-primary">
+                0{i + 1}
+              </span>
+              <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
+                {tag}
+              </p>
+            </div>
 
-            <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-text-muted">
-              {tag}
-            </p>
-            <h3 className="mt-1 text-lg font-bold text-text-primary">
+            <h3 className="mt-3 text-lg font-bold text-text-primary">
               {title}
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-text-body">

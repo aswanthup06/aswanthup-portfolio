@@ -65,8 +65,8 @@ export default function HeroSection() {
               className="mb-5 inline-flex items-center gap-2 text-xs font-medium text-text-body md:text-sm"
             >
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-full bg-green-500 opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
+                <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-circle bg-green-500 opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-circle bg-green-500" />
               </span>
               Aswanth UP · UI Developer · Open to work
             </motion.div>
@@ -103,7 +103,7 @@ export default function HeroSection() {
 
               <Link
                 href="/projects"
-                className="group inline-flex h-10 items-center justify-center gap-2 rounded-md border border-border-default bg-surface-card/90 px-5 text-sm font-medium text-text-primary shadow-xs backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-border-accent hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98]"
+                className="group inline-flex h-10 items-center justify-center gap-2 rounded-pill bg-surface-card/90 px-5 text-sm font-medium text-text-primary shadow-xs backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface-card hover:text-primary hover:shadow-sm active:scale-[0.98]"
               >
                 <span>View projects</span>
                 <MdArrowForward
@@ -182,13 +182,13 @@ function Backdrop() {
       />
       {/* drifting colour blobs */}
       <motion.div
-        className="absolute top-0 right-[8%] h-80 w-80 rounded-full blur-3xl"
+        className="absolute top-0 right-[8%] h-80 w-80 rounded-circle blur-3xl"
         style={{ backgroundColor: "var(--color-blob-1)" }}
         animate={{ x: [0, 30, 0], y: [0, 20, 0] }}
         transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
-        className="absolute bottom-24 left-[4%] h-64 w-64 rounded-full blur-3xl"
+        className="absolute bottom-24 left-[4%] h-64 w-64 rounded-circle blur-3xl"
         style={{ backgroundColor: "var(--color-blob-2)" }}
         animate={{ x: [0, -24, 0], y: [0, -18, 0] }}
         transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
@@ -293,45 +293,45 @@ function DesignToCode() {
           <span className="ml-auto text-primary/70">1440 × 900</span>
         </div>
 
-        <div className="relative rounded-xl border-2 border-primary bg-surface-card p-3 shadow-xl shadow-primary/10 md:p-4">
+        <div className="relative rounded-card border-2 border-primary bg-surface-card p-3 shadow-xl shadow-primary/10 md:p-4">
           {/* selection handles */}
           {["-left-1 -top-1", "-right-1 -top-1", "-left-1 -bottom-1", "-right-1 -bottom-1"].map(
             (pos) => (
               <span
                 key={pos}
-                className={`absolute ${pos} h-2 w-2 rounded-[2px] border border-primary bg-surface-card`}
+                className={`absolute ${pos} h-2 w-2 rounded-micro border border-primary bg-surface-card`}
               />
             ),
           )}
 
           {/* tiny dashboard skeleton */}
           <div className="flex items-center gap-2">
-            <div className="h-5 w-5 rounded-md bg-brand-gradient" />
-            <div className="h-2 w-16 rounded-full bg-surface-muted" />
-            <div className="ml-auto h-2 w-8 rounded-full bg-surface-muted" />
+            <div className="h-5 w-5 rounded-icon bg-brand-gradient" />
+            <div className="h-2 w-16 rounded-pill bg-surface-muted" />
+            <div className="ml-auto h-2 w-8 rounded-pill bg-surface-muted" />
           </div>
 
           <div className="mt-3 grid grid-cols-3 gap-2">
             {[0, 1, 2].map((i) => (
               <motion.div
                 key={i}
-                className="rounded-lg bg-surface-subtle p-2"
+                className="rounded-control bg-surface-subtle p-2"
                 initial={{ opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.6 + i * 0.12, duration: 0.4 }}
               >
-                <div className="h-1.5 w-6 rounded-full bg-border-default" />
-                <div className="mt-1.5 h-3 w-9 rounded bg-border-strong" />
+                <div className="h-1.5 w-6 rounded-pill bg-border-default" />
+                <div className="mt-1.5 h-3 w-9 rounded-micro bg-border-strong" />
               </motion.div>
             ))}
           </div>
 
           {/* bar chart */}
-          <div className="mt-3 flex h-20 items-end gap-1.5 rounded-lg bg-surface-subtle p-2 md:h-24">
+          <div className="mt-3 flex h-20 items-end gap-1.5 rounded-control bg-surface-subtle p-2 md:h-24">
             {[45, 70, 52, 88, 63, 95, 74].map((h, i) => (
               <motion.div
                 key={i}
-                className="flex-1 origin-bottom rounded-sm bg-gradient-to-t from-primary to-primary-secondary"
+                className="flex-1 origin-bottom rounded-micro bg-gradient-to-t from-primary to-primary-secondary"
                 style={{ height: `${h}%` }}
                 initial={{ scaleY: 0 }}
                 animate={{ scaleY: 1 }}
@@ -360,7 +360,7 @@ function DesignToCode() {
               strokeLinejoin="round"
             />
           </svg>
-          <span className="ml-3 -mt-0.5 inline-block rounded-md rounded-tl-none bg-primary px-1.5 py-0.5 text-[10px] font-semibold text-[var(--color-btn-primary-text,#ffffff)]">
+          <span className="ml-3 -mt-0.5 inline-block rounded-pill rounded-tl-none bg-primary px-1.5 py-0.5 text-[10px] font-semibold text-[var(--color-btn-primary-text,#ffffff)]">
             Aswanth
           </span>
         </motion.div>
@@ -396,11 +396,11 @@ function DesignToCode() {
           delay: 0.5,
         }}
       >
-        <div className="overflow-hidden rounded-xl border border-slate-700 bg-slate-900 shadow-2xl shadow-slate-900/30">
+        <div className="overflow-hidden rounded-control border border-slate-700 bg-slate-900 shadow-2xl shadow-slate-900/30">
           <div className="flex items-center gap-1.5 border-b border-slate-800 px-3 py-2">
-            <span className="h-2 w-2 rounded-full bg-red-400" />
-            <span className="h-2 w-2 rounded-full bg-yellow-400" />
-            <span className="h-2 w-2 rounded-full bg-green-400" />
+            <span className="h-2 w-2 rounded-circle bg-red-400" />
+            <span className="h-2 w-2 rounded-circle bg-yellow-400" />
+            <span className="h-2 w-2 rounded-circle bg-green-400" />
             <span className="ml-2 font-mono text-[10px] text-slate-400">
               Overview.tsx
             </span>
@@ -490,7 +490,7 @@ function Chip({
       <motion.div
         animate={float}
         transition={{ duration, repeat: Infinity, ease: "easeInOut" }}
-        className="flex items-center gap-1.5 rounded-full border border-border-default bg-surface-card px-3 py-1.5 text-[11px] font-semibold text-text-primary shadow-lg shadow-black/5 md:text-xs"
+        className="flex items-center gap-1.5 rounded-pill bg-surface-card px-3 py-1.5 text-[11px] font-semibold text-text-primary shadow-lg shadow-black/5 md:text-xs"
       >
         {children}
       </motion.div>

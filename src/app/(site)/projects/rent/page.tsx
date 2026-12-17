@@ -69,7 +69,7 @@ export default function PosterPage() {
           {logoVariants.map((variant) => (
             <span
               key={variant}
-              className="px-3 py-1 bg-surface-muted text-text-body text-xs font-medium rounded-full"
+              className="px-3 py-1 bg-surface-muted text-text-body text-xs font-medium rounded-tag"
             >
               {variant}
             </span>
@@ -88,7 +88,7 @@ export default function PosterPage() {
             return (
               <span
                 key={tool.name}
-                className="px-3 py-1 bg-surface-muted text-text-body text-xs font-medium rounded-lg flex items-center gap-1"
+                className="px-3 py-1 bg-surface-muted text-text-body text-xs font-medium rounded-tag flex items-center gap-1"
               >
                 {Icon && <Icon className="text-sm" />}
                 {tool.name}

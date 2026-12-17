@@ -125,8 +125,8 @@ export default function DoctorOneCaseStudy() {
             {/* Live Indicator Badge */}
             <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary mb-3">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-primary-light opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
+                <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-circle bg-primary-light opacity-75" />
+                <span className="relative inline-flex rounded-circle h-2 w-2 bg-primary" />
               </span>
               Clinical Ecosystem · UI/UX Case Study
             </div>
@@ -152,7 +152,7 @@ export default function DoctorOneCaseStudy() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href="#walkthrough"
-                className="btn-primary inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-all duration-300"
+                className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
               >
                 <LuPlay className="text-xs" />
                 Explore Platform Flow
@@ -161,7 +161,6 @@ export default function DoctorOneCaseStudy() {
               <ContactModalButton
                 variant="secondary"
                 showIcon={false}
-                className="px-5 py-3 font-semibold"
               >
                 Discuss Similar Project
               </ContactModalButton>
@@ -172,13 +171,13 @@ export default function DoctorOneCaseStudy() {
           <div className="lg:col-span-5">
             <div className="relative">
               {/* Subtle ambient lighting */}
-              <div className="absolute -inset-3 bg-primary/10 rounded-2xl blur-xl -z-10 pointer-events-none" />
+              <div className="absolute -inset-3 bg-primary/10 rounded-banner blur-xl -z-10 pointer-events-none" />
 
-              <div className="rounded-2xl border border-border-default bg-surface-card shadow-[0_20px_50px_rgba(37,99,235,0.08)] overflow-hidden">
+              <div className="rounded-banner bg-surface-card shadow-[0_20px_50px_rgba(37,99,235,0.08)] overflow-hidden">
                 {/* Modern Browser Chrome Header */}
-                <div className="px-4 py-3 border-b border-border-subtle bg-surface-subtle flex items-center justify-between text-xs text-text-muted">
+                <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs text-text-muted">
                   <div className="flex items-center gap-2">
-                    <span className="w-2.5 h-2.5 rounded-full bg-primary" />
+                    <span className="w-2.5 h-2.5 rounded-circle bg-primary" />
                     <span className="font-medium text-text-primary">Doctor One · UI Preview</span>
                   </div>
                   <span className="text-[11px] text-primary font-medium">UI Case Study</span>
@@ -226,7 +225,7 @@ export default function DoctorOneCaseStudy() {
           {stats.map((stat, idx) => (
             <div
               key={idx}
-              className="rounded-2xl border border-border-default bg-surface-card p-5 sm:p-6 shadow-2xs text-center hover:border-primary/40 transition-colors"
+              className="rounded-card bg-surface-card p-5 sm:p-6 shadow-xs text-center transition-colors"
             >
               <p className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">
                 {stat.value}
@@ -259,7 +258,7 @@ export default function DoctorOneCaseStudy() {
             {problems.map((p) => (
               <div
                 key={p.number}
-                className="rounded-2xl border border-border-default bg-surface-subtle p-6"
+                className="rounded-card bg-surface-subtle p-6"
               >
                 <span className="font-mono text-xs font-bold text-primary">
                   {p.number}
@@ -295,10 +294,10 @@ export default function DoctorOneCaseStudy() {
               return (
                 <div
                   key={idx}
-                  className="rounded-2xl border border-border-default bg-surface-card p-6 shadow-2xs hover:shadow-md hover:border-primary/40 transition-all duration-300 flex flex-col justify-between"
+                  className="rounded-card bg-surface-card p-6 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-12 h-12 rounded-xl bg-primary-subtle text-primary flex items-center justify-center text-xl mb-4 border border-primary-border">
+                    <div className="w-12 h-12 rounded-icon bg-primary-subtle text-primary flex items-center justify-center text-xl mb-4">
                       <Icon />
                     </div>
                     <span className="text-[11px] font-semibold text-primary uppercase tracking-wider">
@@ -332,8 +331,8 @@ export default function DoctorOneCaseStudy() {
           </div>
 
           {/* Walkthrough 1: Unified Clinical Platform Overview */}
-          <div className="rounded-2xl border border-border-default bg-surface-card overflow-hidden shadow-2xs mb-10">
-            <div className="p-6 md:p-8 border-b border-border-subtle bg-surface-subtle">
+          <div className="rounded-card bg-surface-card overflow-hidden shadow-xs mb-10">
+            <div className="p-6 md:p-8 bg-surface-subtle">
               <span className="text-xs font-semibold text-primary uppercase tracking-wider">
                 Module 01 · Patient Discovery &amp; Overview
               </span>
@@ -359,8 +358,8 @@ export default function DoctorOneCaseStudy() {
           </div>
 
           {/* Walkthrough 2: Clinical Dashboard & Doctor Consultations */}
-          <div className="grid lg:grid-cols-12 gap-8 items-center rounded-2xl border border-border-default bg-surface-card p-6 md:p-8 shadow-2xs mb-10">
-            <div className="lg:col-span-6 relative aspect-[4/3] rounded-xl overflow-hidden border border-border-default bg-slate-100">
+          <div className="grid lg:grid-cols-12 gap-8 items-center rounded-card bg-surface-card p-6 md:p-8 shadow-xs mb-10">
+            <div className="lg:col-span-6 relative aspect-[4/3] rounded-control overflow-hidden bg-slate-100">
               <Image
                 src="/images/projects/doctor-one/dr1.webp"
                 alt="Doctor ONE Consultation Scheduling & Dashboard"
@@ -399,7 +398,7 @@ export default function DoctorOneCaseStudy() {
           </div>
 
           {/* Walkthrough 3: Digital Pharmacy & Laboratory Testing */}
-          <div className="grid lg:grid-cols-12 gap-8 items-center rounded-2xl border border-border-default bg-surface-card p-6 md:p-8 shadow-2xs">
+          <div className="grid lg:grid-cols-12 gap-8 items-center rounded-card bg-surface-card p-6 md:p-8 shadow-xs">
             <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col justify-center">
               <span className="text-xs font-semibold text-primary uppercase tracking-wider">
                 Module 03 · Pharmacy &amp; Diagnostic Labs
@@ -425,7 +424,7 @@ export default function DoctorOneCaseStudy() {
               </div>
             </div>
 
-            <div className="lg:col-span-6 order-1 lg:order-2 relative aspect-[4/3] rounded-xl overflow-hidden border border-border-default bg-slate-100">
+            <div className="lg:col-span-6 order-1 lg:order-2 relative aspect-[4/3] rounded-control overflow-hidden bg-slate-100">
               <Image
                 src="/images/projects/icon/Pharmacy.webp"
                 alt="Doctor ONE Digital Pharmacy Module"
@@ -457,9 +456,9 @@ export default function DoctorOneCaseStudy() {
             {principles.map((pr, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border border-border-default bg-surface-card p-6 shadow-2xs"
+                className="rounded-card bg-surface-card p-6 shadow-xs"
               >
-                <div className="w-10 h-10 rounded-lg bg-primary-subtle text-primary flex items-center justify-center mb-4">
+                <div className="w-10 h-10 rounded-icon bg-primary-subtle text-primary flex items-center justify-center mb-4">
                   {idx === 0 && <LuShieldCheck className="text-lg" />}
                   {idx === 1 && <LuActivity className="text-lg" />}
                   {idx === 2 && <LuCode className="text-lg" />}
@@ -476,8 +475,8 @@ export default function DoctorOneCaseStudy() {
         </section>
 
         {/* ---------------- SECTION 7: TECH STACK BADGES ---------------- */}
-        <section className="mt-16 md:mt-24 rounded-2xl border border-border-default bg-surface-subtle p-6 sm:p-8">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-border-default">
+        <section className="mt-16 md:mt-24 rounded-card bg-surface-subtle p-6 sm:p-8">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-primary">
                 ENGINEERING SPECIFICATION
@@ -506,7 +505,7 @@ export default function DoctorOneCaseStudy() {
             ].map((tech) => (
               <span
                 key={tech}
-                className="px-3.5 py-1.5 rounded-lg bg-surface-card border border-border-default text-xs font-medium text-text-secondary shadow-2xs"
+                className="px-3.5 py-1.5 rounded-tag bg-surface-card text-xs font-medium text-text-secondary shadow-2xs"
               >
                 {tech}
               </span>

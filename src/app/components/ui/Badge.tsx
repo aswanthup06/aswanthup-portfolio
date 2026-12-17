@@ -24,9 +24,9 @@ export const Badge: React.FC<BadgeProps> = ({
   ...props
 }) => {
   const roundedClasses = {
-    sm: "rounded-sm",
-    md: "rounded-md",
-    lg: "rounded-lg",
+    sm: "rounded-tag",
+    md: "rounded-pill",
+    lg: "rounded-pill",
   }[rounded];
 
   const beaconColors = {
@@ -54,10 +54,10 @@ export const Badge: React.FC<BadgeProps> = ({
   }[beaconColor];
 
   const variantClasses = {
-    beacon: `bg-surface-card/90 border border-border-default text-text-secondary backdrop-blur-md shadow-2xs`,
-    pill: `bg-surface-card/80 border border-border-default text-text-secondary backdrop-blur-sm shadow-2xs`,
-    subtle: `${beaconColors.bg} border ${beaconColors.border} ${beaconColors.text}`,
-    outline: `bg-transparent border border-border-default text-text-body`,
+    beacon: `bg-surface-card/90 text-text-secondary backdrop-blur-md shadow-xs`,
+    pill: `bg-surface-card/85 text-text-secondary backdrop-blur-sm shadow-2xs`,
+    subtle: `${beaconColors.bg} ${beaconColors.text}`,
+    outline: `bg-surface-subtle text-text-body`,
   }[variant];
 
   return (
@@ -75,10 +75,10 @@ export const Badge: React.FC<BadgeProps> = ({
       {variant === "beacon" && (
         <span className="relative flex h-2 w-2 shrink-0">
           <span
-            className={`animate-ping absolute inline-flex h-full w-full rounded-full ${beaconColors.ping} opacity-75`}
+            className={`animate-ping absolute inline-flex h-full w-full rounded-circle ${beaconColors.ping} opacity-75`}
           />
           <span
-            className={`relative inline-flex rounded-full h-2 w-2 ${beaconColors.dot}`}
+            className={`relative inline-flex rounded-circle h-2 w-2 ${beaconColors.dot}`}
           />
         </span>
       )}

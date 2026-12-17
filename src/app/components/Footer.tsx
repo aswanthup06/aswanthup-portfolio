@@ -59,10 +59,8 @@ export default function Footer() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, amount: 0.15 }}
-            className="w-full relative overflow-hidden rounded-2xl border border-border-default bg-surface-card shadow-[0_10px_60px_rgba(0,0,0,0.06)]"
+            className="w-full relative overflow-hidden rounded-banner bg-surface-card shadow-xs"
           >
-            {/* Subtle top border highlight */}
-            <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent pointer-events-none" />
             <motion.div
               animate={{
                 scale: [1, 1.08, 1],
@@ -73,7 +71,7 @@ export default function Footer() {
                 repeat: Infinity,
                 ease: "easeInOut",
               }}
-              className="absolute top-0 right-0 w-72 h-72 bg-primary-subtle rounded-full blur-3xl opacity-50"
+              className="absolute top-0 right-0 w-72 h-72 bg-primary-subtle rounded-circle blur-3xl opacity-50"
             />
 
             <motion.div
@@ -102,7 +100,7 @@ export default function Footer() {
                         }}
                         className="
                           btn-primary
-                          h-12 w-12 rounded-xl
+                          h-12 w-12 rounded-icon
                           flex items-center justify-center
                           cursor-pointer
                         "
@@ -221,7 +219,7 @@ export default function Footer() {
                         className="
                           h-8
                           w-8
-                          rounded-full
+                          rounded-circle
                           bg-surface-muted
                           flex
                           items-center
@@ -250,7 +248,7 @@ export default function Footer() {
                         className="
                           h-8
                           w-8
-                          rounded-full
+                          rounded-circle
                           bg-surface-muted
                           flex
                           items-center
@@ -279,7 +277,7 @@ export default function Footer() {
                         className="
                           h-8
                           w-8
-                          rounded-full
+                          rounded-circle
                           bg-surface-muted
                           flex
                           items-center
@@ -299,7 +297,7 @@ export default function Footer() {
 
               <motion.div
                 variants={itemVariants}
-                className="mt-10 pt-6 border-t border-border-subtle flex flex-col sm:flex-row items-center justify-between gap-4"
+                className="mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4"
               >
                 <p className="text-sm text-text-muted text-center sm:text-left">
                   © {new Date().getFullYear()} Aswanth UP. All rights reserved.

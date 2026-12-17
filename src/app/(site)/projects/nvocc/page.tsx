@@ -47,7 +47,7 @@ export default function NvoccPage() {
       id: "01",
       badge: "Module 01",
       icon: LuContainer,
-      badgeColor: "bg-blue-50 text-blue-700 border-blue-200",
+      badgeColor: "bg-blue-50 text-blue-700",
       accentColor: "bg-blue-500",
       title: "Export Module",
       subtitle: "Outbound Container Logistics & Stuffing",
@@ -75,7 +75,7 @@ export default function NvoccPage() {
       id: "02",
       badge: "Module 02",
       icon: LuShip,
-      badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
+      badgeColor: "bg-emerald-50 text-emerald-700",
       accentColor: "bg-emerald-500",
       title: "Import Module",
       subtitle: "Inbound Port Ingestion & Destuffing",
@@ -103,7 +103,7 @@ export default function NvoccPage() {
       id: "03",
       badge: "Module 03",
       icon: LuWrench,
-      badgeColor: "bg-amber-50 text-amber-700 border-amber-200",
+      badgeColor: "bg-amber-50 text-amber-700",
       accentColor: "bg-amber-500",
       title: "Maintenance & Repair (M&R)",
       subtitle: "Container Fleet Health & Depot Inspections",
@@ -180,8 +180,8 @@ export default function NvoccPage() {
             {/* Live Indicator Badge */}
             <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary mb-3">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-primary-light opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
+                <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-circle bg-primary-light opacity-75" />
+                <span className="relative inline-flex rounded-circle h-2 w-2 bg-primary" />
               </span>
               Logistics &amp; Maritime · UI Development
             </div>
@@ -207,7 +207,7 @@ export default function NvoccPage() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href="#modules"
-                className="btn-primary inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-all duration-300"
+                className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
               >
                 <LuPlay className="text-xs" />
                 Explore Core Modules
@@ -216,7 +216,6 @@ export default function NvoccPage() {
               <ContactModalButton
                 variant="secondary"
                 showIcon={false}
-                className="px-5 py-3 font-semibold"
               >
                 Discuss Similar Project
               </ContactModalButton>
@@ -225,15 +224,15 @@ export default function NvoccPage() {
 
           {/* Right Column: Hero Preview Mockup */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-full rounded-2xl border border-border-default bg-surface-card shadow-2xl overflow-hidden group">
+            <div className="relative w-full rounded-banner bg-surface-card shadow-2xl overflow-hidden group">
               {/* Browser Header Bar */}
-              <div className="flex items-center gap-2 px-4 py-3 border-b border-border-subtle bg-surface-subtle">
+              <div className="flex items-center gap-2 px-4 py-3 bg-surface-subtle">
                 <div className="flex gap-1.5">
-                  <span className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
+                  <span className="w-2.5 h-2.5 rounded-circle bg-red-400/80" />
+                  <span className="w-2.5 h-2.5 rounded-circle bg-amber-400/80" />
+                  <span className="w-2.5 h-2.5 rounded-circle bg-emerald-400/80" />
                 </div>
-                <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 border border-border-default px-3 py-0.5 rounded-md">
+                <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 px-3 py-0.5 rounded-tag">
                   NVOCC · Dashboard Preview
                 </div>
               </div>
@@ -276,7 +275,7 @@ export default function NvoccPage() {
               {stats.map((stat, idx) => (
                 <div
                   key={idx}
-                  className="p-5 rounded-xl border border-border-default bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300"
+                  className="p-5 rounded-card bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300"
                 >
                   <p className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">
                     {stat.value}
@@ -313,9 +312,9 @@ export default function NvoccPage() {
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl border border-border-default bg-surface-card hover:border-primary/40 hover:shadow-md transition-all duration-300"
+                  className="p-6 rounded-card bg-surface-card shadow-xs hover:shadow-md transition-all duration-300"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-surface-muted flex items-center justify-center text-primary mb-5">
+                  <div className="w-12 h-12 rounded-icon bg-surface-muted flex items-center justify-center text-primary mb-5">
                     <Icon className="text-xl" />
                   </div>
                   <h3 className="text-lg font-bold text-text-primary">
@@ -360,7 +359,7 @@ export default function NvoccPage() {
                     }`}
                   >
                     <span
-                      className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-semibold rounded-full border mb-4 ${mod.badgeColor}`}
+                      className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-semibold rounded-tag mb-4 ${mod.badgeColor}`}
                     >
                       <ModIcon className="text-xs" />
                       {mod.badge}
@@ -398,9 +397,9 @@ export default function NvoccPage() {
                       {mod.screens.map((scr, sIdx) => (
                         <div
                           key={sIdx}
-                          className="group rounded-xl border border-border-default bg-surface-card p-2.5 shadow-sm hover:shadow-lg transition-all duration-300"
+                          className="group rounded-card bg-surface-card p-2.5 shadow-sm hover:shadow-lg transition-all duration-300"
                         >
-                          <div className="relative aspect-[16/10] w-full rounded-lg overflow-hidden bg-surface-muted">
+                          <div className="relative aspect-[16/10] w-full rounded-control overflow-hidden bg-surface-muted">
                             <Image
                               src={scr.src}
                               alt={scr.alt}
@@ -426,7 +425,7 @@ export default function NvoccPage() {
         {/* ---------------- SECTION 5: TECHNICAL IMPLEMENTATION ---------------- */}
         <section className="mt-16 md:mt-24">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-7 p-8 rounded-2xl border border-border-default bg-surface-subtle">
+            <div className="lg:col-span-7 p-8 rounded-card bg-surface-subtle">
               <span className="text-xs font-semibold uppercase tracking-wider text-primary">
                 Technical Highlights
               </span>
@@ -448,7 +447,7 @@ export default function NvoccPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative w-full rounded-2xl overflow-hidden border border-border-default shadow-xl group">
+              <div className="relative w-full rounded-card overflow-hidden shadow-xl group">
                 <div className="relative aspect-[4/3] w-full bg-surface-muted">
                   <Image
                     src="/images/projects/nvocc/ship.webp"
@@ -475,7 +474,7 @@ export default function NvoccPage() {
 
         {/* ---------------- SECTION 6: RESULTS & METRICS ---------------- */}
         <section className="mt-16 md:mt-24">
-          <div className="rounded-2xl bg-slate-900 border border-slate-800 text-white p-8 sm:p-12 shadow-xl">
+          <div className="rounded-banner bg-slate-900 text-white p-8 sm:p-12 shadow-xl">
             <div className="max-w-2xl mx-auto text-center mb-10">
               <span className="text-xs font-semibold uppercase tracking-wider text-primary-light">
                 Delivery Summary
@@ -489,19 +488,19 @@ export default function NvoccPage() {
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 text-center">
-              <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <div className="p-6 rounded-card bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">3 Modules</p>
                 <p className="text-white font-semibold text-sm mt-2">End-to-End Logistics UI</p>
                 <p className="text-xs text-gray-400 mt-1">Export, Import &amp; Maintenance dashboards</p>
               </div>
 
-              <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <div className="p-6 rounded-card bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Figma → UI</p>
                 <p className="text-white font-semibold text-sm mt-2">Design-Consistent Code</p>
                 <p className="text-xs text-gray-400 mt-1">Built from Figma specs with Tailwind CSS</p>
               </div>
 
-              <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <div className="p-6 rounded-card bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Grid &amp; Flex</p>
                 <p className="text-white font-semibold text-sm mt-2">Data-Dense Layouts</p>
                 <p className="text-xs text-gray-400 mt-1">Structured tables across desktop and tablet screens</p>
@@ -527,7 +526,7 @@ export default function NvoccPage() {
               {techStack.map((tech, idx) => (
                 <span
                   key={idx}
-                  className="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface-subtle border border-border-default text-text-secondary hover:border-primary/40 hover:text-primary transition-all duration-300"
+                  className="px-4 py-2 rounded-tag text-xs sm:text-sm font-semibold bg-surface-subtle text-text-secondary hover:text-primary transition-all duration-300"
                 >
                   {tech}
                 </span>
