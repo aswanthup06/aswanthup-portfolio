@@ -31,7 +31,7 @@ export const PROJECTS: Project[] = [
     description:
       "Enterprise ERP system built to replace spreadsheet workflows with structured inventory tables, order flows, and real-time operational views.",
     category: ["Web Application", "UI Design"],
-    image: "/images/projects/happy-erp/happy-erp-hero.webp",
+    image: "/images/projects/happy-erp/happy-erp-mock.webp",
     tech: ["React", "Bootstrap 5"],
     type: "Chaavie Solutions · Dashboard & Website",
   },
@@ -46,7 +46,7 @@ export const PROJECTS: Project[] = [
     description:
       "Ocean freight and vessel logistics platform featuring export, import, and container maintenance dashboards translated directly from Figma.",
     category: ["Web Application"],
-    image: "/images/projects/nvocc/nvocc-hero.webp",
+    image: "/images/projects/nvocc/nvocc-mock.webp",
     tech: ["Next.js", "Tailwind CSS"],
     type: "6solve (via Chaavie) · Dashboard",
   },

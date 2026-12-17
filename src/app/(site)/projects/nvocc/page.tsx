@@ -11,9 +11,9 @@ import {
   LuLayers,
   LuClock,
   LuUserCheck,
-  LuPlay,
   LuFileSpreadsheet,
 } from "react-icons/lu";
+import { MdArrowForward } from "react-icons/md";
 import { createPageMetadata } from "../../../lib/siteMetadata";
 import NextProject from "../../../components/projects/NextProject";
 import ProjectHeroMeta from "../../../components/projects/ProjectHeroMeta";
@@ -24,7 +24,7 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "A modern logistics and shipping management platform engineered for intuitive tracking and container operations.",
   path: "/projects/nvocc",
-  image: "https://www.aswanthup.online/images/projects/nvocc/nvocc-hero.webp",
+  image: "https://www.aswanthup.online/images/projects/nvocc/nvo.webp",
 });
 
 export default function NvoccPage() {
@@ -32,14 +32,14 @@ export default function NvoccPage() {
     { label: "Duration", value: "4 Months", icon: LuClock },
     { label: "Role", value: "UI Development", icon: LuUserCheck },
     { label: "Tech Stack", value: "Next.js · Tailwind · React", icon: LuCode },
-    { label: "Deliverables", value: "3 Core Dashboards · Reusable UI", icon: LuLayers },
+    { label: "Deliverables", value: "3 Modules · 6+ Key Workflows", icon: LuLayers },
   ];
 
   const stats = [
-    { value: "3", label: "Core Dashboards", detail: "Export, Import, and Maintenance & Repair (M&R)" },
-    { value: "6solve", label: "Client Contract", detail: "Contract via Chaavie Solutions" },
+    { value: "3", label: "Core Modules", detail: "Export, Import, and Maintenance & Repair (M&R)" },
+    { value: "6+", label: "Key UI Screens", detail: "CRO lists, multi-step wizards & task tables" },
     { value: "SVG", label: "Icon Components", detail: "Modular React vector shipping & status icons" },
-    { value: "Grid", label: "Responsive Tables", detail: "CSS Grid & Flexbox data-dense layouts" },
+    { value: "6solve", label: "Client Contract", detail: "Frontend delivery via Chaavie Solutions" },
   ];
 
   const modules = [
@@ -47,27 +47,27 @@ export default function NvoccPage() {
       id: "01",
       badge: "Module 01",
       icon: LuContainer,
-      badgeColor: "bg-blue-50 text-blue-700",
-      accentColor: "bg-blue-500",
+      badgeColor: "bg-primary-subtle text-primary",
+      accentColor: "bg-primary",
       title: "Export Module",
-      subtitle: "Outbound Container Logistics & Stuffing",
+      subtitle: "CRO Tracking, Allotment & Export Flow",
       description:
-        "Manages export-bound containers from booking allocation through optimal container sizing, type selection, and terminal stuffing verification.",
+        "Manages export-bound containers from CRO listing to a 6-step task wizard covering booking, allotment, stuffing, Port IN, Bill of Lading, and invoicing.",
       bulletPoints: [
-        "Real-time container allocation and tracking across depot stations",
-        "Automated container size and payload optimization algorithms",
-        "Complete export bill of lading and customs documentation management",
+        "Filterable CRO List table with quotation lookups and pagination",
+        "6-step horizontal stepper UI for booking through export invoicing",
+        "Excel import/export actions and inline container allotment toggles",
       ],
       screens: [
         {
           src: "/images/projects/nvocc/exp1.webp",
-          alt: "NVOCC Export module container booking interface",
-          caption: "Export Booking & Allocation",
+          alt: "NVOCC Export CRO List table interface",
+          caption: "Export CRO List & Search Table",
         },
         {
           src: "/images/projects/nvocc/exp2.webp",
-          alt: "NVOCC Export container tracking details",
-          caption: "Container Manifest & Stuffing Verification",
+          alt: "NVOCC Export 6-step Booking and Container Allotment workflow",
+          caption: "6-Step Booking & Container Allotment",
         },
       ],
     },
@@ -75,27 +75,27 @@ export default function NvoccPage() {
       id: "02",
       badge: "Module 02",
       icon: LuShip,
-      badgeColor: "bg-emerald-50 text-emerald-700",
-      accentColor: "bg-emerald-500",
+      badgeColor: "bg-primary-subtle text-primary",
+      accentColor: "bg-primary",
       title: "Import Module",
-      subtitle: "Inbound Port Ingestion & Destuffing",
+      subtitle: "Inbound Vessel Tasks & Delivery Orders",
       description:
-        "Controls imported shipments arriving at sea terminals, coordinating container receipt, destuffing staging, cargo clearance, and routing empties.",
+        "Controls imported shipments with vessel/voyage filter bars, BL uploads, mail approval states, and a 7-step invoice and Delivery Order generation wizard.",
       bulletPoints: [
-        "Vessel arrival manifest ingestion and terminal discharge logging",
-        "Guided destuffing workflows with discrepancy and damage logging",
-        "Automated empty container turn-in and dispatch routing",
+        "Vessel & Voyage filters with Import Task vs. Transhipment toggles",
+        "Row-level action menus for View, BL Upload & Approve Mail states",
+        "7-step Invoice & DO wizard with Proforma and Final Invoice tabs",
       ],
       screens: [
         {
           src: "/images/projects/nvocc/imp1.webp",
-          alt: "NVOCC Import vessel schedule and container status",
-          caption: "Terminal Discharge & Ingestion",
+          alt: "NVOCC Import Task Management table with vessel filters",
+          caption: "Import Tasks, Filters & BL Actions",
         },
         {
           src: "/images/projects/nvocc/imp2.webp",
-          alt: "NVOCC Import destuffing and cargo delivery order",
-          caption: "Destuffing & Empty Routing",
+          alt: "NVOCC Import 7-step Invoice Generation and DO workflow",
+          caption: "7-Step Invoice & Delivery Order Flow",
         },
       ],
     },
@@ -103,27 +103,27 @@ export default function NvoccPage() {
       id: "03",
       badge: "Module 03",
       icon: LuWrench,
-      badgeColor: "bg-amber-50 text-amber-700",
-      accentColor: "bg-amber-500",
+      badgeColor: "bg-primary-subtle text-primary",
+      accentColor: "bg-primary",
       title: "Maintenance & Repair (M&R)",
-      subtitle: "Container Fleet Health & Depot Inspections",
+      subtitle: "Depot Inspections, Condition Tracking & Billing",
       description:
-        "Comprehensive life-cycle tracking of shipping containers. Records physical inspections, surveyor damage assessments, repair cost authorizations, and seaworthy certifications.",
+        "Tracks shipping container condition across depot yards with evaluation task queues, damage/sound condition color states, and structured invoice submission forms.",
       bulletPoints: [
-        "Visual damage code mapping and severity grading",
-        "Depot work order estimates and tariff-based invoicing",
-        "Historical maintenance audits and sound condition certification",
+        "Color-coded evaluation status pills (Damaged vs. Sound Condition)",
+        "Yard invoice submission UI with calendar date & yard selectors",
+        "Consistent sidebar module switching and clean evaluation tables",
       ],
       screens: [
         {
           src: "/images/projects/nvocc/mr1.webp",
-          alt: "NVOCC Maintenance and repair damage assessment",
-          caption: "Depot Damage Assessment & Tariff Codes",
+          alt: "NVOCC Maintenance and Repair Invoice Submission form",
+          caption: "M&R Yard Invoice Submission Form",
         },
         {
           src: "/images/projects/nvocc/mr2.webp",
-          alt: "NVOCC Repair approval and certified condition tracking",
-          caption: "Repair Work Orders & Sound Condition Registry",
+          alt: "NVOCC Evaluation Task List showing Damaged and Sound Condition statuses",
+          caption: "Container Evaluation & Condition List",
         },
       ],
     },
@@ -151,11 +151,11 @@ export default function NvoccPage() {
     "Next.js",
     "React",
     "Tailwind CSS",
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "Sequelize ORM",
-    "RESTful APIs",
+    "CSS Grid & Flexbox",
+    "Figma Dev Mode",
+    "Modular SVG Icons",
+    "Multi-Step UI Flows",
+    "REST API Integration",
   ];
 
   return (
@@ -209,8 +209,8 @@ export default function NvoccPage() {
                 href="#modules"
                 className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
               >
-                <LuPlay className="text-xs" />
                 Explore Core Modules
+                <MdArrowForward aria-hidden="true" className="rotate-90 text-base" />
               </a>
 
               <ContactModalButton
@@ -233,18 +233,18 @@ export default function NvoccPage() {
                   <span className="w-2.5 h-2.5 rounded-circle bg-emerald-400/80" />
                 </div>
                 <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 px-3 py-0.5 rounded-tag">
-                  NVOCC · Dashboard Preview
+                  NVOCC · CRM Dashboard
                 </div>
               </div>
 
               {/* Main Preview Image */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-muted">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
                 <Image
-                  src="/images/projects/nvocc/nvocc-hero.webp"
-                  alt="NVOCC Logistics Platform Hero Preview"
+                  src="/images/projects/nvocc/nvo.webp"
+                  alt="NVOCC Logistics Platform CRM Dashboard"
                   fill
-                  sizes="(max-width: 1024px) 100vw, 500px"
-                  className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                  sizes="(max-width: 1024px) 100vw, 520px"
+                  className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-500"
                   priority
                 />
               </div>
@@ -275,9 +275,9 @@ export default function NvoccPage() {
               {stats.map((stat, idx) => (
                 <div
                   key={idx}
-                  className="p-5 rounded-card bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300"
+                  className="p-5 rounded-card bg-surface-card shadow-xs hover:shadow-md transition-all duration-300"
                 >
-                  <p className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">
+                  <p className="text-2xl sm:text-3xl font-bold text-primary tracking-tight">
                     {stat.value}
                   </p>
                   <p className="text-sm font-semibold text-text-primary mt-1">
@@ -425,7 +425,7 @@ export default function NvoccPage() {
         {/* ---------------- SECTION 5: TECHNICAL IMPLEMENTATION ---------------- */}
         <section className="mt-16 md:mt-24">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-7 p-8 rounded-card bg-surface-subtle">
+            <div className="lg:col-span-7 p-8 rounded-card bg-surface-card shadow-xs">
               <span className="text-xs font-semibold uppercase tracking-wider text-primary">
                 Technical Highlights
               </span>
@@ -474,36 +474,36 @@ export default function NvoccPage() {
 
         {/* ---------------- SECTION 6: RESULTS & METRICS ---------------- */}
         <section className="mt-16 md:mt-24">
-          <div className="rounded-banner bg-slate-900 text-white p-8 sm:p-12 shadow-xl">
+          <div className="rounded-banner bg-brand-banner p-8 sm:p-12 shadow-xs">
             <div className="max-w-2xl mx-auto text-center mb-10">
-              <span className="text-xs font-semibold uppercase tracking-wider text-primary-light">
+              <span className="text-xs font-semibold uppercase tracking-wider text-primary">
                 Delivery Summary
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white mt-1">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-text-primary mt-1">
                 What Was Built &amp; Shipped
               </h2>
-              <p className="text-gray-400 text-sm mt-2">
+              <p className="text-text-body text-sm mt-2">
                 Frontend architecture delivered for 6solve IT Services under a contract via Chaavie Solutions.
               </p>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 text-center">
-              <div className="p-6 rounded-control bg-white/5">
-                <p className="text-3xl sm:text-4xl font-bold text-primary-light">3 Modules</p>
-                <p className="text-white font-semibold text-sm mt-2">End-to-End Logistics UI</p>
-                <p className="text-xs text-gray-400 mt-1">Export, Import &amp; Maintenance dashboards</p>
+              <div className="p-6 rounded-control bg-surface-card shadow-xs">
+                <p className="text-xl font-bold text-primary">3 Modules</p>
+                <p className="text-text-primary font-semibold text-sm mt-2">End-to-End Logistics UI</p>
+                <p className="text-xs text-text-muted mt-1">Export, Import &amp; Maintenance dashboards</p>
               </div>
 
-              <div className="p-6 rounded-control bg-white/5">
-                <p className="text-3xl sm:text-4xl font-bold text-primary-light">Figma → UI</p>
-                <p className="text-white font-semibold text-sm mt-2">Design-Consistent Code</p>
-                <p className="text-xs text-gray-400 mt-1">Built from Figma specs with Tailwind CSS</p>
+              <div className="p-6 rounded-control bg-surface-card shadow-xs">
+                <p className="text-xl font-bold text-primary">Figma → Next.js</p>
+                <p className="text-text-primary font-semibold text-sm mt-2">Design-Consistent Code</p>
+                <p className="text-xs text-text-muted mt-1">Built from Figma specs with Tailwind CSS</p>
               </div>
 
-              <div className="p-6 rounded-control bg-white/5">
-                <p className="text-3xl sm:text-4xl font-bold text-primary-light">Grid &amp; Flex</p>
-                <p className="text-white font-semibold text-sm mt-2">Data-Dense Layouts</p>
-                <p className="text-xs text-gray-400 mt-1">Structured tables across desktop and tablet screens</p>
+              <div className="p-6 rounded-control bg-surface-card shadow-xs">
+                <p className="text-xl font-bold text-primary">Grid &amp; Flex</p>
+                <p className="text-text-primary font-semibold text-sm mt-2">Data-Dense Layouts</p>
+                <p className="text-xs text-text-muted mt-1">Structured tables across desktop and tablet screens</p>
               </div>
             </div>
           </div>
@@ -519,14 +519,14 @@ export default function NvoccPage() {
               Technology Stack
             </h2>
             <p className="text-text-muted text-sm mt-2">
-              Modern frontend and backend stack powering high-scale maritime data operations.
+              Frontend architecture and UI technologies powering NVOCC maritime operations.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 mt-8">
               {techStack.map((tech, idx) => (
                 <span
                   key={idx}
-                  className="px-4 py-2 rounded-tag text-xs sm:text-sm font-semibold bg-surface-subtle text-text-secondary hover:text-primary transition-all duration-300"
+                  className="px-4 py-2 rounded-tag text-xs sm:text-sm font-semibold bg-surface-card shadow-2xs text-text-secondary hover:text-primary transition-all duration-300"
                 >
                   {tech}
                 </span>

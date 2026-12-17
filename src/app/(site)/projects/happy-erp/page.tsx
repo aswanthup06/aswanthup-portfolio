@@ -10,11 +10,11 @@ import {
   LuCode,
   LuWorkflow,
   LuCircleCheck,
-  LuPlay,
   LuLayers,
   LuClock,
   LuUserCheck,
 } from "react-icons/lu";
+import { MdArrowForward } from "react-icons/md";
 import { createPageMetadata } from "../../../lib/siteMetadata";
 import NextProject from "../../../components/projects/NextProject";
 import ProjectHeroMeta from "../../../components/projects/ProjectHeroMeta";
@@ -25,22 +25,22 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Enterprise ERP system built to replace spreadsheet workflows with structured inventory tables, order flows, and real-time operational views.",
   path: "/projects/happy-erp",
-  image: "https://www.aswanthup.online/images/projects/happy-erp/happy-erp-hero.webp",
+  image: "https://www.aswanthup.online/images/projects/happy-erp/happy-erp-mock.webp",
 });
 
 export default function HappyERPPage() {
   const projectMeta = [
     { label: "Timeline", value: "3 Months", icon: LuClock },
-    { label: "Role", value: "UI Design & UI Development", icon: LuUserCheck },
-    { label: "Tech Stack", value: "React · Next.js · Tailwind", icon: LuCode },
-    { label: "Deliverables", value: "5 Modules · Design System", icon: LuLayers },
+    { label: "Role", value: "UI Development", icon: LuUserCheck },
+    { label: "Tech Stack", value: "React · Bootstrap 5", icon: LuCode },
+    { label: "Deliverables", value: "4 Core ERP Screens", icon: LuLayers },
   ];
 
   const stats = [
-    { value: "5", label: "Core Modules", detail: "Inventory, catalog, sales, procurement & analytics" },
-    { value: "Unified", label: "Order Workflow", detail: "Replaced spreadsheet-based order entry UI" },
-    { value: "Tokens", label: "Design System", detail: "Shared tables, modals & stock status components" },
-    { value: "React", label: "Responsive UI", detail: "Built for warehouse tablets & desktop monitors" },
+    { value: "4", label: "Core ERP Screens", detail: "Dashboard, inventory, catalog & sales orders" },
+    { value: "16", label: "Quick Actions", detail: "1-click access across procurement & worklists" },
+    { value: "3", label: "Live Data Charts", detail: "Sales order trends, orders & staff charts" },
+    { value: "9+", label: "Inventory Columns", detail: "Color swatches, batch, blocked qty & stock status" },
   ];
 
   const screens = [
@@ -104,18 +104,18 @@ export default function HappyERPPage() {
   const roles = [
     {
       icon: LuLayoutDashboard,
-      title: "UI/UX Architecture",
-      desc: "Created structured wireframes, component design tokens, and high-fidelity prototypes tailored for data-dense work.",
+      title: "Component Architecture",
+      desc: "Structured Bootstrap 5 grids, reusable data tables, and responsive modal flows tailored for operator-dense screens.",
     },
     {
       icon: LuCode,
       title: "UI Development",
-      desc: "Built scalable, reusable React components and responsive dashboard layouts with clean state management.",
+      desc: "Built scalable, reusable React components and responsive dashboard views with clean state management.",
     },
     {
       icon: LuWorkflow,
       title: "Workflow Integration",
-      desc: "Integrated REST APIs for real-time inventory updates, modal dialogs, search indexing, and bulk record edits.",
+      desc: "Integrated REST APIs for live inventory updates, stock alerts, dropdown filtering, and bulk record management.",
     },
   ];
 
@@ -170,8 +170,8 @@ export default function HappyERPPage() {
                 href="#gallery"
                 className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold whitespace-nowrap transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
               >
-                <LuPlay className="text-xs shrink-0" />
                 <span>Explore Platform Screens</span>
+                <MdArrowForward aria-hidden="true" className="rotate-90 text-base shrink-0" />
               </a>
 
               <ContactModalButton
@@ -195,18 +195,18 @@ export default function HappyERPPage() {
                   <span className="w-2.5 h-2.5 rounded-circle bg-emerald-400/80" />
                 </div>
                 <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 px-3 py-0.5 rounded-tag">
-                  Happy ERP · Dashboard Preview
+                  Happy Group · ERP Platform
                 </div>
               </div>
 
               {/* Main Preview Image */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-muted">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
                 <Image
-                  src="/images/projects/happy-erp/happy-erp-hero.webp"
-                  alt="HAPPY ERP Platform Hero Preview"
+                  src="/images/projects/happy-erp/happy-erp-mock.webp"
+                  alt="Happy Group ERP Product List interface presented on laptop"
                   fill
-                  sizes="(max-width: 1024px) 100vw, 500px"
-                  className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                  sizes="(max-width: 1024px) 100vw, 520px"
+                  className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
                   priority
                 />
               </div>
@@ -237,7 +237,7 @@ export default function HappyERPPage() {
               {stats.map((stat, idx) => (
                 <div
                   key={idx}
-                  className="p-5 rounded-card bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300"
+                  className="p-5 rounded-card bg-surface-card shadow-xs hover:shadow-md transition-all duration-300"
                 >
                   <p className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">
                     {stat.value}
@@ -257,7 +257,7 @@ export default function HappyERPPage() {
         {/* ---------------- SECTION 3: THE CHALLENGE & SOLUTION ---------------- */}
         <section className="mt-16 md:mt-24">
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="p-8 rounded-card bg-surface-subtle">
+            <div className="p-8 rounded-card bg-surface-card shadow-xs">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-600 mb-3">
                 <span className="w-2 h-2 rounded-circle bg-amber-500" />
                 The Core Challenge
@@ -270,7 +270,7 @@ export default function HappyERPPage() {
               </p>
             </div>
 
-            <div className="p-8 rounded-card bg-surface-subtle">
+            <div className="p-8 rounded-card bg-surface-card shadow-xs">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 mb-3">
                 <span className="w-2 h-2 rounded-circle bg-emerald-500" />
                 The Solution
@@ -295,7 +295,7 @@ export default function HappyERPPage() {
               My Engineering &amp; Design Ownership
             </h2>
             <p className="text-text-muted text-sm mt-2">
-              Leading the UI implementation and design system creation from Figma concept to production.
+              Leading frontend UI development and reusable table/modal components from design specs to production.
             </p>
           </div>
 
@@ -342,10 +342,10 @@ export default function HappyERPPage() {
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-card bg-surface-subtle hover:bg-surface-card hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+                  className="p-6 rounded-card bg-surface-card shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 rounded-icon bg-surface-card flex items-center justify-center text-primary mb-4 shadow-sm">
+                    <div className="w-10 h-10 rounded-icon bg-primary-subtle flex items-center justify-center text-primary mb-4">
                       <Icon className="text-lg" />
                     </div>
                     <h3 className="text-base font-bold text-text-primary">
@@ -384,9 +384,9 @@ export default function HappyERPPage() {
                 {/* Browser-style frame */}
                 <div className="flex items-center justify-between px-4 py-2.5 bg-surface-subtle text-[11px] text-text-muted">
                   <div className="flex gap-1.5">
-                    <span className="w-2 h-2 rounded-circle bg-border-strong" />
-                    <span className="w-2 h-2 rounded-circle bg-border-strong" />
-                    <span className="w-2 h-2 rounded-circle bg-border-strong" />
+                    <span className="w-2 h-2 rounded-circle bg-red-400/80" />
+                    <span className="w-2 h-2 rounded-circle bg-amber-400/80" />
+                    <span className="w-2 h-2 rounded-circle bg-emerald-400/80" />
                   </div>
                   <span className="font-mono text-[10px] text-text-caption">
                     module-0{screen.id}.screen
@@ -422,36 +422,36 @@ export default function HappyERPPage() {
 
         {/* ---------------- SECTION 7: RESULTS & IMPACT ---------------- */}
         <section className="mt-16 md:mt-24">
-          <div className="rounded-banner bg-slate-900 text-white p-8 sm:p-12 shadow-xl">
+          <div className="rounded-banner bg-brand-banner p-8 sm:p-12 shadow-xs">
             <div className="max-w-2xl mx-auto text-center mb-10">
-              <span className="text-xs font-semibold uppercase tracking-wider text-primary-light">
+              <span className="text-xs font-semibold uppercase tracking-wider text-primary">
                 Engineering Outcomes
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white mt-1">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-text-primary mt-1">
                 What Was Built &amp; Delivered
               </h2>
-              <p className="text-gray-400 text-sm mt-2">
+              <p className="text-text-body text-sm mt-2">
                 Replaced disconnected spreadsheets with a unified dashboard interface across wholesale and warehouse workflows.
               </p>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 text-center">
-              <div className="p-6 rounded-control bg-white/5">
-                <p className="text-3xl sm:text-4xl font-bold text-primary-light">Unified UI</p>
-                <p className="text-white font-semibold text-sm mt-2">Consolidated Entry Flows</p>
-                <p className="text-xs text-gray-400 mt-1">Moved spreadsheet workflows into structured forms</p>
+              <div className="p-6 rounded-control bg-surface-card shadow-xs">
+                <p className="text-xl font-bold text-primary">Unified Workflows</p>
+                <p className="text-text-primary font-semibold text-sm mt-2">Consolidated Entry Flows</p>
+                <p className="text-xs text-text-muted mt-1">Moved spreadsheet workflows into structured forms</p>
               </div>
 
-              <div className="p-6 rounded-control bg-white/5">
-                <p className="text-3xl sm:text-4xl font-bold text-primary-light">Data-Dense</p>
-                <p className="text-white font-semibold text-sm mt-2">Operator-First Tables</p>
-                <p className="text-xs text-gray-400 mt-1">Tabular numeric alignment, filters &amp; quick actions</p>
+              <div className="p-6 rounded-control bg-surface-card shadow-xs">
+                <p className="text-xl font-bold text-primary">Data-Dense Tables</p>
+                <p className="text-text-primary font-semibold text-sm mt-2">Operator-First Screening</p>
+                <p className="text-xs text-text-muted mt-1">Tabular alignment, cascading filters &amp; quick actions</p>
               </div>
 
-              <div className="p-6 rounded-control bg-white/5">
-                <p className="text-3xl sm:text-4xl font-bold text-primary-light">Reusable</p>
-                <p className="text-white font-semibold text-sm mt-2">Shared Component Library</p>
-                <p className="text-xs text-gray-400 mt-1">Consistent dialogs, status badges &amp; API states</p>
+              <div className="p-6 rounded-control bg-surface-card shadow-xs">
+                <p className="text-xl font-bold text-primary">Reusable UI</p>
+                <p className="text-text-primary font-semibold text-sm mt-2">Bootstrap 5 Component Set</p>
+                <p className="text-xs text-text-muted mt-1">Consistent dialogs, status badges &amp; API states</p>
               </div>
             </div>
           </div>
@@ -470,7 +470,7 @@ export default function HappyERPPage() {
             </div>
 
             <div className="space-y-4">
-              <div className="p-6 rounded-card bg-surface-subtle">
+              <div className="p-6 rounded-card bg-surface-card shadow-xs">
                 <h3 className="font-bold text-text-primary text-base flex items-center gap-2">
                   <LuCircleCheck className="text-primary text-lg" />
                   High-Density Information Architecture
@@ -480,7 +480,7 @@ export default function HappyERPPage() {
                 </p>
               </div>
 
-              <div className="p-6 rounded-card bg-surface-subtle">
+              <div className="p-6 rounded-card bg-surface-card shadow-xs">
                 <h3 className="font-bold text-text-primary text-base flex items-center gap-2">
                   <LuCircleCheck className="text-primary text-lg" />
                   Optimistic State &amp; Resilient State Management
