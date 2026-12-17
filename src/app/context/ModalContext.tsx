@@ -12,6 +12,8 @@ export type ModalId = "contact" | "chat" | "theme" | "mobile-menu";
 
 export interface ModalContextType {
   activeModal: ModalId | null;
+  spotlightOpen: boolean;
+  setSpotlightOpen: (open: boolean) => void;
   isModalOpen: (id: ModalId) => boolean;
   openModal: (id: ModalId) => void;
   closeModal: (id?: ModalId) => void;
@@ -25,6 +27,7 @@ const ModalContext = createContext<ModalContextType | undefined>(undefined);
  */
 export function ModalProvider({ children }: { children: ReactNode }) {
   const [activeModal, setActiveModal] = useState<ModalId | null>(null);
+  const [spotlightOpen, setSpotlightOpen] = useState(false);
 
   const isModalOpen = useCallback(
     (id: ModalId) => activeModal === id,
@@ -45,7 +48,15 @@ export function ModalProvider({ children }: { children: ReactNode }) {
 
   return (
     <ModalContext.Provider
-      value={{ activeModal, isModalOpen, openModal, closeModal, toggleModal }}
+      value={{
+        activeModal,
+        spotlightOpen,
+        setSpotlightOpen,
+        isModalOpen,
+        openModal,
+        closeModal,
+        toggleModal,
+      }}
     >
       {children}
     </ModalContext.Provider>

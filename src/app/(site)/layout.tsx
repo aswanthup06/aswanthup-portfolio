@@ -8,6 +8,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ChatWidget from "../components/ChatWidget";
+import ZenowaySpotlight from "../components/ZenowaySpotlight";
 import { ContactModalProvider } from "../context/ContactModalContext";
 import { ModalProvider } from "../context/ModalContext";
 import { ThemeProvider } from "../context/ThemeContext";
@@ -166,6 +167,7 @@ export default function RootLayout({
               </main>
 
               <Footer />
+              <ZenowaySpotlight />
               <ChatWidget />
             </ContactModalProvider>
           </ModalProvider>

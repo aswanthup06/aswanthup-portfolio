@@ -277,8 +277,9 @@ export default function ChatWidget() {
   const { radius } = useTheme();
   const isSmall = radius === "small";
   const { isOpen: isContactOpen, openModal: openContactModal } = useContactModal();
-  const { isModalOpen, openModal, closeModal } = useModal();
+  const { activeModal, spotlightOpen, isModalOpen, openModal, closeModal } = useModal();
   const isOpen = isModalOpen("chat");
+  const showLauncher = isOpen || !spotlightOpen || activeModal !== null;
   const prefersReducedMotion = useReducedMotion();
   const [promptIndex, setPromptIndex] = useState(0);
   const [messages, setMessages] = useState<ChatMessage[]>(INITIAL_MESSAGES);
@@ -732,70 +733,78 @@ export default function ChatWidget() {
       </AnimatePresence>
 
       {/* Floating Launcher */}
-      <motion.button
-        type="button"
-        onClick={handleLauncherClick}
-        whileHover={{ y: -2, scale: 1.02 }}
-        whileTap={{ scale: 0.96 }}
-        aria-label={isOpen ? "Close chat assistant" : "Open Aswanth's AI assistant"}
-        aria-expanded={isOpen}
-        className={`group pointer-events-auto glass-panel rounded-lg items-center text-left transition-all duration-200 hover:border-border-accent hover:shadow-primary-glow ${
-          isOpen
-            ? "hidden sm:flex h-11 w-11 justify-center border-border-accent"
-            : "flex py-1.5 pl-1.5 pr-3.5 gap-2.5 shadow-[0_12px_32px_-8px_rgba(0,0,0,0.4)]"
-        }`}
-      >
-        <AnimatePresence mode="wait" initial={false}>
-          {isOpen ? (
-            <motion.span
-              key="close"
-              initial={{ rotate: -90, opacity: 0 }}
-              animate={{ rotate: 0, opacity: 1 }}
-              exit={{ rotate: 90, opacity: 0 }}
-              transition={{ duration: 0.16 }}
-              className="flex items-center justify-center text-text-primary"
-            >
-              <X className="h-4.5 w-4.5" />
-            </motion.span>
-          ) : (
-            <motion.span
-              key="open"
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
-              transition={{ duration: 0.16 }}
-              className="flex items-center gap-2.5"
-            >
-              <AssistantAvatar showSparkBadge />
+      <AnimatePresence>
+        {showLauncher && (
+          <motion.button
+            type="button"
+            onClick={handleLauncherClick}
+            initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.92, y: 8 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.92, y: 8 }}
+            transition={{ duration: 0.22, ease: PREMIUM_EASE }}
+            whileHover={{ y: -2, scale: 1.02 }}
+            whileTap={{ scale: 0.96 }}
+            aria-label={isOpen ? "Close chat assistant" : "Open Aswanth's AI assistant"}
+            aria-expanded={isOpen}
+            className={`group pointer-events-auto glass-panel rounded-lg items-center text-left transition-all duration-200 hover:border-border-accent hover:shadow-primary-glow ${
+              isOpen
+                ? "hidden sm:flex h-11 w-11 justify-center border-border-accent"
+                : "flex py-1.5 pl-1.5 pr-3.5 gap-2.5 shadow-[0_12px_32px_-8px_rgba(0,0,0,0.4)]"
+            }`}
+          >
+            <AnimatePresence mode="wait" initial={false}>
+              {isOpen ? (
+                <motion.span
+                  key="close"
+                  initial={{ rotate: -90, opacity: 0 }}
+                  animate={{ rotate: 0, opacity: 1 }}
+                  exit={{ rotate: 90, opacity: 0 }}
+                  transition={{ duration: 0.16 }}
+                  className="flex items-center justify-center text-text-primary"
+                >
+                  <X className="h-4.5 w-4.5" />
+                </motion.span>
+              ) : (
+                <motion.span
+                  key="open"
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={{ duration: 0.16 }}
+                  className="flex items-center gap-2.5"
+                >
+                  <AssistantAvatar showSparkBadge />
 
-              <span className="flex flex-col min-w-[132px] sm:min-w-[144px]">
-                <span className="text-xs sm:text-sm font-semibold leading-tight text-text-primary flex items-center gap-1.5">
-                  <span>Aswanth.ai</span>
-                </span>
-                <span className="relative h-4 overflow-hidden text-xs leading-4 text-text-muted">
-                  <AnimatePresence mode="wait" initial={false}>
-                    <motion.span
-                      key={LAUNCHER_PROMPTS[promptIndex]}
-                      initial={prefersReducedMotion ? false : { opacity: 0, y: 6 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={prefersReducedMotion ? undefined : { opacity: 0, y: -6 }}
-                      transition={{ duration: 0.22, ease: PREMIUM_EASE }}
-                      className="block truncate"
-                    >
-                      {LAUNCHER_PROMPTS[promptIndex]}
-                    </motion.span>
-                  </AnimatePresence>
-                </span>
-              </span>
+                  <span className="flex flex-col min-w-[132px] sm:min-w-[144px]">
+                    <span className="text-xs sm:text-sm font-semibold leading-tight text-text-primary flex items-center gap-1.5">
+                      <span>Aswanth.ai</span>
+                    </span>
+                    <span className="relative h-4 overflow-hidden text-xs leading-4 text-text-muted">
+                      <AnimatePresence mode="wait" initial={false}>
+                        <motion.span
+                          key={LAUNCHER_PROMPTS[promptIndex]}
+                          initial={prefersReducedMotion ? false : { opacity: 0, y: 6 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={prefersReducedMotion ? undefined : { opacity: 0, y: -6 }}
+                          transition={{ duration: 0.22, ease: PREMIUM_EASE }}
+                          className="block truncate"
+                        >
+                          {LAUNCHER_PROMPTS[promptIndex]}
+                        </motion.span>
+                      </AnimatePresence>
+                    </span>
+                  </span>
 
-              <ArrowUpRight
-                aria-hidden="true"
-                className="h-3.5 w-3.5 shrink-0 text-text-muted transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-text-accent"
-              />
-            </motion.span>
-          )}
-        </AnimatePresence>
-      </motion.button>
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    className="h-3.5 w-3.5 shrink-0 text-text-muted transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-text-accent"
+                  />
+                </motion.span>
+              )}
+            </AnimatePresence>
+          </motion.button>
+        )}
+      </AnimatePresence>
     </div>
   );
 }
