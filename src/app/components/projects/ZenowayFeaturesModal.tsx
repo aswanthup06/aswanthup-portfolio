@@ -261,7 +261,7 @@ export default function ZenowayFeaturesModal() {
                       {activeGroup.items.map(({ title, desc, Icon }) => (
                         <div
                           key={title}
-                          className="rounded-card bg-surface-subtle p-4"
+                          className="rounded-control bg-surface-subtle p-4"
                         >
                           <div className="flex items-center gap-2.5">
                             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-icon bg-primary-subtle text-primary">

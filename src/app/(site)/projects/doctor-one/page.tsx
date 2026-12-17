@@ -10,11 +10,11 @@ import {
   LuActivity,
   LuCircleCheck,
   LuCode,
-  LuPlay,
   LuClock,
   LuUserCheck,
   LuLayers,
 } from "react-icons/lu";
+import { MdArrowForward } from "react-icons/md";
 import { createPageMetadata } from "../../../lib/siteMetadata";
 import NextProject from "../../../components/projects/NextProject";
 import ProjectHeroMeta from "../../../components/projects/ProjectHeroMeta";
@@ -30,17 +30,17 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function DoctorOneCaseStudy() {
   const projectMeta = [
-    { label: "Role", value: "UI Design & UI Development", icon: LuUserCheck },
-    { label: "Timeline", value: "3 Months (End-to-End)", icon: LuClock },
-    { label: "Core Stack", value: "Next.js · React · Tailwind · Figma", icon: LuCode },
-    { label: "Deliverables", value: "Web & 30+ Mobile Screens · Design System", icon: LuLayers },
+    { label: "Role", value: "UI Development & Design", icon: LuUserCheck },
+    { label: "Timeline", value: "3 Months", icon: LuClock },
+    { label: "Core Stack", value: "React · Tailwind CSS · Figma", icon: LuCode },
+    { label: "Deliverables", value: "Web Portal & 30+ Mobile Screens", icon: LuLayers },
   ];
 
   const stats = [
     { value: "30+", label: "Mobile Screens", detail: "Responsive patient & consultation flows" },
     { value: "4", label: "Core Care Flows", detail: "Telehealth, labs, pharmacy & hospitals" },
     { value: "24px", label: "Custom Icon System", detail: "Clinical SVG iconography built on 24px grid" },
-    { value: "Figma", label: "Token-Driven UI", detail: "Built in React, Next.js & Tailwind CSS" },
+    { value: "2", label: "Platform Surfaces", detail: "Patient web portal & mobile booking UI" },
   ];
 
   const pillars = [
@@ -128,12 +128,12 @@ export default function DoctorOneCaseStudy() {
                 <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-circle bg-primary-light opacity-75" />
                 <span className="relative inline-flex rounded-circle h-2 w-2 bg-primary" />
               </span>
-              Clinical Ecosystem · UI/UX Case Study
+              Clinical Ecosystem · UI Development
             </div>
 
             {/* Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-text-primary tracking-tight leading-[1.12]">
-              Doctor ONE
+              Doctor One
               <span className="text-primary">.</span>
             </h1>
 
@@ -151,11 +151,11 @@ export default function DoctorOneCaseStudy() {
             {/* CTAs */}
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
-                href="#walkthrough"
+                href="#challenge"
                 className="btn-primary inline-flex h-10 items-center justify-center gap-2 rounded-pill px-6 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
               >
-                <LuPlay className="text-xs" />
-                Explore Platform Flow
+                Read Case Study
+                <MdArrowForward aria-hidden="true" className="rotate-90 text-base" />
               </a>
 
               <ContactModalButton
@@ -173,14 +173,17 @@ export default function DoctorOneCaseStudy() {
               {/* Subtle ambient lighting */}
               <div className="absolute -inset-3 bg-primary/10 rounded-banner blur-xl -z-10 pointer-events-none" />
 
-              <div className="rounded-banner bg-surface-card shadow-[0_20px_50px_rgba(37,99,235,0.08)] overflow-hidden">
+              <div className="rounded-banner bg-surface-card shadow-2xl overflow-hidden">
                 {/* Modern Browser Chrome Header */}
-                <div className="px-4 py-3 bg-surface-subtle flex items-center justify-between text-xs text-text-muted">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2.5 h-2.5 rounded-circle bg-primary" />
-                    <span className="font-medium text-text-primary">Doctor One · UI Preview</span>
+                <div className="flex items-center gap-2 px-4 py-3 bg-surface-subtle">
+                  <div className="flex gap-1.5">
+                    <span className="w-2.5 h-2.5 rounded-circle bg-red-400/80" />
+                    <span className="w-2.5 h-2.5 rounded-circle bg-amber-400/80" />
+                    <span className="w-2.5 h-2.5 rounded-circle bg-emerald-400/80" />
                   </div>
-                  <span className="text-[11px] text-primary font-medium">UI Case Study</span>
+                  <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 px-3 py-0.5 rounded-tag">
+                    Doctor One · Platform Demo
+                  </div>
                 </div>
 
                 {/* Autoplaying Live Platform Video */}
@@ -192,8 +195,8 @@ export default function DoctorOneCaseStudy() {
                     loop
                     playsInline
                     preload="metadata"
-                    poster="/images/projects/doctor-one/dr1banner.webp"
-                    aria-label="Doctor ONE interactive clinical platform demonstration"
+                    poster="/images/projects/doctor-one/dr1.webp"
+                    aria-label="Doctor One interactive clinical platform demonstration"
                   >
                     <source src="/videos/doctor-one/dr1.mp4" type="video/mp4" />
                   </video>
@@ -201,8 +204,8 @@ export default function DoctorOneCaseStudy() {
                   {/* Fallback Image for Reduced Motion */}
                   <div className="hidden motion-reduce:block relative w-full h-full">
                     <Image
-                      src="/images/projects/doctor-one/dr1banner.webp"
-                      alt="Doctor ONE Clinical Platform Interface"
+                      src="/images/projects/doctor-one/dr1.webp"
+                      alt="Doctor One Clinical Platform Interface"
                       fill
                       unoptimized
                       priority
@@ -213,8 +216,8 @@ export default function DoctorOneCaseStudy() {
               </div>
 
               <div className="mt-3 px-1 flex items-center justify-between text-xs text-text-muted">
-                <span>Phase 1 live interactive clinical suite</span>
-                <span className="text-primary font-medium">React · Next.js · Tailwind</span>
+                <span>Interactive clinical platform walkthrough</span>
+                <span className="text-primary font-medium">React · Tailwind CSS</span>
               </div>
             </div>
           </div>
@@ -225,7 +228,7 @@ export default function DoctorOneCaseStudy() {
           {stats.map((stat, idx) => (
             <div
               key={idx}
-              className="rounded-card bg-surface-card p-5 sm:p-6 shadow-xs text-center transition-colors"
+              className="rounded-control bg-surface-card p-5 sm:p-6 shadow-xs text-center transition-colors"
             >
               <p className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">
                 {stat.value}
@@ -241,7 +244,7 @@ export default function DoctorOneCaseStudy() {
         </section>
 
         {/* ---------------- SECTION 3: THE CHALLENGE ---------------- */}
-        <section className="mt-16 md:mt-24">
+        <section id="challenge" className="mt-16 md:mt-24 scroll-mt-28">
           <div className="max-w-2xl mb-12">
             <p className="text-xs font-semibold tracking-widest uppercase text-primary mb-2">
               THE CHALLENGE
@@ -258,15 +261,17 @@ export default function DoctorOneCaseStudy() {
             {problems.map((p) => (
               <div
                 key={p.number}
-                className="rounded-card bg-surface-subtle p-6"
+                className="rounded-card bg-surface-card p-6 shadow-xs"
               >
-                <span className="font-mono text-xs font-bold text-primary">
-                  {p.number}
-                </span>
-                <h3 className="text-base font-semibold text-text-primary mt-2">
-                  {p.title}
-                </h3>
-                <p className="text-xs sm:text-sm text-text-muted mt-2 leading-relaxed">
+                <div className="flex items-center gap-2.5">
+                  <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-icon bg-primary-subtle font-mono text-xs font-bold text-primary">
+                    {p.number}
+                  </span>
+                  <h3 className="text-base font-semibold text-text-primary">
+                    {p.title}
+                  </h3>
+                </div>
+                <p className="text-xs sm:text-sm text-text-muted mt-3 leading-relaxed">
                   {p.desc}
                 </p>
               </div>
@@ -326,67 +331,40 @@ export default function DoctorOneCaseStudy() {
               High-Fidelity Interface Engineering.
             </h2>
             <p className="mt-3 text-sm sm:text-base text-text-body leading-relaxed">
-              Explore the core interfaces engineered to handle appointment booking, clinical telemetry, and pharmacy logistics.
+              Core screens built for Doctor One—from the web discovery portal to mobile pharmacy flows and custom clinical icons.
             </p>
           </div>
 
           {/* Walkthrough 1: Unified Clinical Platform Overview */}
-          <div className="rounded-card bg-surface-card overflow-hidden shadow-xs mb-10">
-            <div className="p-6 md:p-8 bg-surface-subtle">
-              <span className="text-xs font-semibold text-primary uppercase tracking-wider">
-                Module 01 · Patient Discovery &amp; Overview
-              </span>
-              <h3 className="text-xl sm:text-2xl font-bold text-text-primary mt-1">
-                Unified Telemedicine &amp; Specialty Care Portal
-              </h3>
-              <p className="text-xs sm:text-sm text-text-body mt-2 max-w-2xl leading-relaxed">
-                The primary landing interface introduces instant physician discovery by specialization, immediate emergency contact hotlines, and quick-action access to prescription refills.
-              </p>
-            </div>
-
-            <div className="relative aspect-[16/9] w-full bg-slate-100">
-              <Image
-                src="/images/projects/doctor-one/dr1banner.webp"
-                alt="Doctor ONE Telehealth Discovery Platform"
-                fill
-                loading="eager"
-                unoptimized
-                sizes="(max-width: 1280px) 100vw, 1216px"
-                className="object-cover"
-              />
-            </div>
-          </div>
-
-          {/* Walkthrough 2: Clinical Dashboard & Doctor Consultations */}
-          <div className="grid lg:grid-cols-12 gap-8 items-center rounded-card bg-surface-card p-6 md:p-8 shadow-xs mb-10">
-            <div className="lg:col-span-6 relative aspect-[4/3] rounded-control overflow-hidden bg-slate-100">
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12">
+            <div className="lg:col-span-5 relative aspect-[4/3] rounded-card overflow-hidden bg-surface-muted shadow-md">
               <Image
                 src="/images/projects/doctor-one/dr1.webp"
-                alt="Doctor ONE Consultation Scheduling & Dashboard"
+                alt="Doctor One Wellness Wise discovery portal showing Find Doctor, Hospital, Labs, and Pharmacy actions"
                 fill
                 loading="eager"
                 unoptimized
-                sizes="(max-width: 1024px) 100vw, 560px"
+                sizes="(max-width: 1024px) 100vw, 480px"
                 className="object-cover"
               />
             </div>
 
-            <div className="lg:col-span-6 flex flex-col justify-center">
+            <div className="lg:col-span-7 flex flex-col justify-center">
               <span className="text-xs font-semibold text-primary uppercase tracking-wider">
-                Module 02 · Clinical Consultation Suite
+                Module 01 · Patient Discovery &amp; Care Portal
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-text-primary mt-1">
-                Frictionless Slot Reservation &amp; Doctor Vetting
+                Direct Entry to Doctors, Hospitals, Labs &amp; Pharmacy
               </h3>
-              <p className="text-xs sm:text-sm text-text-body mt-3 leading-relaxed">
-                Rather than multi-page redirects, patients select real-time availability slots directly on the physician card, alongside doctor credential details, patient review sections, and consultation link views.
+              <p className="text-xs sm:text-sm text-text-body mt-3 leading-relaxed max-w-xl">
+                The web landing interface organizes patient actions cleanly at the top—instant physician search, hospital finder, diagnostic lab booking, medicine at home, and medical specialties without multi-step friction.
               </p>
 
               <div className="space-y-2.5 mt-6">
                 {[
-                  "Time-slot availability cards without multi-page redirects",
-                  "Medical council accreditation credentials display UI",
-                  "Appointment confirmation & reminder schedule states",
+                  "Quick-action pills for Find Doctor, Hospital, Labs & Pharmacy",
+                  "Service cards for Home Care, Second Opinion & Medicine Delivery",
+                  "Structured Specialties browse layout built in React & Tailwind CSS",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-2.5 text-xs sm:text-sm text-text-secondary">
                     <LuCircleCheck className="text-primary shrink-0" />
@@ -397,24 +375,24 @@ export default function DoctorOneCaseStudy() {
             </div>
           </div>
 
-          {/* Walkthrough 3: Digital Pharmacy & Laboratory Testing */}
-          <div className="grid lg:grid-cols-12 gap-8 items-center rounded-card bg-surface-card p-6 md:p-8 shadow-xs">
-            <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col justify-center">
+          {/* Walkthrough 2: Mobile Pharmacy UI & Custom Icon System */}
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="lg:col-span-7 order-2 lg:order-1 flex flex-col justify-center">
               <span className="text-xs font-semibold text-primary uppercase tracking-wider">
-                Module 03 · Pharmacy &amp; Diagnostic Labs
+                Module 02 · Mobile Pharmacy &amp; Icon System
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-text-primary mt-1">
-                E-Prescription Uploads &amp; Lab Sample Logistics
+                E-Prescription Uploads &amp; Custom Clinical Icons
               </h3>
-              <p className="text-xs sm:text-sm text-text-body mt-3 leading-relaxed">
-                Streamlined diagnostic lab booking with home sample collection tracking, paired with digital prescription fulfillment. Built with custom iconography and high-clarity medication carts.
+              <p className="text-xs sm:text-sm text-text-body mt-3 leading-relaxed max-w-xl">
+                Responsive pharmacy shopping and prescription upload flows paired with a custom healthcare SVG icon system designed on a unified token palette.
               </p>
 
               <div className="space-y-2.5 mt-6">
                 {[
-                  "Prescription image upload & review status UI",
-                  "Recurring medication refill order interface",
-                  "Digital lab report download & summary view",
+                  "1-tap Upload Prescription banner & Pharmacy Cart quick access",
+                  "Category grid for Personal Hygiene, Skin Care & Baby Care",
+                  "Custom 24px clinical icon language across mobile navigation",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-2.5 text-xs sm:text-sm text-text-secondary">
                     <LuCircleCheck className="text-primary shrink-0" />
@@ -424,16 +402,18 @@ export default function DoctorOneCaseStudy() {
               </div>
             </div>
 
-            <div className="lg:col-span-6 order-1 lg:order-2 relative aspect-[4/3] rounded-control overflow-hidden bg-slate-100">
-              <Image
-                src="/images/projects/icon/Pharmacy.webp"
-                alt="Doctor ONE Digital Pharmacy Module"
-                fill
-                loading="eager"
-                unoptimized
-                sizes="(max-width: 1024px) 100vw, 560px"
-                className="object-cover"
-              />
+            <div className="lg:col-span-5 order-1 lg:order-2 flex justify-center lg:justify-end">
+              <div className="relative aspect-square w-full max-w-[380px] rounded-card overflow-hidden bg-surface-muted shadow-md">
+                <Image
+                  src="/images/projects/icon/Pharmacy.webp"
+                  alt="Doctor One Mobile Pharmacy UI and custom healthcare icon system"
+                  fill
+                  loading="eager"
+                  unoptimized
+                  sizes="(max-width: 1024px) 100vw, 380px"
+                  className="object-cover"
+                />
+              </div>
             </div>
           </div>
         </section>
@@ -475,8 +455,8 @@ export default function DoctorOneCaseStudy() {
         </section>
 
         {/* ---------------- SECTION 7: TECH STACK BADGES ---------------- */}
-        <section className="mt-16 md:mt-24 rounded-card bg-surface-subtle p-6 sm:p-8">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6">
+        <section className="mt-16 md:mt-24 rounded-card bg-surface-card p-6 sm:p-8 shadow-xs">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-primary">
                 ENGINEERING SPECIFICATION
@@ -486,26 +466,24 @@ export default function DoctorOneCaseStudy() {
               </h3>
             </div>
             <span className="text-xs text-text-muted">
-              Built with Next.js, React, Tailwind CSS &amp; Figma
+              Built with React, Tailwind CSS &amp; Figma
             </span>
           </div>
 
-          <div className="flex flex-wrap gap-2.5 mt-6">
+          <div className="flex flex-wrap gap-2.5 mt-5">
             {[
-              "React 18",
-              "Next.js App Router",
-              "TypeScript",
+              "React",
               "Tailwind CSS",
-              "Figma Tokens",
-              "Custom Icon System",
+              "Figma Dev Mode",
+              "Custom SVG Icon System",
+              "Reusable UI Components",
               "Optimistic UI State",
-              "Video Telemetry",
-              "Responsive Layouts",
-              "WCAG AA Accessible",
+              "Responsive Grid Layouts",
+              "Accessible Semantics",
             ].map((tech) => (
               <span
                 key={tech}
-                className="px-3.5 py-1.5 rounded-tag bg-surface-card text-xs font-medium text-text-secondary shadow-2xs"
+                className="px-3.5 py-1.5 rounded-tag bg-surface-subtle text-xs font-medium text-text-secondary"
               >
                 {tech}
               </span>

@@ -4,8 +4,7 @@ import React, { ReactNode } from "react";
 import Image from "next/image";
 import { motion, type Variants } from "framer-motion";
 import { MdOutlineArrowOutward, MdArrowForward } from "react-icons/md";
-import { IoLogoReact } from "react-icons/io5";
-import { SiFigma } from "react-icons/si";
+import { SiFigma, SiNextdotjs } from "react-icons/si";
 import { PREMIUM_EASE } from "../../lib/animations";
 import { FEATURED, LIVE_SITES, DESIGN_WORK } from "../../data/projects";
 import { useContactModal } from "../../context/ContactModalContext";
@@ -165,7 +164,7 @@ function ShotStack() {
         duration={6}
         delay={1.1}
       >
-        <IoLogoReact className="text-sky-500" /> Shipped in React
+        <SiNextdotjs className="text-text-primary" /> Next.js &amp; React
       </Sticker>
 
       <Sticker
@@ -174,8 +173,8 @@ function ShotStack() {
         duration={5.5}
         delay={1.3}
       >
-        <span className="h-1.5 w-1.5 rounded-circle bg-primary" />
-        {FEATURED.length} case studies
+        <span className="h-1.5 w-1.5 rounded-circle bg-emerald-500" />
+        {FEATURED.length + LIVE_SITES.length + DESIGN_WORK.length} shipped projects
       </Sticker>
     </div>
   );

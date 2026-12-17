@@ -416,7 +416,7 @@ export default function ZenowayCaseStudy() {
                   JobsClient.tsx
                 </span>
               </div>
-              <h4 className="text-sm font-medium text-text-primary">1. Discover</h4>
+              <h4 className="text-sm font-medium text-text-primary">Discover</h4>
               <p className="text-xs text-text-body leading-relaxed">
                 Dual-pane workbench with sticky facet sidebar, combobox autocomplete, and Indian alias resolution.
               </p>
@@ -432,7 +432,7 @@ export default function ZenowayCaseStudy() {
                   Modal.tsx
                 </span>
               </div>
-              <h4 className="text-sm font-medium text-text-primary">2. Inspect</h4>
+              <h4 className="text-sm font-medium text-text-primary">Inspect</h4>
               <p className="text-xs text-text-body leading-relaxed">
                 In-feed quick preview modal without page navigation, displaying compensation and regional residency requirements.
               </p>
@@ -448,7 +448,7 @@ export default function ZenowayCaseStudy() {
                   JobDetailsClient.tsx
                 </span>
               </div>
-              <h4 className="text-sm font-medium text-text-primary">3. Apply</h4>
+              <h4 className="text-sm font-medium text-text-primary">Apply</h4>
               <p className="text-xs text-text-body leading-relaxed">
                 Frictionless 1-click HR email clipboard copy with tactile confirmation toast (eliminating disruptive mailto: popups).
               </p>
@@ -464,7 +464,7 @@ export default function ZenowayCaseStudy() {
                   JobFormWizard.tsx
                 </span>
               </div>
-              <h4 className="text-sm font-medium text-text-primary">4. Publish</h4>
+              <h4 className="text-sm font-medium text-text-primary">Publish</h4>
               <p className="text-xs text-text-body leading-relaxed">
                 4-step progressive disclosure wizard with Gemini AI raw text importer and keyboard-driven navigation (1–4, arrows).
               </p>
@@ -480,7 +480,7 @@ export default function ZenowayCaseStudy() {
                   JobPosterCreator.tsx
                 </span>
               </div>
-              <h4 className="text-sm font-medium text-text-primary">5. Amplify</h4>
+              <h4 className="text-sm font-medium text-text-primary">Amplify</h4>
               <p className="text-xs text-text-body leading-relaxed">
                 In-browser canvas graphics studio rendering 2160×2700px high-resolution social posters with dynamic vector QR codes.
               </p>
@@ -939,12 +939,12 @@ export default function ZenowayCaseStudy() {
             {/* Right: Compact Exported Outputs + Capabilities */}
             <div className="lg:col-span-5 space-y-4">
               <div className="grid grid-cols-2 gap-4">
-                <figure className="rounded-card bg-surface-card p-2.5 shadow-xs space-y-2">
+                <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
                   <a
                     href="/images/projects/zenoway/poster-bold.webp"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-control overflow-hidden bg-slate-900/5"
+                    className="block group cursor-zoom-in relative aspect-[4/5] w-full overflow-hidden bg-slate-900/5"
                     title="Click to view full poster"
                   >
                     <Image
@@ -952,22 +952,22 @@ export default function ZenowayCaseStudy() {
                       alt="Real exported Zenoway Bold Template Job Poster with dynamic QR code"
                       fill
                       sizes="(max-width: 1024px) 50vw, 240px"
-                      className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                      className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                       loading="eager"
                       unoptimized
                     />
                   </a>
-                  <figcaption className="px-1 text-[11px] font-medium text-text-primary truncate">
+                  <figcaption className="px-3.5 py-2.5 bg-surface-subtle text-[11px] font-medium text-text-primary truncate">
                     Bold Hiring Template
                   </figcaption>
                 </figure>
 
-                <figure className="rounded-card bg-surface-card p-2.5 shadow-xs space-y-2">
+                <figure className="rounded-card bg-surface-card overflow-hidden shadow-xs hover:shadow-md transition-shadow">
                   <a
                     href="/images/projects/zenoway/poster-portrait.webp"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block group cursor-zoom-in relative aspect-[4/5] w-full rounded-control overflow-hidden bg-slate-900/5"
+                    className="block group cursor-zoom-in relative aspect-[4/5] w-full overflow-hidden bg-slate-900/5"
                     title="Click to view full poster"
                   >
                     <Image
@@ -975,12 +975,12 @@ export default function ZenowayCaseStudy() {
                       alt="Real exported Zenoway Portrait Template Job Poster with cutout photography"
                       fill
                       sizes="(max-width: 1024px) 50vw, 240px"
-                      className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                      className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                       loading="eager"
                       unoptimized
                     />
                   </a>
-                  <figcaption className="px-1 text-[11px] font-medium text-text-primary truncate">
+                  <figcaption className="px-3.5 py-2.5 bg-surface-subtle text-[11px] font-medium text-text-primary truncate">
                     Editorial Portrait
                   </figcaption>
                 </figure>

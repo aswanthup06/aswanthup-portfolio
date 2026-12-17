@@ -56,7 +56,7 @@ export default function AboutBeyondCode() {
           {EARLY_AWARDS.map((award) => (
             <div
               key={award.title}
-              className="rounded-card bg-surface-card p-4 shadow-2xs"
+              className="rounded-control bg-surface-card p-4 shadow-2xs"
             >
               <p className="text-sm font-bold text-text-primary">
                 {award.title}

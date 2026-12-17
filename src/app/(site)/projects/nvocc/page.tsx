@@ -397,9 +397,9 @@ export default function NvoccPage() {
                       {mod.screens.map((scr, sIdx) => (
                         <div
                           key={sIdx}
-                          className="group rounded-card bg-surface-card p-2.5 shadow-sm hover:shadow-lg transition-all duration-300"
+                          className="group rounded-card overflow-hidden bg-surface-card shadow-xs hover:shadow-lg transition-all duration-300"
                         >
-                          <div className="relative aspect-[16/10] w-full rounded-control overflow-hidden bg-surface-muted">
+                          <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
                             <Image
                               src={scr.src}
                               alt={scr.alt}
@@ -409,7 +409,7 @@ export default function NvoccPage() {
                               className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
                             />
                           </div>
-                          <p className="text-xs font-semibold text-text-primary mt-2.5 px-1 truncate">
+                          <p className="px-3.5 py-2.5 bg-surface-subtle text-xs font-semibold text-text-primary truncate">
                             {scr.caption}
                           </p>
                         </div>
@@ -488,19 +488,19 @@ export default function NvoccPage() {
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 text-center">
-              <div className="p-6 rounded-card bg-white/5">
+              <div className="p-6 rounded-control bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">3 Modules</p>
                 <p className="text-white font-semibold text-sm mt-2">End-to-End Logistics UI</p>
                 <p className="text-xs text-gray-400 mt-1">Export, Import &amp; Maintenance dashboards</p>
               </div>
 
-              <div className="p-6 rounded-card bg-white/5">
+              <div className="p-6 rounded-control bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Figma → UI</p>
                 <p className="text-white font-semibold text-sm mt-2">Design-Consistent Code</p>
                 <p className="text-xs text-gray-400 mt-1">Built from Figma specs with Tailwind CSS</p>
               </div>
 
-              <div className="p-6 rounded-card bg-white/5">
+              <div className="p-6 rounded-control bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Grid &amp; Flex</p>
                 <p className="text-white font-semibold text-sm mt-2">Data-Dense Layouts</p>
                 <p className="text-xs text-gray-400 mt-1">Structured tables across desktop and tablet screens</p>

@@ -147,7 +147,7 @@ export default function ProjectShowcase({
                 {specs.map(({ label, value, icon: Icon }) => (
                   <div
                     key={label}
-                    className="rounded-card bg-surface-card p-3 sm:p-3.5 shadow-xs min-w-0"
+                    className="rounded-control bg-surface-card p-3 sm:p-3.5 shadow-xs min-w-0"
                   >
                     {Icon && <Icon className="text-primary text-base mb-1.5" />}
                     <p className="text-[11px] text-text-muted uppercase tracking-wider font-medium truncate">

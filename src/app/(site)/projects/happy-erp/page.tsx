@@ -379,37 +379,35 @@ export default function HappyERPPage() {
             {screens.map((screen) => (
               <div
                 key={screen.id}
-                className="group rounded-card bg-surface-card p-4 shadow-sm hover:shadow-xl transition-all duration-300"
+                className="group rounded-card overflow-hidden bg-surface-card shadow-xs hover:shadow-xl transition-all duration-300"
               >
                 {/* Browser-style frame */}
-                <div className="rounded-control overflow-hidden bg-surface-subtle">
-                  <div className="flex items-center justify-between px-3 py-2 bg-surface-subtle text-[11px] text-text-muted">
-                    <div className="flex gap-1.5">
-                      <span className="w-2 h-2 rounded-circle bg-border-strong" />
-                      <span className="w-2 h-2 rounded-circle bg-border-strong" />
-                      <span className="w-2 h-2 rounded-circle bg-border-strong" />
-                    </div>
-                    <span className="font-mono text-[10px] text-text-caption">
-                      module-0{screen.id}.screen
-                    </span>
-                    <span className="px-2 py-0.5 rounded-tag text-[10px] font-semibold bg-primary/10 text-primary">
-                      {screen.tag}
-                    </span>
+                <div className="flex items-center justify-between px-4 py-2.5 bg-surface-subtle text-[11px] text-text-muted">
+                  <div className="flex gap-1.5">
+                    <span className="w-2 h-2 rounded-circle bg-border-strong" />
+                    <span className="w-2 h-2 rounded-circle bg-border-strong" />
+                    <span className="w-2 h-2 rounded-circle bg-border-strong" />
                   </div>
-
-                  <div className="relative aspect-[16/10] w-full bg-surface-muted overflow-hidden">
-                    <Image
-                      src={screen.image}
-                      alt={screen.alt}
-                      fill
-                      loading="eager"
-                      sizes="(max-width: 768px) 100vw, 600px"
-                      className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
-                    />
-                  </div>
+                  <span className="font-mono text-[10px] text-text-caption">
+                    module-0{screen.id}.screen
+                  </span>
+                  <span className="px-2 py-0.5 rounded-tag text-[10px] font-semibold bg-primary/10 text-primary">
+                    {screen.tag}
+                  </span>
                 </div>
 
-                <div className="pt-4 px-1">
+                <div className="relative aspect-[16/10] w-full bg-surface-muted overflow-hidden">
+                  <Image
+                    src={screen.image}
+                    alt={screen.alt}
+                    fill
+                    loading="eager"
+                    sizes="(max-width: 768px) 100vw, 600px"
+                    className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                  />
+                </div>
+
+                <div className="p-5">
                   <h3 className="text-base font-bold text-text-primary group-hover:text-primary transition-colors">
                     {screen.title}
                   </h3>
@@ -438,19 +436,19 @@ export default function HappyERPPage() {
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 text-center">
-              <div className="p-6 rounded-card bg-white/5">
+              <div className="p-6 rounded-control bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Unified UI</p>
                 <p className="text-white font-semibold text-sm mt-2">Consolidated Entry Flows</p>
                 <p className="text-xs text-gray-400 mt-1">Moved spreadsheet workflows into structured forms</p>
               </div>
 
-              <div className="p-6 rounded-card bg-white/5">
+              <div className="p-6 rounded-control bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Data-Dense</p>
                 <p className="text-white font-semibold text-sm mt-2">Operator-First Tables</p>
                 <p className="text-xs text-gray-400 mt-1">Tabular numeric alignment, filters &amp; quick actions</p>
               </div>
 
-              <div className="p-6 rounded-card bg-white/5">
+              <div className="p-6 rounded-control bg-white/5">
                 <p className="text-3xl sm:text-4xl font-bold text-primary-light">Reusable</p>
                 <p className="text-white font-semibold text-sm mt-2">Shared Component Library</p>
                 <p className="text-xs text-gray-400 mt-1">Consistent dialogs, status badges &amp; API states</p>
