@@ -31,7 +31,7 @@ export const metadata: Metadata = createPageMetadata({
 export default function HappyERPPage() {
   const projectMeta = [
     { label: "Timeline", value: "3 Months", icon: LuClock },
-    { label: "Role", value: "UI Development", icon: LuUserCheck },
+    { label: "Role", value: "UI Design & Development", icon: LuUserCheck },
     { label: "Tech Stack", value: "React · Bootstrap 5", icon: LuCode },
     { label: "Deliverables", value: "4 Core ERP Screens", icon: LuLayers },
   ];

@@ -115,7 +115,7 @@ export default function Footer() {
                       </h4>
 
                       <p className="text-sm text-text-muted">
-                        UI Developer &middot; React &amp; Next.js
+                        UI/UX Designer &middot; UI Developer
                       </p>
                     </div>
                   </motion.div>
@@ -124,8 +124,8 @@ export default function Footer() {
                     variants={itemVariants}
                     className="text-sm leading-relaxed text-text-body mt-6"
                   >
-                    Building fast, accessible interfaces, component systems, and
-                    production web apps in React, Next.js, TypeScript, and
+                    Designing intuitive SaaS workflows and component systems in
+                    Figma, and building them in React, Next.js, TypeScript, and
                     Tailwind CSS.
                   </motion.p>
                 </motion.div>
@@ -305,7 +305,7 @@ export default function Footer() {
 
                 <div className="flex items-center gap-5 text-sm text-text-muted">
                   <span className="text-xs text-text-caption hidden sm:inline">
-                    Built with Next.js, TypeScript &amp; Tailwind CSS
+                    Designed &amp; Built with Next.js &amp; Tailwind CSS
                   </span>
                   <button
                     type="button"

@@ -33,7 +33,7 @@ export default function ContactSection() {
             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
               <div className="max-w-xl">
                 <p className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider">
-                  Open to UI Developer Roles
+                  Open to UI/UX &amp; UI Dev Roles
                 </p>
 
                 <h2
@@ -47,9 +47,9 @@ export default function ContactSection() {
                 </h2>
 
                 <p className="mt-3 text-sm md:text-base leading-relaxed text-text-body">
-                  Available for full-time UI Developer roles (remote or on-site
-                  across India) with product teams looking for someone who owns
-                  both Figma and React.
+                  Available for full-time UI/UX Designer and UI Developer roles
+                  (remote or on-site across India) with product teams looking
+                  for someone who owns both Figma and React.
                 </p>
               </div>
 

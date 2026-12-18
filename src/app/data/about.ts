@@ -75,14 +75,14 @@ export const CHAPTERS: Chapter[] = [
   {
     period: "Jun 2023 – Jul 2026",
     kind: "work",
-    title: "UI Developer",
+    title: "UI/UX Designer & UI Developer",
     org: "Chaavie Solutions",
     place: "Kozhikode, Kerala",
-    text: "Worked across UI/UX design, UI development, and design systems.",
+    text: "Worked across UI/UX design, design systems, and frontend UI development.",
     points: [
-      "Built responsive UI and admin dashboards for healthcare and enterprise products",
-      "Mentored junior developers",
-      "Built dashboards, SaaS platforms and reusable component systems for web and mobile",
+      "Designed user flows, wireframes, and Figma component systems for healthcare and B2B SaaS products",
+      "Built responsive admin dashboards and reusable UI libraries in React, Next.js, and Tailwind CSS",
+      "Mentored junior developers on component architecture and Figma-to-code handoff",
     ],
     tags: [
       "JavaScript (ES6+)",
@@ -162,10 +162,10 @@ export const TOOLKIT_GROUPS: ToolkitGroup[] = [
   },
   {
     kicker: "Visual & Systems",
-    title: "Design & Systems",
-    desc: "Translating concepts into design tokens, accessible components, and polished prototypes.",
+    title: "UX & Design Systems",
+    desc: "Translating user flows and product requirements into Figma design systems, tokens, and accessible prototypes.",
     items: [
-      { name: "Figma", role: "Dev Mode & Auto Layout", Icon: SiFigma },
+      { name: "Figma", role: "UX Flows, Auto Layout & Dev Mode", Icon: SiFigma },
       {
         name: "Design Tokens",
         role: "Spacing, Color & Typography",

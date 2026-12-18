@@ -8,7 +8,7 @@ export const DEFAULT_OG_IMAGE = {
   secureUrl: OG_IMAGE_URL,
   width: 1200,
   height: 630,
-  alt: "Aswanth UP — UI Developer · React, Next.js & TypeScript",
+  alt: "Aswanth UP — UI/UX Designer & UI Developer",
   type: "image/jpeg",
 };
 

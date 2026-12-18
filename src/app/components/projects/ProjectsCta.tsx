@@ -46,8 +46,8 @@ export default function ProjectsCta() {
           </span>
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-text-body md:text-base">
-          Open for full-time UI development, design system implementation,
-          and product UI roles across India or remote.
+          Open for full-time UI/UX design, design systems, and UI development
+          roles across India or remote.
         </p>
       </div>
 

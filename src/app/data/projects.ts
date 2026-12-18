@@ -10,9 +10,9 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://www.zenoway.online/",
     kind: "case-study",
     featured: true,
-    role: "Creator · UI & Full-Stack Developer",
+    role: "Creator · UX/UI Design & Full-Stack",
     summary:
-      "A zero-friction job platform built end-to-end—covering a Tailwind v4 design system, dual-pane job workbench, Supabase backend, and Gemini AI tools.",
+      "A zero-friction recruitment platform designed and built end-to-end—solving applicant flow friction with a Tailwind v4 design system, dual-pane job workbench, Supabase backend, and Gemini AI tools.",
     description:
       "A live career portal built for fast, direct-to-HR job discovery—removing multi-step application forms with 1-click HR email copy, a dual-pane desktop workbench, admin dashboard, and Gemini AI tools on Next.js and Supabase.",
     category: ["Web Application", "UI Development", "Full-Stack"],
@@ -25,7 +25,7 @@ export const PROJECTS: Project[] = [
     slug: "/projects/happy-erp",
     kind: "case-study",
     featured: true,
-    role: "UI Development",
+    role: "UI Design & UI Development",
     summary:
       "An ERP platform for toy businesses covering inventory, orders and billing in one place.",
     description:
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
     slug: "/projects/doctor-one",
     kind: "case-study",
     featured: true,
-    role: "UI Development",
+    role: "UI Design & UI Development",
     summary:
       "A healthcare-focused digital platform simplifying patient interactions, appointments, and medical record accessibility.",
     description:

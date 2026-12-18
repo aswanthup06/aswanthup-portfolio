@@ -4,7 +4,7 @@ import { createPageMetadata } from "../../lib/siteMetadata";
 export const metadata: Metadata = createPageMetadata({
   title: "About",
   description:
-    "Learn more about Aswanth UP — UI Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and production web interfaces.",
+    "Learn more about Aswanth UP — UI/UX Designer & UI Developer specializing in UX workflows, Figma design systems, React, Next.js, TypeScript, and Tailwind CSS.",
   path: "/about",
 });
 

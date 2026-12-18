@@ -34,7 +34,7 @@ export default function AboutSection() {
           </p>
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl text-text-primary font-semibold tracking-tight leading-tight mt-2">
-            Clean UI,{" "}
+            Design Systems,{" "}
             <span className="text-text-muted font-medium">
               Built for Real Users
             </span>
@@ -96,13 +96,13 @@ export default function AboutSection() {
             </h3>
 
             <p className="text-primary text-sm font-medium mb-4">
-              UI Developer · React &amp; Next.js
+              UI/UX Designer &amp; UI Developer
             </p>
 
             <p className="text-text-body text-sm leading-relaxed">
-              UI Developer with 3+ years of experience shipping production web
-              apps, dashboards, and component libraries with JavaScript (ES6+),
-              TypeScript, React, Next.js, Tailwind CSS, and Figma Dev Mode.
+              3+ years designing user flows and Figma component systems, and
+              shipping production web apps in JavaScript (ES6+), TypeScript,
+              React, Next.js, and Tailwind CSS.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-2">

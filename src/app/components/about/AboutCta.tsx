@@ -119,9 +119,9 @@ export default function AboutCta() {
           </h2>
 
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-text-body md:text-base">
-            Open to UI Developer roles, remote or on-site across India. If you
-            have a product that deserves careful interfaces, I’d like to hear
-            about it.
+            Open to UI/UX Designer and UI Developer roles, remote or on-site
+            across India. If you have a product that deserves thoughtful UX and
+            careful interfaces, I’d like to hear about it.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">

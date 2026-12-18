@@ -155,7 +155,7 @@ function ShotStack() {
         duration={5}
         delay={0.9}
       >
-        <SiFigma className="text-red-500" /> Figma to Code
+        <SiFigma className="text-red-500" /> Designed in Figma
       </Sticker>
 
       <Sticker
@@ -202,14 +202,14 @@ export default function ProjectsHero() {
             <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-circle bg-primary opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-circle bg-primary" />
           </span>
-          Selected Work · UI Development
+          Selected Work · UX/UI to Production
         </motion.div>
 
         {/* h1 stays static so it never delays LCP */}
         <h1 className="text-3xl font-semibold leading-[1.08] tracking-tight text-text-primary sm:text-4xl lg:text-5xl xl:text-[56px]">
-          Interfaces &amp; products
+          Products I designed
           <span className="mt-1.5 block text-brand-gradient">
-            I’ve built.
+            and built.
           </span>
         </h1>
 
@@ -217,9 +217,9 @@ export default function ProjectsHero() {
           variants={item}
           className="mt-5 max-w-lg text-sm leading-relaxed text-text-body sm:text-base"
         >
-          Case studies, live client sites, and full-stack builds—from component
-          systems and production UI in React &amp; Next.js to end-to-end web
-          apps.
+          Case studies, live client sites, and visual systems—covering product
+          UX flows, Figma component architecture, and shipped React &amp; Next.js
+          code.
         </motion.p>
 
         <motion.div
@@ -248,8 +248,8 @@ export default function ProjectsHero() {
           variants={item}
           className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-text-muted lg:justify-start"
         >
-          <li>Production UI</li>
-          <li>Component Systems</li>
+          <li>UX &amp; Design Systems</li>
+          <li>Figma to React</li>
           <li>Full-Stack Builds</li>
         </motion.ul>
       </motion.div>

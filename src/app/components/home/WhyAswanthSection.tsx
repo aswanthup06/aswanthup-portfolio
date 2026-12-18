@@ -16,9 +16,9 @@ const smoothHover = {
 };
 
 const strengths: string[] = [
-  "Pixel-Perfect UI Development",
+  "UX Flows & Figma Design Systems",
   "Figma Dev Mode to Clean React",
-  "Clean & Scalable Code",
+  "Accessible & Scalable UI",
   "Detail-Oriented Execution",
 ];
 
@@ -38,7 +38,7 @@ export default function WhyAswanthSection() {
           </p>
 
           <h2 className="text-3xl md:text-4xl text-text-primary font-semibold tracking-tight leading-tight mt-2">
-            Where Clean UI{" "}
+            Where UX Design{" "}
             <span className="text-text-muted font-medium">
               Meets Frontend Engineering
             </span>
@@ -66,15 +66,15 @@ export default function WhyAswanthSection() {
 
                 <div className="max-w-sm">
                   <h3 className="text-xl sm:text-2xl font-semibold tracking-tight leading-snug mt-6">
-                    Building Interfaces
+                    Designing Interfaces
                     <br />
-                    That Feel Effortless
+                    That Feel Natural
                   </h3>
 
                   <p className="text-sm leading-relaxed text-white/75 mt-2">
-                    I turn Figma specs into production frontend code—delivering
-                    responsive layouts, clear hierarchy, and maintainable
-                    components.
+                    I design intuitive flows in Figma and ship production frontend
+                    code—delivering responsive layouts, clear hierarchy, and
+                    maintainable components.
                   </p>
                 </div>
               </div>
@@ -104,11 +104,11 @@ export default function WhyAswanthSection() {
                 <div className="mt-6 flex items-center justify-between pt-4">
                   <div>
                     <h4 className="text-sm sm:text-base font-semibold leading-snug">
-                      UI Developer &middot; Design-to-Code
+                      UI/UX Designer &middot; UI Developer
                     </h4>
 
                     <p className="text-xs text-white/60 mt-1">
-                      Focused on fast, accessible frontend UI.
+                      Designing systems &amp; shipping accessible UI.
                     </p>
                   </div>
 

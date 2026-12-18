@@ -236,7 +236,7 @@ function Portrait() {
                 {"\n  name="}
                 <Str>{'"Aswanth"'}</Str>
                 {"\n  role="}
-                <Str>{'"UI Developer"'}</Str>
+                <Str>{'"UI/UX & UI Dev"'}</Str>
                 {"\n  stack={["}
                 <Str>{'"React"'}</Str>
                 {", "}
@@ -254,7 +254,7 @@ function Portrait() {
       <div className="mt-2.5 flex items-center justify-between px-0.5 text-[11px] text-text-muted">
         <span className="inline-flex items-center gap-1.5 font-medium text-text-secondary">
           <span className="h-1.5 w-1.5 rounded-circle bg-primary" />
-          UI Developer · React &amp; Next.js
+          UI/UX &amp; Frontend · Design → Code
         </span>
         <span className="font-mono text-[10px]">720 × 900</span>
       </div>
@@ -293,9 +293,9 @@ export default function AboutHero() {
 
         {/* h1 stays static so it never delays LCP */}
         <h1 className="text-3xl font-semibold leading-[1.08] tracking-tight text-text-primary sm:text-4xl lg:text-5xl xl:text-[56px]">
-          UI engineering,
+          Design thinking,
           <span className="mt-1.5 block text-brand-gradient">
-            built to hold up.
+            built for production.
           </span>
         </h1>
 
@@ -303,10 +303,10 @@ export default function AboutHero() {
           variants={item}
           className="mt-5 max-w-lg text-sm leading-relaxed text-text-body sm:text-base"
         >
-          I’m Aswanth, a UI Developer from Kozhikode, Kerala with a BSc in
-          Computer Science. Over 3+ years, I’ve shipped enterprise dashboards
-          and SaaS interfaces in React, Next.js, and TypeScript—caring just as
-          much about component structure and accessibility as spacing and layout.
+          I’m Aswanth, a UI/UX Designer &amp; UI Developer from Kozhikode, Kerala
+          with a BSc in Computer Science. Over 3+ years, I’ve designed B2B SaaS
+          workflows and Figma component systems and shipped them in React,
+          Next.js, and TypeScript.
         </motion.p>
 
         <motion.div
@@ -335,7 +335,7 @@ export default function AboutHero() {
           </li>
           <li className="flex items-center gap-2">
             <FaBriefcase aria-hidden="true" className="text-primary" />
-            {SITE_CONFIG.experienceYears} years in UI
+            {SITE_CONFIG.experienceYears} years in UX &amp; UI
           </li>
         </motion.ul>
       </motion.div>

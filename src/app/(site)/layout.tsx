@@ -42,23 +42,26 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Aswanth UP | UI Developer · Design-to-Code",
+    default: "Aswanth UP | UI/UX Designer & UI Developer",
     template: "%s | Aswanth UP",
   },
 
   description:
-    "Portfolio of Aswanth UP, a UI Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and design-to-code implementation.",
+    "Portfolio of Aswanth UP, a UI/UX Designer & UI Developer specializing in product UX flows, Figma design systems, React, Next.js, TypeScript, and Tailwind CSS.",
 
   keywords: [
     "Aswanth UP",
+    "UX Designer",
+    "UI/UX Designer",
     "UI Developer",
+    "Design Systems",
+    "Figma",
     "Design-to-Code",
     "TypeScript",
     "React Developer",
     "Next.js Developer",
     "Tailwind CSS",
     "Frontend Developer",
-    "Web Developer",
     "Portfolio",
     "Kozhikode",
     "Kerala",
@@ -84,10 +87,10 @@ export const metadata: Metadata = {
     siteName: "Aswanth UP Portfolio",
     locale: "en_US",
 
-    title: "Aswanth UP | UI Developer · Design-to-Code",
+    title: "Aswanth UP | UI/UX Designer & UI Developer",
 
     description:
-      "Explore the portfolio of Aswanth UP featuring React, Next.js, TypeScript, Tailwind CSS, and design-to-code web applications.",
+      "Explore the portfolio of Aswanth UP featuring product UX case studies, Figma design systems, React, Next.js, TypeScript, and Tailwind CSS web applications.",
 
     images: [
       {
@@ -95,7 +98,7 @@ export const metadata: Metadata = {
         secureUrl: ogImage,
         width: 1200,
         height: 630,
-        alt: "Aswanth UP — UI Developer · Design-to-Code",
+        alt: "Aswanth UP — UI/UX Designer & UI Developer",
         type: "image/jpeg",
       },
     ],
@@ -104,17 +107,17 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Aswanth UP | UI Developer · Design-to-Code",
+    title: "Aswanth UP | UI/UX Designer & UI Developer",
 
     description:
-      "Portfolio showcasing React, Next.js, TypeScript, and design-to-code frontend development.",
+      "Portfolio showcasing product UX case studies, Figma design systems, React, Next.js, and TypeScript frontend engineering.",
 
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "Aswanth UP — UI Developer · Design-to-Code",
+        alt: "Aswanth UP — UI/UX Designer & UI Developer",
       },
     ],
   },

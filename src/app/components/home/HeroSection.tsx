@@ -68,14 +68,14 @@ export default function HeroSection() {
                 <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-circle bg-green-500 opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-circle bg-green-500" />
               </span>
-              Aswanth UP · UI Developer · Open to work
+              Aswanth UP · UI/UX &amp; Frontend · Open to work
             </motion.div>
 
             {/* h1 is the LCP element: no hidden initial state, no delay */}
             <h1 className="text-3xl font-semibold leading-[1.08] tracking-tight text-text-primary sm:text-4xl lg:text-5xl xl:text-[56px]">
-              UI Developer
+              UX/UI Design &amp;
               <span className="mt-1.5 block text-brand-gradient">
-                shipping production UI.
+                Frontend Engineering.
               </span>
             </h1>
 
@@ -83,9 +83,9 @@ export default function HeroSection() {
               variants={item}
               className="mt-5 max-w-lg text-sm leading-relaxed text-text-body sm:text-base"
             >
-              I build fast, accessible web apps and reusable component systems in
-              React, Next.js, and TypeScript—turning Figma specs into
-              pixel-accurate, production-ready code.
+              I design intuitive user flows and Figma component systems—and
+              ship them as fast, accessible React, Next.js, and TypeScript web
+              apps without handoff friction.
             </motion.p>
 
             <motion.div
