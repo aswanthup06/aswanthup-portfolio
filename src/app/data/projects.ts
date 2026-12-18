@@ -46,7 +46,7 @@ export const PROJECTS: Project[] = [
     description:
       "Ocean freight and vessel logistics platform featuring export, import, and container maintenance dashboards translated directly from Figma.",
     category: ["Web Application"],
-    image: "/images/projects/nvocc/nvocc-mock.webp",
+    image: "/images/projects/nvocc/nvocc-showcase.webp",
     tech: ["Next.js", "Tailwind CSS"],
     type: "6solve (via Chaavie) · Dashboard",
   },

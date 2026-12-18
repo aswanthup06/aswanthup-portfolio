@@ -66,7 +66,7 @@ export default function NextProject({ currentSlug }: NextProjectProps) {
                   fill
                   loading="eager"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 360px"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
 

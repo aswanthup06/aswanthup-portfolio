@@ -24,7 +24,7 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "A modern logistics and shipping management platform engineered for intuitive tracking and container operations.",
   path: "/projects/nvocc",
-  image: "https://www.aswanthup.online/images/projects/nvocc/nvo.webp",
+  image: "https://www.aswanthup.online/images/projects/nvocc/nvocc-showcase.webp",
 });
 
 export default function NvoccPage() {
@@ -233,18 +233,18 @@ export default function NvoccPage() {
                   <span className="w-2.5 h-2.5 rounded-circle bg-emerald-400/80" />
                 </div>
                 <div className="mx-auto text-[11px] font-medium text-text-muted bg-surface-card/85 px-3 py-0.5 rounded-tag">
-                  NVOCC · CRM Dashboard
+                  NVOCC · Maritime Platform
                 </div>
               </div>
 
               {/* Main Preview Image */}
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
                 <Image
-                  src="/images/projects/nvocc/nvo.webp"
-                  alt="NVOCC Logistics Platform CRM Dashboard"
+                  src="/images/projects/nvocc/nvocc-showcase.webp"
+                  alt="NVOCC Import Task Management interface presented on laptop"
                   fill
                   sizes="(max-width: 1024px) 100vw, 520px"
-                  className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-500"
+                  className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
                   priority
                 />
               </div>

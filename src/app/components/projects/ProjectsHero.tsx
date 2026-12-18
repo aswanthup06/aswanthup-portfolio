@@ -135,7 +135,7 @@ function ShotStack() {
                 fill
                 priority={i < 2}
                 sizes="(min-width: 1280px) 260px, (min-width: 1024px) 240px, (min-width: 640px) 240px, 60vw"
-                className="object-cover"
+                className="object-cover object-top"
               />
             </motion.div>
           </motion.div>

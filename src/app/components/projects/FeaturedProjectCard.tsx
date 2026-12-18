@@ -49,7 +49,7 @@ export default function FeaturedProjectCard({
       <ProjectLink
         project={project}
         decorative
-        className={`block md:col-span-7 ${flip ? "md:order-2" : ""}`}
+        className={`block md:col-span-6 lg:col-span-5 ${flip ? "md:order-2" : ""}`}
       >
         <div className="relative aspect-[16/10] overflow-hidden rounded-card bg-surface-muted shadow-sm transition-shadow duration-500 group-hover:shadow-xl">
           <Image
@@ -57,13 +57,13 @@ export default function FeaturedProjectCard({
             alt={`${project.title} preview`}
             fill
             loading="eager"
-            sizes="(min-width: 1024px) 58vw, (min-width: 768px) 55vw, 100vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+            sizes="(min-width: 1024px) 42vw, (min-width: 768px) 50vw, 100vw"
+            className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
           />
         </div>
       </ProjectLink>
 
-      <div className="flex flex-col justify-center md:col-span-5">
+      <div className="flex flex-col justify-center md:col-span-6 lg:col-span-7">
         <div className="flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-text-muted">
           <span className="font-mono">0{index + 1}</span>
           <span>{project.role}</span>
@@ -73,7 +73,7 @@ export default function FeaturedProjectCard({
           {project.title}
         </h3>
 
-        <p className="mt-3 text-sm leading-relaxed text-text-body md:text-base">
+        <p className="mt-3 max-w-xl text-sm leading-relaxed text-text-body md:text-base">
           {project.summary}
         </p>
 
